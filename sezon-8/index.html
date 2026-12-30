@@ -1,239 +1,137 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>OZNARO Season 8 — RANK #1: From Zero to Global Icon (EN Audio + TR Sub)</title>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OZNARO Season 8 — PIXAR 3D CGI Global #1 (EN Audio + TR Sub)</title>
   <style>
-    :root { --bg:#050912; --card:#0b1322; --cyan:#5ce8ff; --gold:#f5cf6b; --txt:#f4f8ff; --mut:#94a7c2; }
+    :root { --bg:#07080d; --card:#10131c; --gold:#f5cf6b; --txt:#f7f8fc; --mut:#98a4ba; }
     * { box-sizing:border-box; margin:0; padding:0; }
-    body { background:radial-gradient(circle at top,#0e223d 0%,var(--bg) 52%); color:var(--txt); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; line-height:1.5; padding:20px 14px 60px; }
+    body { background:radial-gradient(circle at top,#1c1810 0%,var(--bg) 52%); color:var(--txt); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; padding:20px 14px 60px; }
     .wrap { max-width:1120px; margin:0 auto; }
-    .hero { text-align:center; padding:28px 18px 34px; border:1px solid rgba(92,232,255,0.35); border-radius:24px; background:linear-gradient(145deg,rgba(12,24,44,0.95),rgba(5,9,18,0.97)); margin-bottom:28px; box-shadow:0 20px 60px rgba(0,0,0,0.65); }
-    .tag { display:inline-block; background:rgba(92,232,255,0.14); color:var(--cyan); border:1px solid rgba(92,232,255,0.5); padding:6px 14px; border-radius:999px; font-size:12px; font-weight:800; letter-spacing:0.08em; margin-bottom:12px; }
-    h1 { font-size:clamp(24px,5vw,42px); background:linear-gradient(90deg,#fff,var(--cyan),var(--gold)); -webkit-background-clip:text; -webkit-text-fill-color:transparent; margin-bottom:10px; }
-    .hero p { color:var(--mut); max-width:720px; margin:0 auto 20px; font-size:15px; }
-    .hero-links { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; }
-    .btn-cyan { display:inline-flex; align-items:center; justify-content:center; gap:6px; background:linear-gradient(135deg,var(--cyan),#3bb2e6); color:#050b16; font-weight:800; font-size:13px; padding:11px 16px; border-radius:12px; text-decoration:none; border:none; cursor:pointer; }
-    .btn-ghost { display:inline-flex; align-items:center; justify-content:center; gap:6px; background:rgba(255,255,255,0.06); color:var(--txt); border:1px solid rgba(255,255,255,0.15); font-weight:700; font-size:13px; padding:11px 16px; border-radius:12px; text-decoration:none; cursor:pointer; }
+    .hero { text-align:center; padding:28px 18px 34px; border:1px solid rgba(245,207,107,0.35); border-radius:24px; background:linear-gradient(145deg,rgba(20,22,32,0.96),rgba(7,8,13,0.98)); margin-bottom:28px; }
+    .tag { display:inline-block; background:rgba(245,207,107,0.16); color:var(--gold); border:1px solid rgba(245,207,107,0.5); padding:6px 14px; border-radius:999px; font-size:12px; font-weight:800; letter-spacing:0.08em; margin-bottom:12px; }
+    h1 { font-size:clamp(24px,5vw,42px); background:linear-gradient(90deg,#fff,var(--gold)); -webkit-background-clip:text; -webkit-text-fill-color:transparent; margin-bottom:10px; }
+    .hero p { color:var(--mut); max-width:700px; margin:0 auto 20px; font-size:15px; }
+    .links { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; }
+    .btn-gold { display:inline-flex; align-items:center; justify-content:center; background:linear-gradient(135deg,var(--gold),#d9a938); color:#0c0d14; font-weight:800; font-size:13px; padding:11px 16px; border-radius:12px; text-decoration:none; border:none; cursor:pointer; }
+    .btn-ghost { display:inline-flex; align-items:center; justify-content:center; background:rgba(255,255,255,0.06); color:var(--txt); border:1px solid rgba(255,255,255,0.15); font-weight:700; font-size:13px; padding:11px 16px; border-radius:12px; text-decoration:none; cursor:pointer; }
     .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:20px; }
-    .ep-card { background:var(--card); border:1px solid rgba(92,232,255,0.22); border-radius:20px; padding:16px; display:flex; flex-direction:column; gap:8px; box-shadow:0 12px 32px rgba(0,0,0,0.48); }
-    .ep-head { display:flex; justify-content:space-between; align-items:center; }
-    .ep-pill { background:var(--gold); color:#070d18; font-weight:800; font-size:11px; padding:4px 10px; border-radius:999px; }
-    .ep-dur { color:var(--cyan); font-size:11px; font-weight:800; }
-    .ep-card h3 { font-size:17px; color:#fff; }
-    .ep-sub { font-size:12px; color:var(--gold); font-weight:700; }
-    .ep-hook { font-size:13px; color:var(--mut); min-height:38px; }
-    .video-wrap { width:100%; aspect-ratio:9/16; background:#000; border-radius:14px; overflow:hidden; border:1px solid rgba(255,255,255,0.08); }
-    .video-wrap video { width:100%; height:100%; object-fit:cover; display:block; }
-    .ep-actions { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:4px; }
-    footer { text-align:center; color:var(--mut); font-size:13px; margin-top:38px; }
-    footer a { color:var(--cyan); text-decoration:none; }
+    .card { background:var(--card); border:1px solid rgba(245,207,107,0.2); border-radius:20px; padding:16px; display:flex; flex-direction:column; gap:10px; }
+    .meta { display:flex; justify-content:space-between; align-items:center; }
+    .pill { background:var(--gold); color:#0c0d14; font-weight:800; font-size:11px; padding:4px 10px; border-radius:999px; }
+    .rk { color:#b8d7ff; font-size:12px; font-weight:700; }
+    .card h3 { font-size:16px; }
+    .vwrap { width:100%; aspect-ratio:9/16; background:#000; border-radius:14px; overflow:hidden; }
+    .vwrap video { width:100%; height:100%; object-fit:cover; display:block; }
+    .acts { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+    footer { text-align:center; color:var(--mut); font-size:13px; margin-top:36px; }
+    footer a { color:var(--gold); text-decoration:none; }
   </style>
 </head>
 <body>
   <div class="wrap">
     <section class="hero">
-      <span class="tag">🌍 GLOBAL EDITION • ENGLISH AUDIO + TURKISH SUBTITLES • LIVE RANK SYSTEM</span>
+      <span class="tag">🎬 PIXAR 3D CGI EDITION • 15-20s CINEMA PACING • ZERO CLUTTER</span>
       <h1>SEASON 8: RANK #999,482 → GLOBAL #1</h1>
-      <p>From rejected 47 times in New York to a 60-foot Times Square billboard and Global #1 Icon! Native English cinema voices (SYSTEM AI + LEO + OZ + NARO), Turkish subtitles, live animated Solo-Leveling rank ticker, and IMAX teal-gold visuals.</p>
-      <div class="hero-links">
-        <a class="btn-cyan" href="/">🚀 Open OZNARO App</a>
-        <a class="btn-ghost" href="/sezon-7/">← Season 7 (TR Women)</a>
-        <a class="btn-ghost" href="/sezon-6/">← Season 6 (TR Men)</a>
+      <p>100% original Pixar 3D CGI scenes — New York rain, Manhattan penthouse barbershop, NYC subway glow-up, casting hall, 60-ft Times Square billboard, live TV &amp; sunrise finale! Native English cinema audio + clean Turkish subtitles + real Foley SFX.</p>
+      <div class="links">
+        <a class="btn-gold" href="/">🚀 Open OZNARO App</a>
+        <a class="btn-ghost" href="/sezon-7/">← Season 7</a>
       </div>
     </section>
     <section class="grid">
-        <article class="ep-card">
-          <div class="ep-head">
-            <span class="ep-pill">EP 01/10 • TIER F</span>
-            <span class="ep-dur">⚡ #999,482 • 36.7s</span>
-          </div>
-          <h3>EP 01: RANK #999,482 — Rejected 47 Times</h3>
-          <p class="ep-sub">Bölüm 1: Sıra #999,482 — 47 Kez Reddedildi</p>
-          <p class="ep-hook">Broke in New York, rejected 47 times, ranked #999,482 on Earth... until his phone glitches gold.</p>
-          <div class="video-wrap">
-            <video controls playsinline preload="metadata" poster="poster_disaster.jpg">
-              <source src="ep-01-rank-999482-invisible.mp4" type="video/mp4">
-            </video>
-          </div>
-          <div class="ep-actions">
-            <a class="btn-cyan" href="ep-01-rank-999482-invisible.mp4" download="ep-01-rank-999482-invisible.mp4">⬇ Download MP4</a>
-            <button class="btn-ghost" onclick='copyCap(this, "EP 1/10 — Ranked #999,482 on Earth. Rejected 47 times. 30 days later, Global #1. ⚡ Watch how OZNARO changed Leo's entire life! #oznaro #glowup #sololeveling #ranking #globalicon")'>📋 Copy Viral Caption</button>
-          </div>
-        </article>
-        <article class="ep-card">
-          <div class="ep-head">
-            <span class="ep-pill">EP 02/10 • TIER D</span>
-            <span class="ep-dur">⚡ #412,800 • 37.0s</span>
-          </div>
-          <h3>EP 02: RANK #412,800 — The 3-Second Face Code</h3>
-          <p class="ep-sub">Bölüm 2: Sıra #412,800 — 3 Saniyelik Yüz Kodu</p>
-          <p class="ep-hook">OZNARO's 3D symmetry scan exposes why his old haircut killed 42% of his facial aura.</p>
-          <div class="video-wrap">
-            <video controls playsinline preload="metadata" poster="poster_glowup.jpg">
-              <source src="ep-02-rank-412800-face-code.mp4" type="video/mp4">
-            </video>
-          </div>
-          <div class="ep-actions">
-            <a class="btn-cyan" href="ep-02-rank-412800-face-code.mp4" download="ep-02-rank-412800-face-code.mp4">⬇ Download MP4</a>
-            <button class="btn-ghost" onclick='copyCap(this, "EP 2/10 — His haircut was hiding 42% of his jawline! 🤯 Watch Leo jump 586,000 ranks in one night with OZNARO AI! #oznaro #facesymmetry #lookism #glowup #ai")'>📋 Copy Viral Caption</button>
-          </div>
-        </article>
-        <article class="ep-card">
-          <div class="ep-head">
-            <span class="ep-pill">EP 03/10 • TIER C</span>
-            <span class="ep-dur">⚡ #88,420 • 32.7s</span>
-          </div>
-          <h3>EP 03: RANK #88,420 — Zero-Risk AI Preview</h3>
-          <p class="ep-sub">Bölüm 3: Sıra #88,420 — Sıfır Riskli AI Önizleme</p>
-          <p class="ep-hook">With only $20 left, Leo can't gamble. 30 seconds in OZNARO AI changes his destiny.</p>
-          <div class="video-wrap">
-            <video controls playsinline preload="metadata" poster="poster_oz_talk.jpg">
-              <source src="ep-03-rank-88420-ai-preview.mp4" type="video/mp4">
-            </video>
-          </div>
-          <div class="ep-actions">
-            <a class="btn-cyan" href="ep-03-rank-88420-ai-preview.mp4" download="ep-03-rank-88420-ai-preview.mp4">⬇ Download MP4</a>
-            <button class="btn-ghost" onclick='copyCap(this, "EP 3/10 — Never gamble with your face again. 🎯 30 seconds in OZNARO AI jumped Leo into Tier C (#88,420)! #oznaro #aihairstyle #barber #glowup #ranking")'>📋 Copy Viral Caption</button>
-          </div>
-        </article>
-        <article class="ep-card">
-          <div class="ep-head">
-            <span class="ep-pill">EP 04/10 • TIER B</span>
-            <span class="ep-dur">⚡ #19,350 • 35.2s</span>
-          </div>
-          <h3>EP 04: RANK #19,350 — 2-Tap VIP Chair</h3>
-          <p class="ep-sub">Bölüm 4: Sıra #19,350 — 2 Tıkla VIP Koltuk</p>
-          <p class="ep-hook">Booked for 3 weeks? OZNARO's live cancellation radar snipes a Manhattan VIP chair in 2 taps.</p>
-          <div class="video-wrap">
-            <video controls playsinline preload="metadata" poster="poster_naro_talk.jpg">
-              <source src="ep-04-rank-19350-vip-chair.mp4" type="video/mp4">
-            </video>
-          </div>
-          <div class="ep-actions">
-            <a class="btn-cyan" href="ep-04-rank-19350-vip-chair.mp4" download="ep-04-rank-19350-vip-chair.mp4">⬇ Download MP4</a>
-            <button class="btn-ghost" onclick='copyCap(this, "EP 4/10 — 3-week waitlist? Sniped a Manhattan VIP barber chair in 2 taps with OZNARO! 🔥 Tier B (#19,350) unlocked! #oznaro #booking #manhattan #glowup #anime")'>📋 Copy Viral Caption</button>
-          </div>
-        </article>
-        <article class="ep-card">
-          <div class="ep-head">
-            <span class="ep-pill">EP 05/10 • TIER A</span>
-            <span class="ep-dur">⚡ #4,120 • 37.2s</span>
-          </div>
-          <h3>EP 05: RANK #4,120 — The Subway Silence</h3>
-          <p class="ep-sub">Bölüm 5: Sıra #4,120 — Metrodaki Sessizlik</p>
-          <p class="ep-hook">People who ignored him yesterday suddenly can't stop staring. A fashion scout chases him down.</p>
-          <div class="video-wrap">
-            <video controls playsinline preload="metadata" poster="poster_finale.jpg">
-              <source src="ep-05-rank-4120-subway-silence.mp4" type="video/mp4">
-            </video>
-          </div>
-          <div class="ep-actions">
-            <a class="btn-cyan" href="ep-05-rank-4120-subway-silence.mp4" download="ep-05-rank-4120-subway-silence.mp4">⬇ Download MP4</a>
-            <button class="btn-ghost" onclick='copyCap(this, "EP 5/10 — Yesterday he was invisible. Today a New York fashion scout chased him down the subway stairs! 🤯 Tier A (#4,120)! #oznaro #transformation #nyc #glowup #ranking")'>📋 Copy Viral Caption</button>
-          </div>
-        </article>
-        <article class="ep-card">
-          <div class="ep-head">
-            <span class="ep-pill">EP 06/10 • TIER A+</span>
-            <span class="ep-dur">⚡ #640 • 36.5s</span>
-          </div>
-          <h3>EP 06: RANK #640 — 4.2M Views Overnight</h3>
-          <p class="ep-sub">Bölüm 6: Sıra #640 — Bir Gecede 4.2 Milyon İzlenme</p>
-          <p class="ep-hook">One 1-tap OZNARO Before/After card explodes to 4.2M views while Leo is asleep.</p>
-          <div class="video-wrap">
-            <video controls playsinline preload="metadata" poster="poster_shocked.jpg">
-              <source src="ep-06-rank-640-broke-algorithm.mp4" type="video/mp4">
-            </video>
-          </div>
-          <div class="ep-actions">
-            <a class="btn-cyan" href="ep-06-rank-640-broke-algorithm.mp4" download="ep-06-rank-640-broke-algorithm.mp4">⬇ Download MP4</a>
-            <button class="btn-ghost" onclick='copyCap(this, "EP 6/10 — One 1-tap OZNARO Before/After card hit 4.2 MILLION views overnight! 📱🔥 Global Rank #640! #oznaro #viral #beforeafter #glowup #global")'>📋 Copy Viral Caption</button>
-          </div>
-        </article>
-        <article class="ep-card">
-          <div class="ep-head">
-            <span class="ep-pill">EP 07/10 • TIER S</span>
-            <span class="ep-dur">⚡ #47 • 33.6s</span>
-          </div>
-          <h3>EP 07: RANK #47 — Tier S Unlocked!</h3>
-          <p class="ep-sub">Bölüm 7: Sıra #47 — Seviye S Açıldı!</p>
-          <p class="ep-hook">The rival who mocked Leo freezes dead in his tracks. The director cancels everyone else.</p>
-          <div class="video-wrap">
-            <video controls playsinline preload="metadata" poster="poster_portal.jpg">
-              <source src="ep-07-rank-47-tier-s-casting.mp4" type="video/mp4">
-            </video>
-          </div>
-          <div class="ep-actions">
-            <a class="btn-cyan" href="ep-07-rank-47-tier-s-casting.mp4" download="ep-07-rank-47-tier-s-casting.mp4">⬇ Download MP4</a>
-            <button class="btn-ghost" onclick='copyCap(this, "EP 7/10 — The guy who laughed at him froze in shock! 🔥 'Cancel everyone else — HE is the face of the brand!' TIER S (#47)! #oznaro #tiers #anime #comeback #glowup")'>📋 Copy Viral Caption</button>
-          </div>
-        </article>
-        <article class="ep-card">
-          <div class="ep-head">
-            <span class="ep-pill">EP 08/10 • TIER SS</span>
-            <span class="ep-dur">⚡ #7 • 35.3s</span>
-          </div>
-          <h3>EP 08: RANK #7 — Times Square Billboard</h3>
-          <p class="ep-sub">Bölüm 8: Sıra #7 — Times Meydanı Dev Ekranı</p>
-          <p class="ep-hook">60 feet tall in Times Square. The entire world asks: How did a broke nobody do this in 30 days?</p>
-          <div class="video-wrap">
-            <video controls playsinline preload="metadata" poster="poster_finale.jpg">
-              <source src="ep-08-rank-7-times-square.mp4" type="video/mp4">
-            </video>
-          </div>
-          <div class="ep-actions">
-            <a class="btn-cyan" href="ep-08-rank-7-times-square.mp4" download="ep-08-rank-7-times-square.mp4">⬇ Download MP4</a>
-            <button class="btn-ghost" onclick='copyCap(this, "EP 8/10 — From $20 in his pocket to a 60-foot Times Square billboard! 🗽✨ Global Rank #7 (TIER SS)! #oznaro #timessquare #globalicon #glowup #ranking")'>📋 Copy Viral Caption</button>
-          </div>
-        </article>
-        <article class="ep-card">
-          <div class="ep-head">
-            <span class="ep-pill">EP 09/10 • TIER SSS</span>
-            <span class="ep-dur">⚡ #2 • 36.1s</span>
-          </div>
-          <h3>EP 09: RANK #2 — The $0 Secret Live on TV</h3>
-          <p class="ep-sub">Bölüm 9: Sıra #2 — Canlı Yayında 0 Dolarlık Sır</p>
-          <p class="ep-hook">'Did your celebrity stylist cost $50,000?' Leo pulls out his phone live on air: '$0. OZNARO.'</p>
-          <div class="video-wrap">
-            <video controls playsinline preload="metadata" poster="poster_naro_talk.jpg">
-              <source src="ep-09-rank-2-zero-dollar-secret.mp4" type="video/mp4">
-            </video>
-          </div>
-          <div class="ep-actions">
-            <a class="btn-cyan" href="ep-09-rank-2-zero-dollar-secret.mp4" download="ep-09-rank-2-zero-dollar-secret.mp4">⬇ Download MP4</a>
-            <button class="btn-ghost" onclick='copyCap(this, "EP 9/10 — Live on TV: 'Did your glow-up cost $50,000?' Leo: '$0. First AI scan on OZNARO is FREE!' 🤯 Rank #2! #oznaro #freeai #glowup #global #ranking")'>📋 Copy Viral Caption</button>
-          </div>
-        </article>
-        <article class="ep-card">
-          <div class="ep-head">
-            <span class="ep-pill">EP 10/10 • GLOBAL #1</span>
-            <span class="ep-dur">⚡ #1 • 29.8s</span>
-          </div>
-          <h3>EP 10: GLOBAL #1 — Now It's Your Turn</h3>
-          <p class="ep-sub">Bölüm 10: DÜNYA #1 — Şimdi Sıra Sende!</p>
-          <p class="ep-hook">From #999,482 to Global #1 Legend. Your rank is waiting — start your free AI scan now.</p>
-          <div class="video-wrap">
-            <video controls playsinline preload="metadata" poster="poster_finale.jpg">
-              <source src="ep-10-global-rank-1-your-turn.mp4" type="video/mp4">
-            </video>
-          </div>
-          <div class="ep-actions">
-            <a class="btn-cyan" href="ep-10-global-rank-1-your-turn.mp4" download="ep-10-global-rank-1-your-turn.mp4">⬇ Download MP4</a>
-            <button class="btn-ghost" onclick='copyCap(this, "EP 10/10 — GRAND FINALE! 👑 From Rank #999,482 to GLOBAL #1! Your free AI face & hair analysis is waiting 👉 oznaro-app.github.io ⚡ #oznaro #global1 #glowup #ai #legend")'>📋 Copy Viral Caption</button>
-          </div>
-        </article></section>
+    <article class="card">
+      <div class="meta"><span class="pill">EP 01/10 • TIER F</span><span class="rk">⚡ #999,482 • 18.4s</span></div>
+      <h3>EP 01: Ranked #999,482 on Earth</h3>
+      <div class="vwrap"><video controls playsinline preload="metadata" poster="P01_nyc_rain_leo.jpg"><source src="ep-01-rank-999482.mp4" type="video/mp4"></video></div>
+      <div class="acts">
+        <a class="btn-gold" href="ep-01-rank-999482.mp4" download="ep-01-rank-999482.mp4">⬇ Download MP4</a>
+        <button class="btn-ghost" onclick='copyCap(this, "EP 1/10 — Rejected 47 times. Ranked #999,482 on Earth. 30 days later: Global #1. ⚡ #oznaro #pixar #glowup #ranking #nyc")'>📋 Copy Caption</button>
+      </div>
+    </article>
+    <article class="card">
+      <div class="meta"><span class="pill">EP 02/10 • TIER D</span><span class="rk">⚡ #412,800 • 18.3s</span></div>
+      <h3>EP 02: The 3-Second Face Code</h3>
+      <div class="vwrap"><video controls playsinline preload="metadata" poster="P04_3d_face_scan.jpg"><source src="ep-02-face-code.mp4" type="video/mp4"></video></div>
+      <div class="acts">
+        <a class="btn-gold" href="ep-02-face-code.mp4" download="ep-02-face-code.mp4">⬇ Download MP4</a>
+        <button class="btn-ghost" onclick='copyCap(this, "EP 2/10 — His haircut hid 42% of his jawline! 🤯 Jumped 586,000 ranks in 3 seconds with OZNARO AI. #oznaro #facesymmetry #pixar #glowup")'>📋 Copy Caption</button>
+      </div>
+    </article>
+    <article class="card">
+      <div class="meta"><span class="pill">EP 03/10 • TIER C</span><span class="rk">⚡ #88,420 • 18.7s</span></div>
+      <h3>EP 03: Zero-Risk AI Preview</h3>
+      <div class="vwrap"><video controls playsinline preload="metadata" poster="P02_cracked_phone.jpg"><source src="ep-03-zero-risk-ai.mp4" type="video/mp4"></video></div>
+      <div class="acts">
+        <a class="btn-gold" href="ep-03-zero-risk-ai.mp4" download="ep-03-zero-risk-ai.mp4">⬇ Download MP4</a>
+        <button class="btn-ghost" onclick='copyCap(this, "EP 3/10 — Never gamble with your face again. 🎯 30 seconds in OZNARO AI unlocked Tier C (#88,420)! #oznaro #aihairstyle #pixar #glowup")'>📋 Copy Caption</button>
+      </div>
+    </article>
+    <article class="card">
+      <div class="meta"><span class="pill">EP 04/10 • TIER B</span><span class="rk">⚡ #19,350 • 20.1s</span></div>
+      <h3>EP 04: 2-Tap Manhattan VIP Chair</h3>
+      <div class="vwrap"><video controls playsinline preload="metadata" poster="P05_manhattan_salon.jpg"><source src="ep-04-vip-chair.mp4" type="video/mp4"></video></div>
+      <div class="acts">
+        <a class="btn-gold" href="ep-04-vip-chair.mp4" download="ep-04-vip-chair.mp4">⬇ Download MP4</a>
+        <button class="btn-ghost" onclick='copyCap(this, "EP 4/10 — 3-week waitlist? Booked a Manhattan master barber in 2 taps on OZNARO! 🔥 Tier B (#19,350). #oznaro #barber #manhattan #pixar")'>📋 Copy Caption</button>
+      </div>
+    </article>
+    <article class="card">
+      <div class="meta"><span class="pill">EP 05/10 • TIER A</span><span class="rk">⚡ #4,120 • 18.5s</span></div>
+      <h3>EP 05: The Subway Silence</h3>
+      <div class="vwrap"><video controls playsinline preload="metadata" poster="P06_subway_glowup.jpg"><source src="ep-05-subway-silence.mp4" type="video/mp4"></video></div>
+      <div class="acts">
+        <a class="btn-gold" href="ep-05-subway-silence.mp4" download="ep-05-subway-silence.mp4">⬇ Download MP4</a>
+        <button class="btn-ghost" onclick='copyCap(this, "EP 5/10 — Yesterday he was invisible. Today a fashion scout chased him down the NYC subway! 🤯 Tier A (#4,120). #oznaro #nyc #transformation #pixar")'>📋 Copy Caption</button>
+      </div>
+    </article>
+    <article class="card">
+      <div class="meta"><span class="pill">EP 06/10 • TIER A+</span><span class="rk">⚡ #640 • 18.7s</span></div>
+      <h3>EP 06: 4.2M Views Overnight</h3>
+      <div class="vwrap"><video controls playsinline preload="metadata" poster="P03_pixar_oz_naro.jpg"><source src="ep-06-broke-algorithm.mp4" type="video/mp4"></video></div>
+      <div class="acts">
+        <a class="btn-gold" href="ep-06-broke-algorithm.mp4" download="ep-06-broke-algorithm.mp4">⬇ Download MP4</a>
+        <button class="btn-ghost" onclick='copyCap(this, "EP 6/10 — One 1-tap OZNARO Before/After card broke the algorithm overnight: 4.2M views! 📱🔥 #oznaro #viral #beforeafter #pixar")'>📋 Copy Caption</button>
+      </div>
+    </article>
+    <article class="card">
+      <div class="meta"><span class="pill">EP 07/10 • TIER S</span><span class="rk">⚡ #47 • 18.8s</span></div>
+      <h3>EP 07: Tier S — The Rival Freezes</h3>
+      <div class="vwrap"><video controls playsinline preload="metadata" poster="P07_casting_hall.jpg"><source src="ep-07-tier-s-casting.mp4" type="video/mp4"></video></div>
+      <div class="acts">
+        <a class="btn-gold" href="ep-07-tier-s-casting.mp4" download="ep-07-tier-s-casting.mp4">⬇ Download MP4</a>
+        <button class="btn-ghost" onclick='copyCap(this, "EP 7/10 — The star who laughed at him froze in shock! 'Cancel everyone else — HE is the face!' 🔥 TIER S (#47). #oznaro #tiers #comeback #pixar")'>📋 Copy Caption</button>
+      </div>
+    </article>
+    <article class="card">
+      <div class="meta"><span class="pill">EP 08/10 • TIER SS</span><span class="rk">⚡ #7 • 19.9s</span></div>
+      <h3>EP 08: 60 Feet Tall in Times Square</h3>
+      <div class="vwrap"><video controls playsinline preload="metadata" poster="P08_times_square.jpg"><source src="ep-08-times-square.mp4" type="video/mp4"></video></div>
+      <div class="acts">
+        <a class="btn-gold" href="ep-08-times-square.mp4" download="ep-08-times-square.mp4">⬇ Download MP4</a>
+        <button class="btn-ghost" onclick='copyCap(this, "EP 8/10 — From $20 in the rain to a 60-foot Times Square billboard! 🗽✨ Global Rank #7 (TIER SS). #oznaro #timessquare #pixar #glowup")'>📋 Copy Caption</button>
+      </div>
+    </article>
+    <article class="card">
+      <div class="meta"><span class="pill">EP 09/10 • TIER SSS</span><span class="rk">⚡ #2 • 20.3s</span></div>
+      <h3>EP 09: The $0 Secret Live on TV</h3>
+      <div class="vwrap"><video controls playsinline preload="metadata" poster="P09_live_tv.jpg"><source src="ep-09-zero-dollar-secret.mp4" type="video/mp4"></video></div>
+      <div class="acts">
+        <a class="btn-gold" href="ep-09-zero-dollar-secret.mp4" download="ep-09-zero-dollar-secret.mp4">⬇ Download MP4</a>
+        <button class="btn-ghost" onclick='copyCap(this, "EP 9/10 — Live on TV: 'Did your glow-up cost $50,000?' Leo: '$0. First AI scan on OZNARO is FREE!' 🤯 Rank #2. #oznaro #freeai #pixar")'>📋 Copy Caption</button>
+      </div>
+    </article>
+    <article class="card">
+      <div class="meta"><span class="pill">EP 10/10 • GLOBAL #1</span><span class="rk">⚡ #1 • 20.8s</span></div>
+      <h3>EP 10: GLOBAL #1 — Now It's Your Turn</h3>
+      <div class="vwrap"><video controls playsinline preload="metadata" poster="P10_global_1_skyline.jpg"><source src="ep-10-global-number-one.mp4" type="video/mp4"></video></div>
+      <div class="acts">
+        <a class="btn-gold" href="ep-10-global-number-one.mp4" download="ep-10-global-number-one.mp4">⬇ Download MP4</a>
+        <button class="btn-ghost" onclick='copyCap(this, "EP 10/10 — GRAND FINALE! 👑 From #999,482 to GLOBAL #1. Your free AI scan is waiting 👉 oznaro-app.github.io ⚡ #oznaro #global1 #pixar #legend")'>📋 Copy Caption</button>
+      </div>
+    </article></section>
     <footer><p>OZNARO Support • <a href="mailto:oznaro.destek@gmail.com">oznaro.destek@gmail.com</a></p></footer>
   </div>
-  <script>
-    function copyCap(btn, text) {
-      navigator.clipboard.writeText(text).then(() => {
-        const old = btn.textContent;
-        btn.textContent = "✅ Copied!";
-        setTimeout(() => btn.textContent = old, 1800);
-      });
-    }
-  </script>
+  <script>function copyCap(b,t){navigator.clipboard.writeText(t).then(()=>{const o=b.textContent;b.textContent='✅ Copied!';setTimeout(()=>b.textContent=o,1800);});}</script>
 </body>
 </html>
