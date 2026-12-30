@@ -72,6 +72,31 @@
           keys.forEach(function (k) { caches.delete(k); });
         }).catch(function () {});
       }
+      window.oznaroShareStoryPng = async function (base64Png, fileName, title, text) {
+        try {
+          var binary = atob(base64Png);
+          var len = binary.length;
+          var bytes = new Uint8Array(len);
+          for (var i = 0; i < len; i++) bytes[i] = binary.charCodeAt(i);
+          var blob = new Blob([bytes], { type: 'image/png' });
+          var file = new File([blob], fileName || 'oznaro_story_kart.png', { type: 'image/png' });
+          if (navigator.canShare && navigator.canShare({ files: [file] }) && navigator.share) {
+            await navigator.share({ files: [file], title: title || 'OZNARO AI', text: text || '' });
+            return 'shared';
+          }
+          var url = URL.createObjectURL(blob);
+          var a = document.createElement('a');
+          a.href = url;
+          a.download = fileName || 'oznaro_story_kart.png';
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          setTimeout(function () { URL.revokeObjectURL(url); }, 1500);
+          return 'downloaded';
+        } catch (e) {
+          return 'error';
+        }
+      };
     })();
   </script>
   <script src="flutter_bootstrap.js" async></script>
