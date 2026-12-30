@@ -100,5 +100,71 @@
     })();
   </script>
   <script src="flutter_bootstrap.js" async></script>
+  <style>
+    #oznaro-pwa-bar{position:fixed;left:12px;right:12px;bottom:14px;z-index:99999;display:none;align-items:center;gap:10px;padding:11px 13px;border-radius:16px;background:linear-gradient(135deg,#1d170b,#111117);border:1px solid rgba(212,175,55,.65);box-shadow:0 12px 32px rgba(0,0,0,.55);color:#f5f5f7;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+    #oznaro-pwa-bar .o-ico{width:38px;height:38px;border-radius:10px;flex-shrink:0}
+    #oznaro-pwa-bar .o-txt{flex:1;min-width:0}
+    #oznaro-pwa-bar .o-ttl{font-size:13px;font-weight:800;color:#f6e6ae;line-height:1.2}
+    #oznaro-pwa-bar .o-sub{font-size:11.5px;color:#d4d4d8;margin-top:2px;line-height:1.3}
+    #oznaro-pwa-bar .o-btn{background:#d4af37;color:#0a0a0e;border:0;border-radius:10px;padding:8px 13px;font-size:12px;font-weight:900;cursor:pointer;white-space:nowrap}
+    #oznaro-pwa-bar .o-x{background:transparent;color:#a1a1aa;border:0;font-size:18px;line-height:1;padding:4px 6px;cursor:pointer}
+  </style>
+  <div id="oznaro-pwa-bar" role="region" aria-label="OZNARO Uygulama Ekle">
+    <img class="o-ico" src="icons/Icon-192.png" alt="OZNARO">
+    <div class="o-txt">
+      <div class="o-ttl">OZNARO'yu Telefonuna Ekle</div>
+      <div class="o-sub" id="oznaro-pwa-sub">Mağaza gerekmeden 1 tıkla uygulama gibi kullan</div>
+    </div>
+    <button class="o-btn" id="oznaro-pwa-btn" type="button">Ekle</button>
+    <button class="o-x" id="oznaro-pwa-close" type="button" aria-label="Kapat">&times;</button>
+  </div>
+  <script>
+    (function () {
+      var bar = document.getElementById('oznaro-pwa-bar');
+      var btn = document.getElementById('oznaro-pwa-btn');
+      var sub = document.getElementById('oznaro-pwa-sub');
+      var cls = document.getElementById('oznaro-pwa-close');
+      if (!bar || !btn || !cls) return;
+      var standalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || window.navigator.standalone === true;
+      if (standalone) return;
+      try {
+        var until = parseInt(localStorage.getItem('oznaro_pwa_dismiss_until') || '0', 10);
+        if (Date.now() < until) return;
+      } catch (_) {}
+      var deferred = null;
+      var ua = navigator.userAgent || '';
+      var isIOS = /iPad|iPhone|iPod/.test(ua) && !window.MSStream;
+      var isMobile = isIOS || /Android|Mobile/i.test(ua);
+      function showBar() { bar.style.display = 'flex'; }
+      function dismiss(days) {
+        bar.style.display = 'none';
+        try { localStorage.setItem('oznaro_pwa_dismiss_until', String(Date.now() + days * 86400000)); } catch (_) {}
+      }
+      window.addEventListener('beforeinstallprompt', function (e) {
+        e.preventDefault();
+        deferred = e;
+        setTimeout(showBar, 2500);
+      });
+      window.addEventListener('appinstalled', function () { dismiss(365); });
+      if (isMobile) {
+        setTimeout(function () { if (bar.style.display !== 'flex') showBar(); }, 4000);
+      }
+      btn.addEventListener('click', function () {
+        if (deferred) {
+          deferred.prompt();
+          deferred.userChoice.then(function () { deferred = null; dismiss(30); }).catch(function () {});
+        } else if (isIOS) {
+          sub.textContent = 'Alttaki Paylaş (↑) ikonuna dokun → "Ana Ekrana Ekle" seç';
+          btn.textContent = 'Tamam';
+          btn.onclick = function () { dismiss(7); };
+        } else {
+          sub.textContent = 'Tarayıcı menüsü (⋮) → "Ana ekrana ekle" veya "Uygulamayı yükle"';
+          btn.textContent = 'Tamam';
+          btn.onclick = function () { dismiss(7); };
+        }
+      });
+      cls.addEventListener('click', function () { dismiss(7); });
+    })();
+  </script>
 </body>
 </html>
