@@ -92,6 +92,44 @@
           return 'error';
         }
       };
+      window.oznaroGetBrowserLocation = function () {
+        return new Promise(function (resolve) {
+          if (!navigator.geolocation) {
+            resolve(JSON.stringify({ ok: false, code: -1, message: 'Tarayıcınız konum özelliğini desteklemiyor.' }));
+            return;
+          }
+          function ok(pos) {
+            resolve(JSON.stringify({
+              ok: true,
+              lat: pos.coords.latitude,
+              lng: pos.coords.longitude,
+              code: 0,
+              message: 'Canlı konumunuz alındı.'
+            }));
+          }
+          function fail(err) {
+            var code = err && err.code ? err.code : 2;
+            var msg = code === 1
+              ? 'Tarayıcı konum izni kapalı. Adres çubuğundaki kilit/ayar simgesinden Konum -> İzin Ver yapın.'
+              : (code === 3
+                ? 'Konum zaman aşımına uğradı. Açık alanda veya Wi-Fi ile tekrar deneyin.'
+                : 'Cihaz konumu alınamadı. Konum servisini kontrol edip tekrar deneyin.');
+            resolve(JSON.stringify({ ok: false, code: code, message: msg }));
+          }
+          navigator.geolocation.getCurrentPosition(
+            ok,
+            function (err) {
+              if (err && err.code === 1) { fail(err); return; }
+              navigator.geolocation.getCurrentPosition(
+                ok,
+                fail,
+                { enableHighAccuracy: true, timeout: 15000, maximumAge: 60000 }
+              );
+            },
+            { enableHighAccuracy: false, timeout: 12000, maximumAge: 300000 }
+          );
+        });
+      };
     })();
   </script>
   <script src="flutter_bootstrap.js" async></script>
