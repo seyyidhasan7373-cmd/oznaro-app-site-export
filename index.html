@@ -199,5 +199,33 @@
       cls.addEventListener('click', function () { dismiss(7); });
     })();
   </script>
+  <style>
+    #oznaro-cookie-bar{position:fixed;left:12px;right:12px;top:12px;z-index:99998;display:none;align-items:center;gap:10px;padding:10px 14px;border-radius:14px;background:rgba(16,16,20,.96);border:1px solid rgba(212,175,55,.45);box-shadow:0 10px 28px rgba(0,0,0,.5);color:#e4e4e7;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;font-size:12px;line-height:1.35}
+    #oznaro-cookie-bar a{color:#e6c768;text-decoration:underline}
+    #oznaro-cookie-bar .c-btn{background:#d4af37;color:#0a0a0e;border:0;border-radius:9px;padding:7px 12px;font-size:12px;font-weight:800;cursor:pointer;white-space:nowrap}
+  </style>
+  <div id="oznaro-cookie-bar" role="region" aria-label="Çerez ve Gizlilik Bilgilendirmesi">
+    <div style="flex:1;min-width:0">
+      OZNARO yalnızca oturum güvenliği ve temel tercihler için zorunlu tarayıcı depolaması kullanır; reklam çerezi veya takip pikseli kullanmaz.
+      <a href="legal/kvkk-aydinlatma.html" target="_blank" rel="noopener">KVKK Aydınlatma (m.9/m.10)</a> •
+      <a href="legal/gizlilik-politikasi.html" target="_blank" rel="noopener">Gizlilik</a>
+    </div>
+    <button class="c-btn" id="oznaro-cookie-ok" type="button">Anladım</button>
+  </div>
+  <script>
+    (function () {
+      var bar = document.getElementById('oznaro-cookie-bar');
+      var ok = document.getElementById('oznaro-cookie-ok');
+      if (!bar || !ok) return;
+      try {
+        if (localStorage.getItem('oznaro_cookie_ack_v1') === '1') return;
+      } catch (_) {}
+      setTimeout(function () { bar.style.display = 'flex'; }, 900);
+      ok.addEventListener('click', function () {
+        bar.style.display = 'none';
+        try { localStorage.setItem('oznaro_cookie_ack_v1', '1'); } catch (_) {}
+      });
+    })();
+  </script>
 </body>
 </html>
