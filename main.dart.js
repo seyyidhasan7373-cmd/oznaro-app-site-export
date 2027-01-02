@@ -401,7 +401,7 @@ break
 default:s=null}s=A.I(s,t.N)
 return s},
 bVc(){var s=A.fh().b,r=s==null?null:s.canvasKitVariant
-s=A.bYF(A.bNw(B.aex,r==null?"auto":r))
+s=A.bYF(A.bNw(B.aey,r==null?"auto":r))
 return new A.u(s,new A.bnF(),A.x(s).i("u<1,k>"))},
 bXx(a,b){return b+a},
 ahL(){var s=0,r=A.q(t.m),q,p,o,n
@@ -18377,7 +18377,7 @@ r.toString
 A.ca(r)
 q=a.h(0,"swipeEdge")
 q.toString
-return new A.uK(s,r,B.aem[A.da(q)])},
+return new A.uK(s,r,B.aen[A.da(q)])},
 OJ:function OJ(a,b){this.a=a
 this.b=b},
 uK:function uK(a,b,c){this.a=a
@@ -20968,7 +20968,7 @@ if(a.as!==q)return q?-1:1
 return 0},
 bNm(a,b){var s=A.x(b).i("u<1,he>")
 s=A.I(new A.u(b,new A.asv(),s),s.i("ai.E"))
-return A.bME(!0,s,a,B.afn,!0,B.Yg,null)},
+return A.bME(!0,s,a,B.afo,!0,B.Yg,null)},
 bst(a){var s
 try{a.fi()}catch(s){a.a26()}a.w=B.aMU
 try{a.cg(A.bYz())}catch(s){}},
@@ -21660,7 +21660,7 @@ _.as=!0
 _.at=!1
 _.$ti=d},
 CQ(a,b){var s
-if(a.j(0,b))return new A.XR(B.afo)
+if(a.j(0,b))return new A.XR(B.afp)
 s=A.a([],t.fJ)
 A.cD()
 a.pO(new A.axR(b,A.aR(t.E),s))
@@ -28808,7 +28808,7 @@ case 4:s=l.a
 s===$&&A.b()
 s=A.cI(s,200)
 r=A.cI(A.arz(l,B.Ct,B.acS),24)
-q=A.cI(A.arz(l,B.Ct,B.aeW),32)
+q=A.cI(A.arz(l,B.Ct,B.aeX),32)
 p=A.cI(l.a,10)
 o=A.cI(l.a,12)
 l.d===$&&A.b()
@@ -28818,8 +28818,8 @@ break
 case 5:s=l.a
 s===$&&A.b()
 s=A.cI(A.LM(s+240),40)
-r=A.cI(A.arz(l,B.Cy,B.agP),24)
-q=A.cI(A.arz(l,B.Cy,B.agQ),32)
+r=A.cI(A.arz(l,B.Cy,B.agQ),24)
+q=A.cI(A.arz(l,B.Cy,B.agR),32)
 p=A.cI(l.a+15,8)
 o=A.cI(l.a+15,12)
 l.d===$&&A.b()
@@ -35665,13 +35665,13 @@ aGw:function aGw(){},
 aGx:function aGx(){},
 aGy:function aGy(){},
 bQ1(a){switch(a.a){case 0:return B.aho
-case 1:return B.agI
-case 2:return B.ags
+case 1:return B.agJ
+case 2:return B.agt
 case 9:return B.aeg
 case 10:return B.ae9
-case 3:return B.ag7
-case 4:return B.aeX
-case 5:return B.aeH
+case 3:return B.ag8
+case 4:return B.aeY
+case 5:return B.aeI
 case 6:return B.abl
 case 7:return B.adj
 case 8:return B.abX
@@ -35691,7 +35691,7 @@ _.e=e
 _.r=f
 _.w=g
 _.x=h},
-bZb(a){return B.b.kg(B.CD,new A.bpH(a),new A.bpI())},
+bZb(a){return B.b.kg(B.CQ,new A.bpH(a),new A.bpI())},
 bqy(a,b){var s={}
 s.a=b
 A.eL(null,new A.bqG(s),a,!0,null,null,!0,t.z)},
@@ -35947,7 +35947,7 @@ p=J.X(p==null?"":p)
 o=t.j
 if(o.b(a4.h(0,"items"))){o=J.WQ(o.a(a4.h(0,"items")),t.a)
 o=A.fZ(o,A.bXs(),o.$ti.i("B.E"),t.D3)
-o=A.I(o,A.w(o).i("B.E"))}else o=B.afA
+o=A.I(o,A.w(o).i("B.E"))}else o=B.afB
 n=typeof a4.h(0,c)=="number"?A.ca(a4.h(0,c)):0
 m=typeof a4.h(0,b)=="number"?A.ca(a4.h(0,b)):0
 l=typeof a4.h(0,a)=="number"?A.ca(a4.h(0,a)):0
@@ -36096,10 +36096,10 @@ _.b=d},
 atP:function atP(a,b,c){this.c=a
 this.a=b
 this.b=c},
-bCU(a){return B.b.kg(B.afG,new A.aPo(a),new A.aPp())},
+bCU(a){return B.b.kg(B.afH,new A.aPo(a),new A.aPp())},
 bLv(a){return B.b.kg(B.nK,new A.anP(a),new A.anQ())},
 bLw(a){return B.b.kg(B.abt,new A.ao1(a),new A.ao2())},
-bPY(a){return B.b.kg(B.agi,new A.aEu(a),new A.aEv())},
+bPY(a){return B.b.kg(B.agj,new A.aEu(a),new A.aEv())},
 aFa(a){return B.b.kg(B.acY,new A.aFb(a),new A.aFc())},
 bM7(a){return B.b.kg(B.acL,new A.api(a),new A.apj())},
 pj:function pj(a,b,c,d){var _=this
@@ -39695,10 +39695,10 @@ _.e=e
 _.f=f},
 aiC:function aiC(a){this.a=a},
 bL4(a){var s=B.c.P(a).toUpperCase()
-if(s==="TR")return B.ah3
+if(s==="TR")return B.ah4
 if(s==="GB")return B.acq
-if(s==="DE"||s==="FR")return B.ahc
-return B.aeI},
+if(s==="DE"||s==="FR")return B.ahd
+return B.aeJ},
 bL_(a,b,c){var s,r,q,p,o,n,m,l,k,j,i,h,g={},f=A.x(a).i("D<1>"),e=A.I(new A.D(a,new A.aiK(b),f),f.i("B.E"))
 f=A.x(e).i("D<1>")
 s=new A.D(e,new A.aiL(),f).gJ(0)
@@ -40647,7 +40647,7 @@ o+=q.d*l}k=B.j.a6(B.e.ak((s*B.e.a6(500+o,0,1000)+5000)/(s+10)),0,1000)
 B.b.c6(h,new A.aIe())
 j=c<0?0:c
 s=h.length
-return new A.aIf(b,k,e,j,s,s<5,n,A.bR6(k),B.afy,A.dg(h,0,A.eg(20,"count",t.S),t.wv).dT(0))},
+return new A.aIf(b,k,e,j,s,s<5,n,A.bR6(k),B.afz,A.dg(h,0,A.eg(20,"count",t.S),t.wv).dT(0))},
 aIe:function aIe(){},
 YB:function YB(a,b,c,d,e){var _=this
 _.b=a
@@ -42369,7 +42369,7 @@ awC(a){var s=a/100
 return(s<=0.0031308?s*12.92:1.055*Math.pow(s,0.4166666666666667)-0.055)*255},
 bsZ(a){var s=Math.pow(Math.abs(a),0.42)
 return A.yl(a)*400*s/(s+27.13)},
-bt_(a){var s=A.btg(a,B.agO),r=A.bsZ(s[0]),q=A.bsZ(s[1]),p=A.bsZ(s[2])
+bt_(a){var s=A.btg(a,B.agP),r=A.bsZ(s[0]),q=A.bsZ(s[1]),p=A.bsZ(s[2])
 return Math.atan2((r+q-2*p)/9,(11*r+-12*q+p)/11)},
 bOg(a,b){var s,r,q,p,o,n=B.j.bj(b,4)<=1?0:100,m=(b&1)===0?0:100
 if(b<4){s=(a-n*0.7152-m*0.0722)/0.2126
@@ -42682,7 +42682,7 @@ if(o>=5&&m>=5)e.push(B.ar4)
 if(m>=15&&l>=5)e.push(B.ar2)
 return new A.aGd(q,a.a,m,f,e)},
 bB6(a,b){var s,r,q=(B.c.P(b)+" "+B.c.P(a)).toLowerCase()
-for(s=0;s<34;++s){r=B.agW[s]
+for(s=0;s<34;++s){r=B.agX[s]
 if(A.eB(q,r,0))return'Yasakl\u0131, sahte/taklit veya mevzuata ayk\u0131r\u0131 \xfcr\xfcn terimi ("'+r+'") tespit edildi. OZNARO kiral\u0131k ma\u011faza politikas\u0131 gere\u011fi bu \xfcr\xfcn yay\u0131nlanamaz.'}return null},
 ahN(a,b,c,d){return A.bYk(a,b,c,d)},
 bYk(a,b,c,d){var s=0,r=A.q(t.N),q,p=2,o=[],n,m,l,k
@@ -43744,7 +43744,7 @@ Ev(){var s=this.as
 s===$&&A.b()
 return s},
 Ew(a,b,c,d){var s,r,q,p
-if(a<0||b<0)return B.afF
+if(a<0||b<0)return B.afG
 s=this.a
 s===$&&A.b()
 s=s.a
@@ -43763,7 +43763,7 @@ l.push(new A.i2(n[0],n[1],n[2],n[3],B.u_[m]))}return l},
 eA(a){var s,r,q=this.a
 q===$&&A.b()
 s=q.a.getGlyphPositionAtCoordinate(a.a,a.b)
-r=B.aeq[J.bc(s.affinity.value)]
+r=B.aer[J.bc(s.affinity.value)]
 return new A.aZ(J.bc(s.pos),r)},
 Y2(a){var s=this.a
 s===$&&A.b()
@@ -47668,7 +47668,7 @@ j(a,b){if(b==null)return!1
 if(!(b instanceof A.tK))return!1
 return b.d===this.d&&b.b==this.b&&A.kY(b.c,this.c)},
 gB(a){var s=this,r=s.c
-return A.a1(s.d,s.a,s.b,A.c8(r==null?B.afk:r),B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a)},
+return A.a1(s.d,s.a,s.b,A.c8(r==null?B.afl:r),B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a)},
 $im8:1}
 A.tL.prototype={
 apj(a,b,c,d){var s=this,r=A.bM9(a,s,"BackendImage",new A.asS(),new A.asT(),t.ay,t.u2)
@@ -50029,14 +50029,14 @@ awi(){var s=this,r=s.r
 if(r==null){r=s.r=new A.X0(s.c)
 r.d=new A.atf(s)}return r},
 WU(a){var s,r=this
-if(B.b.l(B.ahe,a.type)){s=r.awi()
+if(B.b.l(B.ahf,a.type)){s=r.awi()
 s.toString
 s.saQA(r.c.$0().dz(5e5))
 if(r.f!==B.Aw){r.f=B.Aw
 r.a4Z()}}return r.d.a.ajD(a)},
 a4Z(){var s,r
 for(s=this.w,r=0;r<s.length;++r)s[r].$1(this.f)},
-ajC(a){if(B.b.l(B.af6,a))return this.f===B.nl
+ajC(a){if(B.b.l(B.af7,a))return this.f===B.nl
 return!1}}
 A.atg.prototype={
 $0(){return new A.aL(Date.now(),0,!1)},
@@ -58134,7 +58134,7 @@ if(s==null||s.length<a)s=this.c=new Uint8Array(a)
 return J.lT(B.aE.gcB(s),s.byteOffset,a)}}
 A.aUb.prototype={
 F(a,b){this.P3(b,0,J.by(b),!1)},
-aI(){this.P3(B.afj,0,0,!0)}}
+aI(){this.P3(B.afk,0,0,!0)}}
 A.aTq.prototype={
 P3(a,b,c,d){var s=this.b.UK(a,b,c,d)
 if(s!=null)this.a.F(0,A.kJ(s,0,null))
@@ -62609,23 +62609,23 @@ s.b3(a,[b.a,b.b])}else if(b instanceof A.HN){a.b2(152)
 s.b3(a,[b.a,b.b,b.c])}else s.akK(a,b)},
 jf(a,b){var s,r,q,p,o,n,m,l,k,j,i,h=this,g=null
 switch(a){case 129:s=A.d3(h.bv(b))
-return s==null?g:B.af2[s]
+return s==null?g:B.af3[s]
 case 130:s=A.d3(h.bv(b))
 return s==null?g:B.adO[s]
 case 131:s=A.d3(h.bv(b))
 return s==null?g:B.adE[s]
 case 132:s=A.d3(h.bv(b))
-return s==null?g:B.agT[s]
+return s==null?g:B.agU[s]
 case 133:s=A.d3(h.bv(b))
 return s==null?g:B.acH[s]
 case 134:s=A.d3(h.bv(b))
-return s==null?g:B.ah_[s]
+return s==null?g:B.ah0[s]
 case 135:s=A.d3(h.bv(b))
-return s==null?g:B.agu[s]
+return s==null?g:B.agv[s]
 case 136:s=A.d3(h.bv(b))
 return s==null?g:B.adY[s]
 case 137:s=A.d3(h.bv(b))
-return s==null?g:B.agr[s]
+return s==null?g:B.ags[s]
 case 138:r=h.bv(b)
 r.toString
 t.W.a(r)
@@ -66295,7 +66295,7 @@ s.b3(a,b.e9())}else if(b instanceof A.KW){a.b2(148)
 s.b3(a,b.e9())}else s.zN(a,b)},
 jf(a,b){var s,r,q,p,o,n,m,l,k,j=this,i=null
 switch(a){case 129:s=A.d3(j.bv(b))
-return s==null?i:B.agG[s]
+return s==null?i:B.agH[s]
 case 130:r=j.bv(b)
 r.toString
 r=J.bT(t.W.a(r),0)
@@ -68002,7 +68002,7 @@ case 11:s=13
 return A.fr(b.D(),$async$$0,r)
 case 13:if(!b5){s=12
 break}l=b.gR()
-k=B.agB[J.bT(l,"taskState")]
+k=B.agC[J.bT(l,"taskState")]
 s=k===B.vY?14:15
 break
 case 14:a8.b=!0
@@ -73988,7 +73988,7 @@ ga5L(){var s=this.f
 return s==null?this.f=this.a.c.aaP():s},
 gVT(){var s,r,q,p=this,o=p.gl9(),n=p.r
 if(n!=null&&o.j(0,p.w))return n
-if(!isFinite(o.a)||!isFinite(o.b))s=B.afl
+if(!isFinite(o.a)||!isFinite(o.b))s=B.afm
 else if(o.j(0,B.q))s=p.ga5L()
 else{r=p.ga5L()
 q=A.x(r).i("u<1,ug>")
@@ -75234,8 +75234,8 @@ s=r.a0
 r.dn=s==null?null:s.gET()
 a.a=!1},
 qK(a,b,c){var s,r,q,p,o=this
-o.ho=A.bBA(o.ho,B.CN)
-o.hp=A.bBA(o.hp,B.CN)
+o.ho=A.bBA(o.ho,B.CM)
+o.hp=A.bBA(o.hp,B.CM)
 s=o.ho
 r=s!=null&&!s.gah(s)
 s=o.hp
@@ -79052,7 +79052,7 @@ break A}q=l
 g=q
 if(q){q=B.asD
 break A}q=!1===g
-if(q){q=B.as4
+if(q){q=B.as5
 break A}q=a}f=q.a
 e=a
 d=q.b
@@ -84693,7 +84693,7 @@ $1(a){return a.i0()},
 $S:904}
 A.ane.prototype={
 x6(a,b){var s=this.gaNg(),r=A.buc(a)
-$.dA().FF(r,new A.a6s(new A.ec(s,new A.anf(),s.$ti.i("ec<1,mz>")),b.a,b.b,!1,b.d,b.e,b.f,b.r,b.w,b.x,!0,b.z,b.Q,b.as,b.at,!0,B.A,B.afp,null,!1))
+$.dA().FF(r,new A.a6s(new A.ec(s,new A.anf(),s.$ti.i("ec<1,mz>")),b.a,b.b,!1,b.d,b.e,b.f,b.r,b.w,b.x,!0,b.z,b.Q,b.as,b.at,!0,B.A,B.afq,null,!1))
 return r}}
 A.anf.prototype={
 $1(a){return a.gjH()},
@@ -84743,7 +84743,7 @@ break
 case 1:return A.o(q,r)}})
 return A.p($async$Qo,r)},
 avY(a,b){var s,r,q,p
-if(a===b)return B.afB
+if(a===b)return B.afC
 s=A.a([],t.QP)
 if(a==null)s.push(b)
 else{r=B.b.fU(B.kL,a)
@@ -86798,7 +86798,7 @@ fn(a){return this.c.$1(a)}}
 A.air.prototype={
 adP(a,b,c){return a.Ax(b,c)},
 aU2(a,b,c){if(a.Ay(b,c))return new A.ad(!0,a.Ax(b,c))
-return B.ase}}
+return B.asf}}
 A.wq.prototype={
 Y(){return new A.PU(A.aR(t.od),new A.Q())}}
 A.ais.prototype={
@@ -86982,7 +86982,7 @@ A.qW.prototype={}
 A.a29.prototype={
 ps(a,b){var s,r,q,p,o,n=$.aq.u$.d.c
 if(n==null||n.e==null)return!1
-for(s=t.vz,r=0;r<2;++r){q=B.af7[r]
+for(s=t.vz,r=0;r<2;++r){q=B.af8[r]
 p=n.e
 p.toString
 o=A.brH(p,q,s)
@@ -87094,7 +87094,7 @@ this.h5()}}
 A.vx.prototype={
 k(a){return"Entry#"+A.c5(this)+"("+this.d.k(0)+")"}}
 A.HZ.prototype={
-Y(){return new A.Q_(A.aR(t.mf),B.afE,null,null)},
+Y(){return new A.Q_(A.aR(t.mf),B.afF,null,null)},
 aZH(a,b){return this.w.$2(a,b)},
 aUB(a,b){return this.x.$2(a,b)}}
 A.Q_.prototype={
@@ -87327,7 +87327,7 @@ r=m.gaBx()
 q=m.a
 q=q.ch
 q.toString
-p=A.bAP(B.n,r,s,q,A.bGb(),m.gaDE(),l,m.gaED(),B.afC,!0,"nav",B.aKp)
+p=A.bAP(B.n,r,s,q,A.bGb(),m.gaDE(),l,m.gaED(),B.afD,!0,"nav",B.aKp)
 k.a=p
 s=p}else m.a.toString
 if(s!=null)k.a=A.bzx(!0,s,"Navigator Scope",!0,l,l,l,l)
@@ -90178,7 +90178,7 @@ h.SI()
 r=h.gawW()
 q=q.CH
 h.e!==$&&A.aH()
-h.e=new A.a3y(f,new A.cB(B.aj5,l),new A.yb(),p,B.el,0,k,h.gaAa(),h.gaAc(),r,B.el,0,j,h.gaA4(),h.gaA6(),r,i,B.afq,s,g.CW,g.cx,g.cy,o,g,n,m,g.x,q,new A.Yr(),new A.Yr())
+h.e=new A.a3y(f,new A.cB(B.aj5,l),new A.yb(),p,B.el,0,k,h.gaAa(),h.gaAc(),r,B.el,0,j,h.gaA4(),h.gaA6(),r,i,B.afr,s,g.CW,g.cx,g.cy,o,g,n,m,g.x,q,new A.Yr(),new A.Yr())
 return h},
 GG(a,b){var s,r,q,p=this,o=p.a.c,n=o.a.a.length
 if(n<a.b||n<a.a)return
@@ -92001,9 +92001,9 @@ switch(b.a){case 0:o=B.asB
 break
 case 2:o=B.asC
 break
-case 3:o=B.asd
+case 3:o=B.ase
 break
-case 1:o=B.asf
+case 1:o=B.asg
 break}s=o.a
 q.b=s
 r=o.b
@@ -93878,7 +93878,7 @@ j(a,b){var s=this
 if(b==null)return!1
 if(J.ao(b)!==A.y(s))return!1
 return b instanceof A.U&&b.a===s.a&&b.b==s.b&&b.d===s.d&&A.dz(null,null)},
-gB(a){return A.a1(this.a,this.b,null,this.d,A.c8(B.afm),B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a)},
+gB(a){return A.a1(this.a,this.b,null,this.d,A.c8(B.afn),B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a)},
 k(a){return"IconData(U+"+B.c.ew(B.j.jJ(this.a,16).toUpperCase(),5,"0")+")"}}
 A.xN.prototype={
 cR(a){return!this.w.j(0,a.w)},
@@ -95417,7 +95417,7 @@ a=a8?a2:a4.fx
 if(a==null)a=a3.b.f.z
 a4=a8?a2:a4.fy
 if(a4==null)a4=a3.b.f.Q
-a0=new A.LO(a5,a7,s,r,m,q,p,a6,f===!0,o,n,h,g,l,k,j,i,e,new A.BY(a2),B.afs,d===!0,c,b,a,a4,A.bPj(a3))
+a0=new A.LO(a5,a7,s,r,m,q,p,a6,f===!0,o,n,h,g,l,k,j,i,e,new A.BY(a2),B.aft,d===!0,c,b,a,a4,A.bPj(a3))
 if(!a0.j(0,a1.e))a1.E(new A.bdl(a1,a0))},
 Jn(){if(this.d==null)this.wU()},
 Uq(){this.wU()},
@@ -96270,7 +96270,7 @@ G(a){var s,r,q=this,p=null,o=q.gazu(),n=A.os(a),m=q.cf$,l=q.d
 l===$&&A.b()
 s=q.a.ay
 if(l.gZ()==null){r=q.ga_B()
-r=J.oG(r.slice(0),A.x(r).c)}else r=B.afD
+r=J.oG(r.slice(0),A.x(r).c)}else r=B.afE
 return A.bzK(new A.f2(new A.aDN(q,a),A.y8(B.dD,new A.WT(!1,A.bsQ(A.m5(!0,p,A.PA(m,new A.DH(r,s,l)),p,p,p,q.y,!1,p,p,p,p,p,!0),p,n),p),p,o,q.gaDa(),p,p,p,p,o),p,t.w3))}}
 A.aDI.prototype={
 $1(a){var s,r=this.a
@@ -100101,13 +100101,13 @@ return!1}return!0},
 BI(){this.fr.BI()
 this.SH()},
 SH(){var s,r,q,p,o,n,m=this,l=m.w
-switch(l.a.c.a){case 0:s=B.asr
+switch(l.a.c.a){case 0:s=B.ass
 break
-case 2:s=B.asg
+case 2:s=B.ash
 break
-case 3:s=B.asb
+case 3:s=B.asc
 break
-case 1:s=B.as8
+case 1:s=B.as9
 break
 default:s=null}r=s.a
 q=null
@@ -102308,7 +102308,7 @@ r.HY()
 return s.b4()},
 m(){var s,r,q,p,o=this
 for(s=o.b,r=s.length,q=o.gQq(),p=0;p<s.length;s.length===r||(0,A.O)(s),++p)s[p].M(q)
-o.b=B.afr
+o.b=B.afs
 o.y=!1
 o.e7()},
 hl(a,b){return a.r0(b)},
@@ -107297,7 +107297,7 @@ return!0}else if(o.at!=null)a.F(0,p)
 if(q>e)return this.RR(a,s,r,q,e)
 return!1},
 RS(a,b,c,d,e){var s,r,q,p,o,n,m,l,k,j,i
-for(s=d+1,r=s<e,q=2*b,p=2*c,o=this.a,n=this.e,m=0;m<4;++m){l=B.agZ[m]
+for(s=d+1,r=s<e,q=2*b,p=2*c,o=this.a,n=this.e,m=0;m<4;++m){l=B.ah_[m]
 k=q+l.a
 l=p+l.b
 j=new A.hp(s,k,l)
@@ -107570,7 +107570,7 @@ p.n(0,"x",B.e.k(r))
 q=b.b
 p.n(0,"y",B.e.k(q))
 p.n(0,"z",B.j.k(s))
-r=B.aeT[B.e.bj(r+q,3)]
+r=B.aeU[B.e.bj(r+q,3)]
 p.n(0,"s",r)
 r=c.dx
 r===$&&A.b()
@@ -107683,7 +107683,7 @@ d=k==null?null:A.ahF().b
 c=null
 if(d!=null){c=d
 b1=c.E9()
-a7=B.CF[A.oX(b1)-1]
+a7=B.CE[A.oX(b1)-1]
 b2=A.dw(b1)<=9?"0":""
 b3=B.j.k(A.dw(b1))
 b4=B.kF[A.cg(b1)-1]
@@ -110160,7 +110160,7 @@ r=n.cx
 n=n.k1
 q=p.gaCp()
 p.a.toString
-return new A.PM(o,o,o,new A.bd_(),o,o,o,o,o,m,B.am5,o,o,o,B.CM,p.gaCH(),r,o,B.aCm,s,n,q,o,o,B.tX,!1,!1,o,o,o,new A.xG(p,t.bT))},
+return new A.PM(o,o,o,new A.bd_(),o,o,o,o,o,m,B.am5,o,o,o,B.CL,p.gaCH(),r,o,B.aCm,s,n,q,o,o,B.tX,!1,!1,o,o,o,new A.xG(p,t.bT))},
 G(a){var s,r=this.arW(a)
 this.a.toString
 s=this.d
@@ -110491,7 +110491,7 @@ A.FK.prototype={
 K(){return"_CornerId."+this.b}}
 A.rF.prototype={}
 A.Dn.prototype={
-oB(){var s,r,q,p=this,o=A.bWu(B.aeQ,new A.aBP(p,p.b.gbg().V(0,p.a.gbg()))),n=p.a
+oB(){var s,r,q,p=this,o=A.bWu(B.aeR,new A.aBP(p,p.b.gbg().V(0,p.a.gbg()))),n=p.a
 n.toString
 s=o.a
 r=p.wd(n,s)
@@ -111981,7 +111981,7 @@ p=q.ax
 if(p!=null)p.ap()
 q.e7()}this.ao()},
 atP(a,b,c){var s,r,q=null,p=A.a([],t.p)
-for(s=0;p.length<7;s=(s+1)%7){r=B.afM[s]
+for(s=0;p.length<7;s=(s+1)%7){r=B.afN[s]
 this.a.toString
 p.push(new A.m2(!0,new A.eW(B.T,q,q,A.e(r,q,q,q,q,b,q,q,q),q),q))}return p},
 G(a3){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0=this,a1=null,a2=A.dW(a3,B.b3,t.A)
@@ -114191,7 +114191,7 @@ if((g?A.w(m).i("bF.T").a(k):k)==null)m=""
 else{b.a.toString
 m=g?A.w(m).i("bF.T").a(k):k
 m.toString
-m=B.CF[A.oX(m)-1]+", "+B.kF[A.cg(m)-1]+" "+A.dw(m)}k=A.bx(a2,B.aT)
+m=B.CE[A.oX(m)-1]+", "+B.kF[A.cg(m)-1]+" "+A.dw(m)}k=A.bx(a2,B.aT)
 k=k==null?a:k.gc5()
 k=(k==null?B.aH:k).lB(0,3).aN(14)
 f=b.au6(a2).aj(0,k/14)
@@ -114293,14 +114293,14 @@ A.ada.prototype={
 qW(){return this.cy},
 xx(a){this.N()},
 nV(a){a.toString
-return B.aeE[A.da(a)]},
+return B.aeF[A.da(a)]},
 oh(){var s=this.y
 return(s==null?A.w(this).i("bF.T").a(s):s).a}}
 A.ad9.prototype={
 qW(){return this.cy},
 xx(a){this.N()},
 nV(a){a.toString
-return B.agA[A.da(a)]},
+return B.agB[A.da(a)]},
 oh(){var s=this.y
 return(s==null?A.w(this).i("bF.T").a(s):s).a}}
 A.a7W.prototype={
@@ -114643,7 +114643,7 @@ return new A.Gv(s.d,s.c,null)},
 $S:708}
 A.Gv.prototype={
 G(a){var s=null
-return A.bzK(A.bAP(B.r,s,s,B.CM,A.bGb(),s,new A.bdI(this),s,A.a([new A.A9(this.d,s,s)],t.Ql),!1,s,B.aKq))}}
+return A.bzK(A.bAP(B.r,s,s,B.CL,A.bGb(),s,new A.bdI(this),s,A.a([new A.A9(this.d,s,s)],t.Ql),!1,s,B.aKq))}}
 A.bdI.prototype={
 $2(a,b){this.a.c.$1(b)
 return!1},
@@ -119163,7 +119163,7 @@ r.toString
 a.$1(r)}},
 atd(a,b,c){var s,r,q,p,o,n,m,l,k,j,i=null,h=this.cH$,g=h.h(0,B.e6)
 A:{if(g instanceof A.P){g=new A.ad(c.$2(g,a),b.$2(g,a))
-break A}if(g==null){g=B.arS
+break A}if(g==null){g=B.arT
 break A}g=i}s=g.a
 r=i
 q=g.b
@@ -120351,7 +120351,7 @@ return s.b}}
 A.nR.prototype={
 K(){return"_ListTileSlot."+this.b}}
 A.aak.prototype={
-gNG(){return B.aeB},
+gNG(){return B.aeC},
 Tu(a){var s,r=this
 switch(a.a){case 0:s=r.d
 break
@@ -120716,7 +120716,7 @@ r.f=s.d},
 $S:0}
 A.a0j.prototype={
 G(a){var s=this.c.U(0,new A.j(0,40.95))
-return A.bBv(A.BK(null,B.X2,!0),B.r,new A.Dk(1,B.ag4,new A.bP(B.Rn,B.N)),s,1.25,B.awH)}}
+return A.bBv(A.BK(null,B.X2,!0),B.r,new A.Dk(1,B.ag5,new A.bP(B.Rn,B.N)),s,1.25,B.awH)}}
 A.VZ.prototype={
 m(){var s=this,r=s.bu$
 if(r!=null)r.M(s.gh4())
@@ -121873,7 +121873,7 @@ $R:3,
 $S:347}
 A.a1C.prototype={
 aqy(a){var s=t.Tr
-s=A.I(new A.u(B.aeN,new A.aF2(a),s),s.i("ai.E"))
+s=A.I(new A.u(B.aeO,new A.aF2(a),s),s.i("ai.E"))
 return s},
 j(a,b){if(b==null)return!1
 if(this===b)return!0
@@ -122063,7 +122063,7 @@ q=this.a
 n=A.Ba(new A.eO(new A.at(0,1/0,48,1/0),new A.Z(B.fj,new A.dr(B.cV,m,m,q.Q,m),m),m),B.aB,B.a_,o)
 return new A.qA(A.bA(m,!0,m,A.cp(!1,m,!0,A.bAm(n,B.X,m,o),m,!0,m,m,m,m,m,new A.a8I(m,s.y),m,m,m,m,this.gVi(),m,m,m,m,m,m,m),!1,m,!0,m,!1,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,B.vo,m,m,m,m,m,m,m,m,B.W,m),m)}}
 A.GG.prototype={
-Y(){return new A.SP(B.afu,this.$ti.i("SP<1>"))}}
+Y(){return new A.SP(B.afv,this.$ti.i("SP<1>"))}}
 A.SP.prototype={
 al(){this.az()
 this.a74()},
@@ -124957,7 +124957,7 @@ gLD(){return 14},
 gapd(){return 48},
 gape(){return 40},
 ga_d(){return 52},
-gMk(){return B.CI},
+gMk(){return B.CH},
 gyN(){return 32},
 gyP(){return 52},
 gMw(){return B.aww},
@@ -125646,7 +125646,7 @@ gd2(){return new A.ay(new A.bkT(this),t.g)},
 gIi(){return 14},
 gKv(){return 14},
 gLD(){return 14},
-gMk(){return B.ah7},
+gMk(){return B.ah8},
 gyN(){return 31},
 gyP(){return 51},
 gMw(){return B.aws},
@@ -128440,7 +128440,7 @@ A.bpH.prototype={
 $1(a){return a.a===this.a},
 $S:790}
 A.bpI.prototype={
-$0(){return B.b.gT(B.CD)},
+$0(){return B.b.gT(B.CQ)},
 $S:791}
 A.bqG.prototype={
 $1(a){return new A.f6(new A.bqF(this.a),null)},
@@ -128451,7 +128451,7 @@ return new A.xd(0.78,0.45,0.94,!1,new A.bqE(s,a,b,A.bZb(s.a)),null)},
 $S:793}
 A.bqE.prototype={
 $2(a,b){var s,r,q=this,p=null,o=q.b,n=t.p,m=A.a_(A.a([B.a5R,B.I,B.a0d,A.cb(p,p,p,B.tJ,p,p,new A.bqB(o),p,p,p,p,p)],n),B.k,B.h,B.i,0,p),l=t.ur
-l=A.I(new A.u(B.ag2,new A.bqC(q.a,q.c),l),l.i("ai.E"))
+l=A.I(new A.u(B.ag3,new A.bqC(q.a,q.c),l),l.i("ai.E"))
 l=A.f5(A.a_(l,B.k,B.h,B.i,0,p),p,B.t,B.cA,p,B.ai)
 s=q.d
 r=A.a([A.e(s.b,p,p,p,p,B.en,p,p,p),B.ab,A.e("Son g\xfcncelleme: "+s.c,p,p,p,p,B.bV,p,p,p),B.B],n)
@@ -128954,7 +128954,7 @@ r=A.b5(s,r)
 a5=A.bh(a3,B.A,!1,a3,!0,B.r,a3,A.bi(),a5,a3,a3,a3,a3,a3,2,A.kA(a3,a3,a3,a3,a3,a3,a3,a3,!0,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,"\u0130\u015fletme, \u015fehir veya kategori ara...",a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,!0,!0,!1,a3,B.tL,a3,a3,a3,a3,a3,a3,a5.a.a.length===0?a3:A.cb(a3,a3,a3,B.BL,a3,a3,new A.aS0(a2),a3,a3,a3,a3,a3),a3,a3,a3,a3,a3,a3),B.t,!0,a3,a3,!0,a3,!1,a3,B.Q,a3,a3,a3,a3,a3,a3,a3,a3,1,a3,a3,!1,"\u2022",a3,new A.aS1(a2),a3,a3,a3,!1,a3,a3,!1,a3,!0,a3,B.M,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,!0,B.J,a3,B.S,a3,a3,a3,a3)
 s=t.p
 q=A.a([],s)
-for(n=0;n<4;++n){m=B.afH[n]
+for(n=0;n<4;++n){m=B.afI[n]
 q.push(A.cG(a3,A.e(m.b,a3,a3,a3,a3,a3,a3,a3,a3),a3,new A.aRv(a2,m),a2.w===m.a,a3))}a5=A.a([new A.ch("T\xfcm \u0130\u015fletmeler ("+a6+"/"+r.length+")",a3,a3,a3),B.K,a5,B.u,A.bX(B.a4,q,B.ae,6,6),B.B],s)
 if(o.length===0)a5.push(B.aJI)
 else B.b.t(a5,new A.u(o,new A.aRw(a9),A.x(o).i("u<1,c>")))
@@ -129503,7 +129503,7 @@ r=A.I(new A.u(A.a([0,5,10,20,50],t.t),new A.aS8(k,b),r),r.i("ai.E"))
 q=n.a
 p=n.d
 o=t.p
-r=A.f5(A.W(A.a([s,B.K,B.aI3,B.V,A.bX(B.a4,r,B.ae,6,6),B.u,A.bh(m,B.A,!1,m,!0,B.r,m,A.bi(),k,m,m,m,m,m,2,B.a9i,B.t,!0,m,m,!0,m,!1,m,B.Q,m,m,m,m,B.cD,m,m,m,1,m,m,!1,"\u2022",m,m,m,m,m,!1,m,m,!1,m,!0,m,B.M,m,m,m,m,m,m,m,m,m,m,m,m,!0,B.J,m,B.S,m,m,m,m),B.K,A.pZ(B.a9_,q.a,!1,B.ahh,new A.aS9(q,b),t.hQ),B.K,A.bh(m,B.A,!1,m,!0,B.r,m,A.bi(),p,m,m,m,m,m,2,B.a8V,B.t,!0,m,m,!0,m,!1,m,B.Q,m,m,m,m,m,m,m,m,3,m,m,!1,"\u2022",m,m,m,m,m,!1,m,m,!1,m,!0,m,B.M,m,m,m,m,m,m,m,m,m,m,m,m,!0,B.J,m,B.S,m,m,m,m)],o),B.a6,B.h,B.R),m,B.t,m,m,B.O)
+r=A.f5(A.W(A.a([s,B.K,B.aI3,B.V,A.bX(B.a4,r,B.ae,6,6),B.u,A.bh(m,B.A,!1,m,!0,B.r,m,A.bi(),k,m,m,m,m,m,2,B.a9i,B.t,!0,m,m,!0,m,!1,m,B.Q,m,m,m,m,B.cD,m,m,m,1,m,m,!1,"\u2022",m,m,m,m,m,!1,m,m,!1,m,!0,m,B.M,m,m,m,m,m,m,m,m,m,m,m,m,!0,B.J,m,B.S,m,m,m,m),B.K,A.pZ(B.a9_,q.a,!1,B.ahi,new A.aS9(q,b),t.hQ),B.K,A.bh(m,B.A,!1,m,!0,B.r,m,A.bi(),p,m,m,m,m,m,2,B.a8V,B.t,!0,m,m,!0,m,!1,m,B.Q,m,m,m,m,m,m,m,m,3,m,m,!1,"\u2022",m,m,m,m,m,!1,m,m,!1,m,!0,m,B.M,m,m,m,m,m,m,m,m,m,m,m,m,!0,B.J,m,B.S,m,m,m,m)],o),B.a6,B.h,B.R),m,B.t,m,m,B.O)
 return A.fj(A.a([A.cU(B.bW,new A.aSa(a),m),A.d7(B.aJ3,new A.aSb(q,k,n.e,l,p,a,n.f),m)],o),r,B.aHZ)},
 $S:48}
 A.aS8.prototype={
@@ -129854,9 +129854,9 @@ k=A.S(12)
 j=e.p1.CW
 i=j?"Kay\u0131t sonras\u0131 salonunuz onay beklemeden hemen a\xe7\u0131l\u0131r.":"Kay\u0131t sonras\u0131 ba\u015fvurunuz y\xf6netici incelemesine g\xf6nderilir."
 B.b.t(m,A.a([B.u,A.a3(g,A.e(i,g,g,g,g,A.b3(g,g,j?B.U:B.aC,g,g,g,g,g,g,g,g,11.5,g,g,g,g,g,!0,g,g,g,g,g,g,g,g),g,g,g),B.n,g,g,new A.a0(l,g,g,k,g,g,B.o),g,g,g,B.cu,g,g,g)],n))}m.push(B.B)
-m.push(A.bh(g,B.agn,!1,g,!0,B.r,g,A.bi(),h.d,g,g,g,g,g,2,A.kA(g,g,g,g,g,g,g,g,!0,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,s.ik("full_name"),g,!0,!0,!1,g,B.BO,g,g,g,g,g,g,g,g,g,g,g,g,g),B.t,!0,g,g,!0,g,!1,g,B.Q,g,g,g,g,g,g,g,g,1,g,g,!1,"\u2022",g,g,g,g,g,!1,g,g,!1,g,!0,g,B.M,g,g,g,g,g,g,g,g,g,g,g,g,!0,B.J,g,B.ayn,g,g,g,g))
+m.push(A.bh(g,B.ago,!1,g,!0,B.r,g,A.bi(),h.d,g,g,g,g,g,2,A.kA(g,g,g,g,g,g,g,g,!0,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,s.ik("full_name"),g,!0,!0,!1,g,B.BO,g,g,g,g,g,g,g,g,g,g,g,g,g),B.t,!0,g,g,!0,g,!1,g,B.Q,g,g,g,g,g,g,g,g,1,g,g,!1,"\u2022",g,g,g,g,g,!1,g,g,!1,g,!0,g,B.M,g,g,g,g,g,g,g,g,g,g,g,g,!0,B.J,g,B.ayn,g,g,g,g))
 m.push(B.B)
-B.b.t(p,m)}p.push(A.bh(!1,B.afi,!1,g,!0,B.r,g,A.bi(),h.e,g,g,g,g,g,2,A.kA(g,g,g,g,g,g,g,g,!0,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,s.ik("email"),g,!0,!0,!1,g,B.BA,g,g,g,g,g,g,g,g,g,g,g,g,g),B.t,!0,g,g,!1,g,!1,g,B.Q,g,g,g,g,B.p_,g,g,g,1,g,g,!1,"\u2022",g,g,g,g,g,!1,g,g,!1,g,!0,g,B.M,g,g,g,g,g,g,g,g,g,g,g,g,!0,B.J,g,B.S,g,g,g,g))
+B.b.t(p,m)}p.push(A.bh(!1,B.afj,!1,g,!0,B.r,g,A.bi(),h.e,g,g,g,g,g,2,A.kA(g,g,g,g,g,g,g,g,!0,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,s.ik("email"),g,!0,!0,!1,g,B.BA,g,g,g,g,g,g,g,g,g,g,g,g,g),B.t,!0,g,g,!1,g,!1,g,B.Q,g,g,g,g,B.p_,g,g,g,1,g,g,!1,"\u2022",g,g,g,g,g,!1,g,g,!1,g,!0,g,B.M,g,g,g,g,g,g,g,g,g,g,g,g,!0,B.J,g,B.S,g,g,g,g))
 p.push(B.B)
 m=h.f
 l=h.Q
@@ -129891,7 +129891,7 @@ s.push(B.be)
 s.push(A.e("%0 Komisyon  \u2022  Do\u011frulanm\u0131\u015f Salonlar  \u2022  KVKK",1,B.v,g,g,A.b3(g,g,c.q(0.62),g,g,g,g,g,g,g,g,11.5,g,g,B.aR,g,g,!0,g,g,g,g,g,g,g,g),B.ar,g,g))
 return A.il(g,g,A.df(B.b_,A.a([b,A.f4(!0,A.df(B.b_,A.a([A.d4(A.f5(new A.eO(B.S0,A.W(s,B.a6,B.h,B.i),g),g,B.t,B.a_d,g,B.O),g,g),B.aqY],n),B.r,B.b9,g),!1,B.X,!0)],n),B.r,B.dJ,g),g,g,g)}}
 A.aTF.prototype={
-$1(a){var s=null,r=this.b,q=t.p,p=A.W(A.a([B.aH4,B.B,A.bh(!1,B.afh,!1,s,!0,B.r,s,A.bi(),r,s,s,s,s,s,2,B.a8B,B.t,!0,s,s,!1,s,!1,s,B.Q,s,s,s,s,B.p_,s,s,s,1,s,s,!1,"\u2022",s,s,s,s,s,!1,s,s,!1,s,!0,s,B.M,s,s,s,s,s,s,s,s,s,s,s,s,!0,B.J,s,B.S,s,s,s,s)],q),B.a6,B.h,B.R)
+$1(a){var s=null,r=this.b,q=t.p,p=A.W(A.a([B.aH4,B.B,A.bh(!1,B.afi,!1,s,!0,B.r,s,A.bi(),r,s,s,s,s,s,2,B.a8B,B.t,!0,s,s,!1,s,!1,s,B.Q,s,s,s,s,B.p_,s,s,s,1,s,s,!1,"\u2022",s,s,s,s,s,!1,s,s,!1,s,!0,s,B.M,s,s,s,s,s,s,s,s,s,s,s,s,!0,B.J,s,B.S,s,s,s,s)],q),B.a6,B.h,B.R)
 return A.fj(A.a([A.cU(B.bW,new A.aTD(a),s),A.d7(B.aHv,new A.aTE(this.a,r,a),s)],q),p,B.aH_)},
 $S:35}
 A.aTD.prototype={
@@ -129934,7 +129934,7 @@ s=l.x
 s===$&&A.b()
 r=B.XG.ac(s)
 s=this.b
-q=s?B.ahq:B.ael
+q=s?B.ahq:B.aem
 q=A.jl(m,new A.a0(m,m,m,m,m,new A.j8(new A.eS(-0.14+0.28*r,-0.08+0.16*r-0.35),1.25,B.ag,m,0,q,m,m),B.o),B.ct)
 p=t.O
 o=A.jl(m,new A.a0(m,m,m,m,m,new A.cA(B.cG,B.cx,B.ag,s?A.a([B.a5.q(0.34),B.a5.q(0.58),B.a5.q(0.9)],p):A.a([B.ma.q(0.48),B.ma.q(0.72),B.ma.q(0.94)],p),B.u0,m),B.o),B.ct)
@@ -130130,7 +130130,7 @@ a2=A.bv(j.l(0,i)?B.kp:B.iA,a5,a5,16)
 l.push(new A.Z(B.bI,new A.dE(A.W(A.a([e,B.ab,c,B.ab,b,B.u,new A.dr(B.dd,a5,a5,A.Cl(a2,A.e(j.l(0,i)?"Onayland\u0131":"Onayla ve Haz\u0131rla",a5,a5,a5,a5,a5,a5,a5,a5),new A.aSV(a4,a0,a9),a1),a5)],a7),B.w,B.h,B.i),B.a3,f,a5),a5))}B.b.t(g,l)}g.push(B.aGC)
 g.push(B.u)
 m=t.PC
-m=A.I(new A.u(B.ah9,new A.aSW(a4,r),m),m.i("ai.E"))
+m=A.I(new A.u(B.aha,new A.aSW(a4,r),m),m.i("ai.E"))
 g.push(A.bX(B.a4,m,B.ae,8,8))
 m=a4.e
 if(m.length!==0||a4.y){l=A.a([B.ak],a7)
@@ -130506,7 +130506,7 @@ h=A.cS(!1,j,!0,j,!0,j,j,j,!0,j,n,j,j,j,j,new A.b_p(a),!1,j,j,j,j,A.e(l.e+" \u202
 l=A.e(A.b2("D\xfcnya & \xdclke S\u0131ralamas\u0131",l.c),j,j,j,j,B.p4,j,j,j)
 l=A.bss(p.fx,A.f4(!0,A.W(A.a([o,m,B.Yq,h,A.cS(!1,j,j,j,!0,j,j,j,!0,j,B.a78,j,j,j,j,new A.b_q(a),!1,j,j,j,j,A.e(A.b2("OZNARO World \u2022 En \u0130yi Ustalar",s.a.c),j,j,j,j,B.bx,j,j,j),j,l,j,j,j)],q),B.k,B.h,B.i),!1,B.X,!0))
 h=A.f4(!0,k.arC(a,i,g),!1,B.X,!1)
-m=B.j.a6(B.b.fU(B.CG,k.e),0,4)
+m=B.j.a6(B.b.fU(B.CF,k.e),0,4)
 return A.aFZ(!1,A.il(r,j,new A.ux(h,j),A.btp(A.a([A.mk(B.BE,A.b2("\xd6zet",s.a.c),B.a7s),A.mk(B.a4P,A.b2("Randevu",s.a.c),B.a7P),A.mk(B.a4O,A.b2("Hizmet",s.a.c),B.a7I),A.mk(B.a4D,A.b2("Ekip",s.a.c),B.a4M),A.mk(B.BU,A.b2("Ayarlar",s.a.c),B.a54)],q),new A.b_r(k),m),l,j),new A.b_s(k,a),t.K)},
 arC(c0,c1,c2){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5=this,b6=null,b7=A.b5(c1.Q,t.z9),b8=A.x(b7).i("D<1>"),b9=A.I(new A.D(b7,new A.aY0(c2),b8),b8.i("B.E"))
 b7=c2.a
@@ -130832,7 +130832,7 @@ s.a=!0
 return new A.f6(new A.aZd(s),null)},
 arl(a,b,c){var s,r,q,p,o,n,m=null,l=A.b5(b.fx,t.F5),k=A.x(l).i("D<1>"),j=A.I(new A.D(l,new A.aWQ(c),k),k.i("B.E")),i=b.tZ(c.a)
 l=b.p1
-s=A.a([new A.pL("weekly_boost","Haftal\u0131k \xd6ne \xc7\u0131karma","H\u0131zl\u0131 g\xf6r\xfcn\xfcrl\xfck i\xe7in 7 g\xfcn \xfcst s\u0131ralarda yer al.",7,l.r,B.ag_,!1),new A.pL("monthly_boost","Ayl\u0131k Sponsorlu Salon","T\xfcm ay boyunca d\xfczenli yeni m\xfc\u015fteri ak\u0131\u015f\u0131.",30,l.w,B.abj,!0),new A.pL("home_banner","Ana Sayfa Banner + \xdcst S\u0131ra","En y\xfcksek etki: vitrin banner + liste \xfcst\xfc.",30,l.x,B.acR,!1)],t.Tw)
+s=A.a([new A.pL("weekly_boost","Haftal\u0131k \xd6ne \xc7\u0131karma","H\u0131zl\u0131 g\xf6r\xfcn\xfcrl\xfck i\xe7in 7 g\xfcn \xfcst s\u0131ralarda yer al.",7,l.r,B.ag0,!1),new A.pL("monthly_boost","Ayl\u0131k Sponsorlu Salon","T\xfcm ay boyunca d\xfczenli yeni m\xfc\u015fteri ak\u0131\u015f\u0131.",30,l.w,B.abj,!0),new A.pL("home_banner","Ana Sayfa Banner + \xdcst S\u0131ra","En y\xfcksek etki: vitrin banner + liste \xfcst\xfc.",30,l.x,B.acR,!1)],t.Tw)
 l=t.p
 k=A.a([this.arH(a),B.fz,B.a1C,B.K],l)
 if(i!=null){r=A.S(14)
@@ -130970,7 +130970,7 @@ $1(a){var s=this.a
 s.E(new A.b_c(s,a))},
 $S:29}
 A.b_c.prototype={
-$0(){return this.a.e=B.CG[this.b]},
+$0(){return this.a.e=B.CF[this.b]},
 $S:0}
 A.aY0.prototype={
 $1(a){return a.c===this.a.a},
@@ -131921,7 +131921,7 @@ return new A.f6(new A.aWL(s.a,s.b,s.c,s.d,s.e,s.f,s.r,s.w),null)},
 $S:28}
 A.aWL.prototype={
 $2(a,b){var s,r,q,p,o,n,m,l,k=this,j=null,i=k.c,h=A.bh(j,B.A,!1,j,!0,B.r,j,A.bi(),i,j,j,j,j,j,2,B.a9k,B.t,!0,j,j,!0,j,!1,j,B.Q,j,j,j,j,j,j,j,j,1,j,j,!1,"\u2022",j,j,j,j,j,!1,j,j,!1,j,!0,j,B.M,j,j,j,j,j,j,j,j,j,j,j,j,!0,B.J,j,B.S,j,j,j,j),g=k.a,f=g.a,e=t.fo
-e=A.I(new A.u(B.ah4,new A.aWF(),e),e.i("ai.E"))
+e=A.I(new A.u(B.ah5,new A.aWF(),e),e.i("ai.E"))
 f=A.pZ(B.a8X,f,!1,e,new A.aWG(g,b),t.N)
 e=k.d
 s=A.bh(j,B.A,!1,j,!0,B.r,j,A.bi(),e,j,j,j,j,j,2,B.tP,B.t,!0,j,j,!0,j,!1,j,B.Q,j,j,j,j,j,j,j,j,1,j,j,!1,"\u2022",j,j,j,j,j,!1,j,j,!1,j,!0,j,B.M,j,j,j,j,j,j,j,j,j,j,j,j,!0,B.J,j,B.S,j,j,j,j)
@@ -132233,7 +132233,7 @@ $S:909}
 A.aZd.prototype={
 $2(a,b){var s=null,r=this.a,q=r.a,p=t.p
 p=A.a([B.a1s,B.K,A.bX(B.a4,A.a([A.cG(s,B.aFE,s,new A.aZa(r,b),!q,s),A.cG(s,B.aGE,s,new A.aZb(r,b),q,s)],p),B.ae,6,8),B.K],p)
-B.b.t(p,new A.u(B.afe,new A.aZc(r,a),t.eq))
+B.b.t(p,new A.u(B.aff,new A.aZc(r,a),t.eq))
 p.push(A.e("Not: Mevcut erken eri\u015fim kal\u0131c\u0131 \xfccretsiz taahh\xfcd\xfc olu\u015fturmaz; \xfccretli paketler \u015firket ve \xf6deme altyap\u0131s\u0131 onayland\u0131ktan sonra \xf6nceden bildirilerek devreye al\u0131n\u0131r.",s,s,s,s,A.b3(s,s,A.z(a).ax.k3.q(0.62),s,s,s,s,s,s,s,s,11,s,s,s,s,1.4,!0,s,s,s,s,s,s,s,s),s,s,s))
 return A.W(p,B.a6,B.h,B.i)},
 $S:910}
@@ -134006,7 +134006,7 @@ p=A.a3(c,c,B.n,q,c,c,c,0.8,c,c,c,c,c)
 o=d.d
 if(o===0)o="OZNARO"
 else{n=$.aO()
-n=A.b2(B.CE[o].c,n.a.c)
+n=A.b2(B.CD[o].c,n.a.c)
 o=n}n=d.d===0?B.f:A.z(a1).ax.k3
 m=d.d===0
 l=m?4.2:-0.2
@@ -134088,7 +134088,7 @@ $S:385}
 A.b3T.prototype={
 $2(a,b){var s,r,q,p,o,n,m,l,k,j=null
 if(b===5)return B.aF
-s=B.CE[b]
+s=B.CD[b]
 r=this.a
 q=r.d===b
 p=this.b
@@ -134621,7 +134621,7 @@ A.b3r.prototype={
 $2(a,b){return B.dm},
 $S:45}
 A.b3p.prototype={
-$2(a,b){var s,r=null,q=B.agp[b],p=A.S(18),o=A.z(a),n=A.S(18),m=A.az(A.z(a).ch,1),l=this.b.R8,k=l?B.ahg:B.adg,j=q.x
+$2(a,b){var s,r=null,q=B.agq[b],p=A.S(18),o=A.z(a),n=A.S(18),m=A.az(A.z(a).ch,1),l=this.b.R8,k=l?B.ahh:B.adg,j=q.x
 j=j==null?r:j.e
 if(j==null)j=B.dX
 s=t.p
@@ -134932,7 +134932,7 @@ b=new A.b0(999,999)
 d.push(A.a3(a0,A.e(l,a0,a0,a0,a0,B.aDH,a0,a0,a0),B.n,a0,a0,new A.a0(c,a0,a0,new A.cF(b,b,b,b),a0,a0,B.o),a0,a0,a0,B.zT,a0,a0,a0))}B.b.t(o,A.a([A.cp(!1,new A.cF(m,m,m,m),!0,A.a3(a0,A.W(A.a([f,B.ab,A.a_(d,B.k,B.h,B.i,0,a0),B.V,A.e(g.f,a0,a0,a0,a0,B.ah,a0,a0,a0)],k),B.w,B.h,B.i),B.n,a0,a0,new A.a0(j,a0,new A.ei(e,e,e,e),new A.cF(i,i,i,i),a0,a0,B.o),a0,a0,a0,B.aW,a0,a0,1/0),a0,!0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,new A.b6j(a,g),a0,a0,a0,a0,a0,a0,a0),B.u],k))}o.push(new A.uy(a7.b+" ("+a7.d+") ile Ba\u015fla",new A.b6k(a,a7),B.iC,!1,a0))
 return A.cP(A.a([r,B.B,a8,B.B,a.a4I(A.W(o,B.w,B.h,B.i),"Herkes yaln\u0131zca canl\u0131 kamerayla, filtresiz ve adil ko\u015fullarda yar\u0131\u015f\u0131r. \xdclke ve D\xfcnya s\u0131ralamas\u0131ndaki yerini ke\u015ffet.",p)],k),a0,B.M,a0,B.O,!1)},
 arP(){var s,r,q=null,p=t.p,o=A.a([],p)
-for(s=0;s<8;++s){r=B.ago[s]
+for(s=0;s<8;++s){r=B.agp[s]
 o.push(A.cG(q,A.e(r.d,q,q,q,q,q,q,q,q),q,new A.b6m(this,r),this.e===r,q))}return A.cP(A.a([this.a4I(A.bX(B.a4,o,B.ae,8,8),u.aA,"Stil Arketipini Se\xe7")],p),q,B.M,q,B.O,!1)},
 a4J(a,b,c,d){var s=null
 return new A.dE(A.W(A.a([A.e(d,s,s,s,s,B.b7,s,s,s),B.ab,A.e(c,s,s,s,s,B.ah,s,s,s),B.B,a],t.p),B.w,B.h,B.i),B.a3,b,s)},
@@ -135091,9 +135091,9 @@ Y(){return new A.RD(new A.tZ(),A.a([],t.Hp),A.C(t.N,t.H3),B.cF,B.AB,B.Ak,B.lo)}}
 A.RD.prototype={
 qz(){switch(this.at.a){case 0:return this.ax==="Erkek"?B.Cn:B.tW
 case 1:return B.acX
-case 2:return B.afL
-case 3:return B.aen
-case 4:return B.aeM}},
+case 2:return B.afM
+case 3:return B.aeo
+case 4:return B.aeN}},
 aIG(a){switch(a.a){case 0:return this.ax==="Kad\u0131n"?"Sa\xe7 & Renk":"Sa\xe7 & Sakal"
 case 1:return"Makyaj & Estetik"
 case 2:return"Ka\u015f"
@@ -135420,7 +135420,7 @@ p=s?B.Vr:B.du
 o=A.S(20)
 n=t.p
 m=A.a([],n)
-for(c=0;c<2;++c){b=B.ah0[c]
+for(c=0;c<2;++c){b=B.ah1[c]
 l=a.ax===b?B.f:B.E
 k=new A.b0(16,16)
 j=a2.$1(b)
@@ -135496,8 +135496,8 @@ return A.W(s,B.a6,B.h,B.i)},
 PI(a,b,c){var s=null,r=B.p.q(0.62)
 return A.ey(!1,B.a_,!0,s,A.cb(s,s,s,A.bv(a,B.m,s,18),s,s,b,s,s,s,c,B.d2),B.n,r,0,s,s,B.dt,s,s,B.bZ)},
 arn(a4,a5){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0=this,a1=null,a2=$.aO().ghv(),a3=a0.at
-if(a3===B.pO)s=B.ahj
-else s=a3===B.lP?B.afY:B.aeK
+if(a3===B.pO)s=B.ahk
+else s=a3===B.lP?B.afZ:B.aeL
 r=a0.ax==="Erkek"
 q=r?a2.$1("Sakal"):a2.$1("Makyaj")
 p=r?B.t8:B.eG
@@ -135559,10 +135559,10 @@ o.push(A.cp(!1,n,!0,new A.Z(B.zz,A.a_(A.a([A.bv(a0.k4?B.a3B:B.Bq,B.aU,a1,16),B.a
 if(a0.k4){n=A.a([B.V],m)
 if(a0.at===B.cF){l=A.a([A.e(a2.$1("Uzunluk"),a1,a1,a1,a1,B.fB,a1,a1,a1)],m)
 j=t.vr
-B.b.t(l,new A.u(B.agJ,new A.b8D(a0),j))
+B.b.t(l,new A.u(B.agK,new A.b8D(a0),j))
 l=A.bX(B.a4,l,B.dp,6,8)
 i=A.a([A.e(a2.$1("Hacim"),a1,a1,a1,a1,B.fB,a1,a1,a1)],m)
-B.b.t(i,new A.u(B.aeO,new A.b8E(a0),j))
+B.b.t(i,new A.u(B.aeP,new A.b8E(a0),j))
 B.b.t(n,A.a([l,B.V,A.bX(B.a4,i,B.dp,6,8)],m))}l=A.e(a2.$1("Yo\u011funluk"),a1,a1,a1,a1,B.Or,a1,a1,a1)
 j=a0.dy
 n.push(A.a_(A.a([l,A.ab(new A.Ok(j,new A.b8F(a0),0.25,1,15,B.f,a1),1),A.e("%"+B.e.ak(j*100),a1,a1,a1,a1,B.hH,a1,a1,a1)],m),B.k,B.h,B.i,0,a1))
@@ -136590,7 +136590,7 @@ a4A(a){if(a>=90)return B.nx
 if(a>=78)return B.eH
 if(a>=70)return B.eG
 return B.kA},
-aJk(a){if(a===B.hq)return B.agj
+aJk(a){if(a===B.hq)return B.agk
 return B.ad1},
 HC(){var s=0,r=A.q(t.H),q,p=this,o,n
 var $async$HC=A.m(function(a,b){if(a===1)return A.n(b,r)
@@ -136732,19 +136732,19 @@ A.eL(null,new A.bf2(this),s,!0,null,null,!1,t.H)},
 a0T(a){var s,r,q,p,o=A.C(t.N,t.re)
 this.a.toString
 s=0
-for(;!1;++s){r=B.CL[s]
+for(;!1;++s){r=B.CK[s]
 o.n(0,r.a,r)}this.a.toString
 s=0
-for(;!1;++s){q=B.afw[s]
+for(;!1;++s){q=B.afx[s]
 o.bt(q.gbU(),new A.bf_(q))}for(p=a.length,s=0;s<a.length;a.length===p||(0,A.O)(a),++s){r=a[s]
 o.n(0,r.a,r)}p=o.$ti.i("bk<2>")
 p=A.I(new A.bk(o,p),p.i("B.E"))
 return p},
 G(a){var s,r,q,p,o,n,m=this,l=null,k=$.aO(),j=m.d,i=m.a
 if(j){i.toString
-j=B.CK}else{i.toString
+j=B.CJ}else{i.toString
 j=t.sE
-j=A.I(new A.D(B.CK,new A.bf5(m),j),j.i("B.E"))}s=A.bQ7(j,B.XA)
+j=A.I(new A.D(B.CJ,new A.bf5(m),j),j.i("B.E"))}s=A.bQ7(j,B.XA)
 j=B.j.a6(m.a.f,0,1)
 i=t.p
 r=A.jJ(A.a([A.fF(A.e(A.pl(m.gwL().a),l,l,l,l,B.OE,l,l,l),A.e(m.gwL().a,l,l,l,l,B.p4,l,l,l),m.gaEY(),l)],i),B.a5,B.ayb,l,B.aI1)
@@ -136755,13 +136755,13 @@ n=o.c
 o=n==null?o.b:n
 return A.bsf(A.il(r,B.a5,A.W(A.a([new A.Z(B.ZN,A.a_(A.a([q,B.I,A.ab(new A.TF(p+" "+o,B.Bl,!m.d,new A.bf7(m),l),1)],i),B.k,B.h,B.i,0,l),l),A.ab(A.aNa(A.a([m.arQ(s),m.aru()],i),l),1)],i),B.k,B.h,B.i),l,l,l),j,2)},
 arQ(a){var s,r
-if(A.iC().length===0)return this.a08(a,B.afx)
+if(A.iC().length===0)return this.a08(a,B.afy)
 s=$.a9
 r=(s==null?$.a9=$.b7():s).aR("[DEFAULT]")
 A.aJ(r,$.b6(),!0)
 return A.rl(new A.beZ(this,a),A.c1(new A.b_(r)).aC("face_symmetry_leaderboard").l8("symmetryScore",!0).d3(100).cS(),t._C)},
 aru(){var s,r
-if(A.iC().length===0)return this.a04(this.a0T(B.CL))
+if(A.iC().length===0)return this.a04(this.a0T(B.CK))
 s=$.a9
 r=(s==null?$.a9=$.b7():s).aR("[DEFAULT]")
 A.aJ(r,$.b6(),!0)
@@ -137098,7 +137098,7 @@ G(a){var s=this,r=null,q=s.a.c.w,p=q==null?r:q.a
 if(p==null)p=""
 q=s.d
 q===$&&A.b()
-return A.il(A.jJ(r,r,A.bCi(q,B.f,r,B.afN,r),r,B.aHo),r,A.f4(!0,new A.hj(new A.beI(s,p),r,s.e,r),!1,B.X,!1),r,r,new A.Cu(B.a5e,B.a5,B.f,new A.beJ(s,p),B.aIF,r))},
+return A.il(A.jJ(r,r,A.bCi(q,B.f,r,B.afO,r),r,B.aHo),r,A.f4(!0,new A.hj(new A.beI(s,p),r,s.e,r),!1,B.X,!1),r,r,new A.Cu(B.a5e,B.a5,B.f,new A.beJ(s,p),B.aIF,r))},
 a0a(a,b,c,d){var s=null,r=a.length
 if(r===0)return A.d4(A.e(c,s,s,s,s,B.lw,s,s,s),s,s)
 return A.nk(new A.bez(this,a,b,d),r,B.aX,B.O,new A.beA())},
@@ -138502,7 +138502,7 @@ r=A.cG(l,B.P9,l,new A.bkA(m),m.e==="T\xfcm\xfc",l)
 i=k.k1
 h=t.N
 i=A.a([new A.Z(B.fi,r,l),new A.Z(B.fi,A.Cm(B.a7G,A.e(A.btW(i,h).gJ(0)===0?"Favoriler":"Favoriler ("+A.btW(i,h).a.a+")",l,l,l,l,l,l,l,l),new A.bkB(m),m.x),l),new A.Z(B.fi,A.Cm(l,B.aGJ,new A.bko(m),m.w),l)],n)
-B.b.t(i,new A.ec(new A.D(B.agq,new A.bkp(),t.gD),new A.bkq(m),t.OK))
+B.b.t(i,new A.ec(new A.D(B.agr,new A.bkp(),t.gD),new A.bkq(m),t.OK))
 i=A.bE(A.cP(i,l,B.cA,l,B.ai,!1),38,l)
 h=p.length
 B.b.t(s,A.a([new A.Z(B.cA,q,l),B.K,i,B.K,A.ab(h===0?new A.Z(B.a3,A.W(A.a([B.a_J,B.K,A.cQ(B.tG,B.wm,new A.bkr(m),l)],n),B.k,B.h,B.R),l):A.nj(new A.bks(p,k,a,j),h,l,B.zN),1)],n))}else{i=o.length
@@ -138938,7 +138938,7 @@ o.c=1.15
 o.r=B.X6.q(0.46*r).gp()
 a1.uD(A.jt(c,a0),p,q,!1,o)
 a1.uD(A.jt(c,a0),p+3.141592653589793,q,!1,o)
-for(r=0.24*r,a*=3.141592653589793,n=a*1.4,a*=2.1,m=0;m<10;++m){l=B.ag5[m]
+for(r=0.24*r,a*=3.141592653589793,n=a*1.4,a*=2.1,m=0;m<10;++m){l=B.ag6[m]
 k=Math.sin(n+m)
 j=Math.sin(a+m*1.7)
 i=B.j.bj(m,3)===0?1.8:1.1
@@ -139232,19 +139232,19 @@ var $async$jw=A.m(function(a,b){if(a===1)return A.n(b,r)
 for(;;)switch(s){case 0:if(p.e){s=1
 break}o=p.cy
 B.b.O(o)
-B.b.t(o,B.ahk)
+B.b.t(o,B.ahl)
 s=3
 return A.h(p.GW(),$async$jw)
 case 3:if(p.a){p.aqY()
 p.I7()}else{n=new A.aL(Date.now(),0,!1)
-B.b.t(p.x,A.a([new A.iy("demo_customer","musteri@oznaro.app","Deniz Y\u0131lmaz",B.dM,"05551234567","","",120,B.af1,!0,!1,!0,n.dz(-3456e9)),new A.iy("demo_business","isletme@oznaro.app","Ahmet Kaya",B.c2,"05559876543","business_1","",0,B.A,!0,!1,!0,n.dz(-5184e9)),new A.iy("demo_admin","admin@oznaro.app","OZNARO Y\xf6netici",B.bg,"05000000000","","",0,B.A,!0,!1,!0,n.dz(-7776e9))],t.u6))
-o=A.a([A.mZ("","G\xfcltepe Mah. Demokrasi Blv. No:42",!0,!1,B.A,185,B.fN,1,"Batman / Merkez","",n.dz(-5184e9),"Klasik ve modern erkek sa\xe7 kesimi, s\u0131cak havlu sakal bak\u0131m\u0131 ve \xf6zel stil dan\u0131\u015fmanl\u0131\u011f\u0131.","","business_1",!0,37.8875,"",41.1322,"Gold Berber","%15 indirim","isletme@oznaro.app","demo_business","05551112233",250,4.8,"Erkek Berberi",24,B.agD,B.afU,B.c4,B.Cv,B.e_)],t.sq)
+B.b.t(p.x,A.a([new A.iy("demo_customer","musteri@oznaro.app","Deniz Y\u0131lmaz",B.dM,"05551234567","","",120,B.af2,!0,!1,!0,n.dz(-3456e9)),new A.iy("demo_business","isletme@oznaro.app","Ahmet Kaya",B.c2,"05559876543","business_1","",0,B.A,!0,!1,!0,n.dz(-5184e9)),new A.iy("demo_admin","admin@oznaro.app","OZNARO Y\xf6netici",B.bg,"05000000000","","",0,B.A,!0,!1,!0,n.dz(-7776e9))],t.u6))
+o=A.a([A.mZ("","G\xfcltepe Mah. Demokrasi Blv. No:42",!0,!1,B.A,185,B.fN,1,"Batman / Merkez","",n.dz(-5184e9),"Klasik ve modern erkek sa\xe7 kesimi, s\u0131cak havlu sakal bak\u0131m\u0131 ve \xf6zel stil dan\u0131\u015fmanl\u0131\u011f\u0131.","","business_1",!0,37.8875,"",41.1322,"Gold Berber","%15 indirim","isletme@oznaro.app","demo_business","05551112233",250,4.8,"Erkek Berberi",24,B.agE,B.afV,B.c4,B.Cv,B.e_)],t.sq)
 m=p.a1s()
 B.b.t(o,A.dg(m,1,null,A.x(m).c))
-o.push(A.mZ("","K\xfclt\xfcr Mah. Aile Park\u0131 Yan\u0131 No:8",!0,!1,B.A,0,B.jO,1,"Batman / Merkez","",n.dz(-1728e9),"Ebeveyn refakatinde g\xfcvenli, sab\u0131rl\u0131 ve \xe7ocuk dostu sa\xe7 kesimi alan\u0131. Oyun k\xf6\u015fesi ve hassas \xfcr\xfcn se\xe7enekleriyle.","","business_4",!1,37.8902,"",41.1375,"Minik Y\u0131ld\u0131z \xc7ocuk Kuaf\xf6r\xfc","\u0130lk \xe7ocuk kesiminde %10 aile avantaj\u0131","","","05553334455",200,4.9,"\xc7ocuk Kuaf\xf6r\xfc",16,B.ahi,B.ae2,B.c4,B.Cx,B.e_))
-o.push(A.mZ("","Gap Mah. Turgut \xd6zal Blv. No:118",!0,!1,B.A,0,B.hY,3,"Batman / Merkez","",n.dz(-1296e9),"\u0130sve\xe7 ve aromaterapi masaj\u0131, s\u0131cak ta\u015f terapisi ve geleneksel hamam kese-k\xf6p\xfck rit\xfcelleri.","","business_5",!1,37.8938,"",41.1354,"Nefes Spa & Hamam Terapi","\u0130lk masaj randevusunda %10 ho\u015f geldin avantaj\u0131","","","05554445566",1200,4.9,"Spa & Masaj",31,B.adP,B.af5,B.c4,B.CO,B.e_))
-o.push(A.mZ("","Belde Mah. Park Cad. No:24",!0,!1,B.A,0,B.jN,2,"Batman / Merkez","",n.dz(-10368e8),"Buz/Diode ve Alexandrite lazer epilasyon ile Hydrafacial derin cilt bak\u0131m protokolleri.","","business_6",!1,37.8841,"",41.1292,"Lumina Lazer & Cilt St\xfcdyo","3 seans paketinde \xfccretsiz cilt analizi","","","05556667788",950,4.8,"Lazer & Epilasyon",28,B.afQ,B.afa,B.c4,B.CP,B.e_))
-o.push(A.mZ("","K\xfclt\xfcr Mah. Sanat Sok. No:14",!0,!1,B.A,0,B.jJ,3,"Batman / Merkez","",n.dz(-6912e8),"Protez t\u0131rnak, kal\u0131c\u0131 oje, manik\xfcr-pedik\xfcr, ipek kirpik ve ka\u015f laminasyonu butik st\xfcdyosu.","","business_7",!1,37.8891,"",41.1408,"Velvet Nail & Brow Atelier","Kal\u0131c\u0131 oje + ka\u015f tasar\u0131m kombini %10 avantajl\u0131","","","05557778899",650,4.9,"T\u0131rnak St\xfcdyosu",42,B.aer,B.acj,B.c4,B.CQ,B.e_))
+o.push(A.mZ("","K\xfclt\xfcr Mah. Aile Park\u0131 Yan\u0131 No:8",!0,!1,B.A,0,B.jO,1,"Batman / Merkez","",n.dz(-1728e9),"Ebeveyn refakatinde g\xfcvenli, sab\u0131rl\u0131 ve \xe7ocuk dostu sa\xe7 kesimi alan\u0131. Oyun k\xf6\u015fesi ve hassas \xfcr\xfcn se\xe7enekleriyle.","","business_4",!1,37.8902,"",41.1375,"Minik Y\u0131ld\u0131z \xc7ocuk Kuaf\xf6r\xfc","\u0130lk \xe7ocuk kesiminde %10 aile avantaj\u0131","","","05553334455",200,4.9,"\xc7ocuk Kuaf\xf6r\xfc",16,B.ahj,B.ae2,B.c4,B.Cx,B.e_))
+o.push(A.mZ("","Gap Mah. Turgut \xd6zal Blv. No:118",!0,!1,B.A,0,B.hY,3,"Batman / Merkez","",n.dz(-1296e9),"\u0130sve\xe7 ve aromaterapi masaj\u0131, s\u0131cak ta\u015f terapisi ve geleneksel hamam kese-k\xf6p\xfck rit\xfcelleri.","","business_5",!1,37.8938,"",41.1354,"Nefes Spa & Hamam Terapi","\u0130lk masaj randevusunda %10 ho\u015f geldin avantaj\u0131","","","05554445566",1200,4.9,"Spa & Masaj",31,B.adP,B.af6,B.c4,B.CN,B.e_))
+o.push(A.mZ("","Belde Mah. Park Cad. No:24",!0,!1,B.A,0,B.jN,2,"Batman / Merkez","",n.dz(-10368e8),"Buz/Diode ve Alexandrite lazer epilasyon ile Hydrafacial derin cilt bak\u0131m protokolleri.","","business_6",!1,37.8841,"",41.1292,"Lumina Lazer & Cilt St\xfcdyo","3 seans paketinde \xfccretsiz cilt analizi","","","05556667788",950,4.8,"Lazer & Epilasyon",28,B.afR,B.afb,B.c4,B.CO,B.e_))
+o.push(A.mZ("","K\xfclt\xfcr Mah. Sanat Sok. No:14",!0,!1,B.A,0,B.jJ,3,"Batman / Merkez","",n.dz(-6912e8),"Protez t\u0131rnak, kal\u0131c\u0131 oje, manik\xfcr-pedik\xfcr, ipek kirpik ve ka\u015f laminasyonu butik st\xfcdyosu.","","business_7",!1,37.8891,"",41.1408,"Velvet Nail & Brow Atelier","Kal\u0131c\u0131 oje + ka\u015f tasar\u0131m kombini %10 avantajl\u0131","","","05557778899",650,4.9,"T\u0131rnak St\xfcdyosu",42,B.aes,B.acj,B.c4,B.CP,B.e_))
 B.b.t(p.y,o)
 B.b.t(p.ay,A.a([new A.h0("prd_1","business_1","Gold Berber","Argan Sakal Bak\u0131m Ya\u011f\u0131 50ml","Sakal Bak\u0131m","Do\u011fal ya\u011f bazl\u0131, paraben i\xe7ermeyen sakal bak\u0131m ya\u011f\u0131.",290,18,"",!0,n.dz(-864e9)),new A.h0("prd_2","business_2","Modern Kuaf\xf6r","Renk Koruyucu Keratin \u015eampuan 400ml","Sa\xe7 Bak\u0131m","Boya, ombre, balyaj ve r\xf6fle sonras\u0131 renk canl\u0131l\u0131\u011f\u0131n\u0131 ve sa\xe7 parlakl\u0131\u011f\u0131n\u0131 korumaya yard\u0131mc\u0131 \u015fampuan.",340,14,"",!0,n.dz(-6912e8)),new A.h0("prd_3","business_3","G\xfczellik Salonu","Hyaluronik Nemlendirici Cilt Serumu 30ml","Cilt Bak\u0131m","Makyaj \xf6ncesi ve g\xfcnl\xfck bak\u0131m i\xe7in hafif yap\u0131l\u0131 nemlendirici y\xfcz serumu.",420,9,"",!0,n.dz(-5184e8))],t.WF))
 B.b.t(p.cx,A.a([new A.i9("cmp_1","business_1","Gold Berber","Hafta \u0130\xe7i %15 \u0130ndirim","Sa\xe7 + sakal bak\u0131m paketinde ge\xe7erli g\xfcn\xfcn f\u0131rsat\u0131.",15,A.lR(),A.ki(n.dz(2592e9)),"Sa\xe7 + Sakal + Y\u0131kama",!1,!0)],t.M_))
@@ -139384,7 +139384,7 @@ aYn(a){B.b.df(this.p2,new A.alL(a))
 this.N()},
 MR(a){var s=A.tA(a)
 if(s==null)return""
-return B.aeo[A.oX(s)-1]},
+return B.aep[A.oX(s)-1]},
 nZ(a,b){var s,r,q=a.k2
 if(q.length===0)return!0
 s=this.MR(b)
@@ -140794,7 +140794,7 @@ case 4:p.N()
 case 1:return A.o(q,r)}})
 return A.p($async$iM,r)},
 aRn(a){var s,r=this.w,q=r==null?null:r.a
-if(q==null)return B.aft
+if(q==null)return B.afu
 r=this.Q
 s=A.x(r).i("D<1>")
 r=A.I(new A.D(r,new A.als(q,a),s),s.i("B.E"))
@@ -140838,7 +140838,7 @@ s=A.I(new A.D(s,new A.amz(a),r),r.i("B.E"))
 B.b.c6(s,new A.amA())
 return s},
 gUh(){var s,r=this.w,q=r==null?null:r.a
-if(q==null)return B.afv
+if(q==null)return B.afw
 r=this.ok
 s=A.x(r).i("D<1>")
 r=A.I(new A.D(r,new A.all(q),s),s.i("B.E"))
@@ -141447,7 +141447,7 @@ s=!1
 if(r.e)if(r.RG){s=r.w
 s=b===(s==null?null:s.a)}if(s)$.WG().qp("audio/oznaro_notify.wav",0.56)},
 gKW(){var s,r=this.w,q=r==null?null:r.a
-if(q==null)return B.afz
+if(q==null)return B.afA
 r=this.dx
 s=A.x(r).i("D<1>")
 r=A.I(new A.D(r,new A.alD(q),s),s.i("B.E"))
@@ -144216,11 +144216,11 @@ else s.push(b)
 r.n(0,a,q.aPc(s))
 this.N()},
 ai5(a,b){var s,r=this.d.h(0,a)
-if(r==null)r=B.CJ
+if(r==null)r=B.CI
 r=J.aij(r,new A.aM3())
 s=A.I(r,r.$ti.i("B.E"))
 r=s.length
-if(0>=r)return B.CJ
+if(0>=r)return B.CI
 return A.b5(B.b.dM(s,0,B.j.a6(b,0,r)),t.vf)},
 asq(a){var s=new A.aL(Date.now(),0,!1),r=s.dz(-6e7),q=this.w.bt(a,new A.aLZ()),p=J.dI(q)
 p.df(q,new A.aM_(r))
@@ -144459,27 +144459,27 @@ if(A.eB(s,m,0))for(l=0;l<k;++l){q=b[l]
 if(A.eB(q.toLowerCase(),m,0))return q}}return B.b.gT(b)},
 aXS(a,b){var s,r=a==="Erkek"
 switch(b.a){case 0:s=r?B.adi:B.ae8
-return new A.va(s,r?B.aeP:B.A)
-case 1:s=r?B.adn:B.afP
+return new A.va(s,r?B.aeQ:B.A)
+case 1:s=r?B.adn:B.afQ
 return new A.va(s,r?B.acV:B.A)
-case 2:s=r?B.agm:B.acM
+case 2:s=r?B.agn:B.acM
 return new A.va(s,r?B.adc:B.A)
 case 3:s=r?B.ae7:B.aej
-return new A.va(s,r?B.afJ:B.A)
-case 4:s=r?B.adl:B.agl
+return new A.va(s,r?B.afK:B.A)
+case 4:s=r?B.adl:B.agm
 return new A.va(s,r?B.ae4:B.A)
-case 5:s=r?B.agb:B.ac3
+case 5:s=r?B.agc:B.ac3
 return new A.va(s,r?B.aeh:B.A)}},
 afG(a,b,c,d){var s,r,q,p,o,n,m,l,k,j=this.aXS(a,c),i=this.agE(d),h=a==="Erkek",g=b.a
 switch(g){case 0:s=h?B.adL:B.adt
 break
-case 1:s=h?B.ag3:B.ae1
+case 1:s=h?B.ag4:B.ae1
 break
 case 2:s=h?B.abn:B.acW
 break
-case 3:s=h?B.ad7:B.aeG
+case 3:s=h?B.ad7:B.aeH
 break
-case 4:s=h?B.ag6:B.adR
+case 4:s=h?B.ag7:B.adR
 break
 default:s=null}r=A.a([],t.s)
 for(q=j.d,p=q.length,o=0;o<p;++o){n=q[o]
@@ -144752,9 +144752,9 @@ $1(a){var s,r,q,p,o,n,m,l,k=null,j=a.cM(),i=j.h(0,"email"),h=J.X(i==null?"Bilinm
 i=j.h(0,"status")
 switch(J.X(i==null?"pending":i)){case"approved":i=B.arv
 break
-case"rejected":i=B.arN
+case"rejected":i=B.arO
 break
-default:i=B.as5
+default:i=B.as6
 break}s=i.a
 r=k
 q=i.b
@@ -144884,7 +144884,7 @@ aFe(a,b){var s=null,r=new A.aY(B.ap,$.af()),q=this.c
 q.toString
 A.eK(s,s,!0,s,new A.aSs(this,a,b,r),q,s,!0,t.H).e5(r.gcX())},
 G(a){var s,r,q,p,o=null,n=A.bG(a,o,t.l).w,m=t.p,l=A.a_(A.a([B.a6q,B.I,B.a0f,A.cb(o,o,o,B.tJ,o,o,new A.aSy(a),o,o,o,o,o)],m),B.k,B.h,B.i,0,o),k=A.a([],m)
-for(s=0;s<4;++s){r=B.afZ[s]
+for(s=0;s<4;++s){r=B.ag_[s]
 k.push(A.cG(o,A.e(r.b,o,o,o,o,B.bx,o,o,o),o,new A.aSz(this,r),this.d===r.a,o))}k=A.bX(B.a4,k,B.ae,0,6)
 if(A.iC().length===0)q=B.UJ
 else{q=$.a9
@@ -146228,7 +146228,7 @@ a2=a9.a.f?0:j*0.3
 a3=-j
 a4=j*1.16
 a5=t.p
-a4=A.a([A.e4(a8,A.a3(a8,a8,B.n,a8,a8,new A.a0(a8,a8,a8,a8,a8,new A.j8(B.T,0.5,B.ag,a8,0,A.a([B.f.q(B.e.a6(a*0.72,0,0.52)),B.f.q(B.e.a6(a*0.22,0,0.2)),B.E],t.O),B.agE,a8),B.bj),a8,a4,a8,a8,a8,a8,a4),a8,a8,a8,a8,a3*0.08,a8)],a5)
+a4=A.a([A.e4(a8,A.a3(a8,a8,B.n,a8,a8,new A.a0(a8,a8,a8,a8,a8,new A.j8(B.T,0.5,B.ag,a8,0,A.a([B.f.q(B.e.a6(a*0.72,0,0.52)),B.f.q(B.e.a6(a*0.22,0,0.2)),B.E],t.O),B.agF,a8),B.bj),a8,a4,a8,a8,a8,a8,a4),a8,a8,a8,a8,a3*0.08,a8)],a5)
 if(!a9.a.f)a4.push(A.e4(a8,new A.fX(!0,A.fV(a8,a8,a8,new A.adm(c,q,o,a8),new A.F(j*0.72,j*0.46)),a8),a8,a8,a8,a8,j*0.85,a8))
 if(a7.c){a6=j*1.08
 a4.push(A.e4(a8,new A.fX(!0,A.fV(a8,a8,a8,new A.adl(B.f,q,a9.a.e===B.dI||o>0.05,a8),new A.F(a6,a6)),a8),a8,a8,a8,a8,a3*0.04,a8))}a9=a9.a
@@ -146408,11 +146408,11 @@ s.ao()}}
 A.dE.prototype={
 G(a){var s,r,q,p,o,n,m=this,l=null,k=A.z(a).ax.a===B.aw
 if(k){s=m.e
-r=new A.cA(B.b0,B.bb,B.ag,s?B.af4:B.agV,l,l)
+r=new A.cA(B.b0,B.bb,B.ag,s?B.af5:B.agW,l,l)
 q=r
 r=s
 s=q}else{s=m.e
-r=new A.cA(B.b0,B.bb,B.ag,s?B.afX:B.acP,l,l)
+r=new A.cA(B.b0,B.bb,B.ag,s?B.afY:B.acP,l,l)
 q=r
 r=s
 s=q}p=A.S(20)
@@ -151638,8 +151638,8 @@ B.o=new A.XH(0,"rectangle")
 B.S2=new A.a0(null,null,B.RI,null,null,null,B.o)
 B.ag=new A.Pg(0,"clamp")
 B.V9=new A.A(1,0.1568627450980392,0.12941176470588237,0.08235294117647059,B.l)
-B.afd=s([B.V9,B.f8],t.O)
-B.ab6=new A.cA(B.b0,B.bb,B.ag,B.afd,null,null)
+B.afe=s([B.V9,B.f8],t.O)
+B.ab6=new A.cA(B.b0,B.bb,B.ag,B.afe,null,null)
 B.S3=new A.a0(null,null,null,null,null,B.ab6,B.o)
 B.cj=new A.A(1,0.0784313725490196,0.0784313725490196,0.09411764705882353,B.l)
 B.Wz=new A.A(0.3333333333333333,0.8313725490196079,0.6862745098039216,0.21568627450980393,B.l)
@@ -151653,8 +151653,8 @@ B.y9=new A.A(1,0.9529411764705882,0.8705882352941177,0.6078431372549019,B.l)
 B.Wk=new A.A(0.6,0.8313725490196079,0.6862745098039216,0.21568627450980393,B.l)
 B.q=new A.j(0,0)
 B.SB=new A.c3(0,B.am,B.Wk,B.q,8)
-B.agC=s([B.SB],t.V)
-B.S6=new A.a0(B.y9,null,null,null,B.agC,null,B.o)
+B.agD=s([B.SB],t.V)
+B.S6=new A.a0(B.y9,null,null,null,B.agD,null,B.o)
 B.xt=new A.a0(B.a5,null,null,B.jG,null,null,B.o)
 B.VE=new A.A(0.4,0.8313725490196079,0.6862745098039216,0.21568627450980393,B.l)
 B.RF=new A.au(B.VE,1,B.z,-1)
@@ -151663,17 +151663,17 @@ B.S7=new A.a0(B.f8,null,B.RH,B.jG,null,null,B.o)
 B.S8=new A.a0(B.a5,null,null,null,null,null,B.bj)
 B.WM=new A.A(1,0.12156862745098039,0.10588235294117647,0.07058823529411765,B.l)
 B.qt=new A.A(1,0.054901960784313725,0.054901960784313725,0.07058823529411765,B.l)
-B.agx=s([B.WM,B.qt],t.O)
-B.ab5=new A.cA(B.b0,B.bb,B.ag,B.agx,null,null)
+B.agy=s([B.WM,B.qt],t.O)
+B.ab5=new A.cA(B.b0,B.bb,B.ag,B.agy,null,null)
 B.S9=new A.a0(null,null,null,null,null,B.ab5,B.o)
 B.yj=new A.A(1,0.13333333333333333,0.11372549019607843,0.07450980392156863,B.l)
 B.VW=new A.A(1,0.06274509803921569,0.06274509803921569,0.08235294117647059,B.l)
-B.aeZ=s([B.yj,B.VW],t.O)
-B.ab3=new A.cA(B.b0,B.bb,B.ag,B.aeZ,null,null)
+B.af_=s([B.yj,B.VW],t.O)
+B.ab3=new A.cA(B.b0,B.bb,B.ag,B.af_,null,null)
 B.fL=new A.a0(null,null,null,null,null,B.ab3,B.o)
 B.Sa=new A.a0(null,null,null,B.jG,null,null,B.o)
-B.agz=s([B.yj,B.qt],t.O)
-B.aaY=new A.cA(B.b0,B.bb,B.ag,B.agz,null,null)
+B.agA=s([B.yj,B.qt],t.O)
+B.aaY=new A.cA(B.b0,B.bb,B.ag,B.agA,null,null)
 B.Sb=new A.a0(null,null,null,null,null,B.aaY,B.o)
 B.xu=new A.Bq(0,"fill")
 B.fM=new A.Bq(1,"contain")
@@ -151990,7 +151990,7 @@ B.Ui=new A.aPj()
 B.ax=new A.a5l()
 B.i2=new A.a5m()
 B.jm=new A.Fq(0,0,0,0)
-B.afs=s([],A.an("G<aqS>"))
+B.aft=s([],A.an("G<aqS>"))
 B.aQs=new A.aPG()
 B.cB={}
 B.fp=new A.a8(B.cB,[],t.w)
@@ -152270,8 +152270,8 @@ B.aIU=new A.N("Bu b\xf6l\xfcm ge\xe7ici olarak yenilenemedi",null,B.OV,B.ar,null
 B.ab=new A.cw(null,4,null,null)
 B.c8=new A.r(!0,B.aU,null,null,null,null,12,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.aJ9=new A.N("L\xfctfen ba\u015fka bir sekmeye ge\xe7ip tekrar deneyin.",null,B.c8,B.ar,null,null,null,null,null,null,null)
-B.afT=s([B.a7J,B.u,B.aIU,B.ab,B.aJ9],t.p)
-B.Xr=new A.iz(B.O,B.h,B.R,B.k,null,B.aS,null,0,B.afT,null)
+B.afU=s([B.a7J,B.u,B.aIU,B.ab,B.aJ9],t.p)
+B.Xr=new A.iz(B.O,B.h,B.R,B.k,null,B.aS,null,0,B.afU,null)
 B.qP=new A.iA("business_responded","\u0130\u015fletme Yan\u0131tlad\u0131",1,"businessResponded")
 B.yV=new A.iA("reviewing","\u0130nceleniyor",3,"reviewing")
 B.mr=new A.iA("open","\u0130\u015fletmeye \u0130letildi",0,"open")
@@ -152415,9 +152415,9 @@ B.Qu=new A.eS(0,-0.06)
 B.V6=new A.A(0.5333333333333333,0.09803921568627451,0.08627450980392157,0.06666666666666667,B.l)
 B.Vn=new A.A(0.7843137254901961,0.050980392156862744,0.047058823529411764,0.043137254901960784,B.l)
 B.W9=new A.A(0.9333333333333333,0.027450980392156862,0.027450980392156862,0.03137254901960784,B.l)
-B.agS=s([B.V6,B.Vn,B.W9],t.O)
-B.agR=s([0,0.56,1],t.n)
-B.ar7=new A.j8(B.Qu,1.05,B.ag,null,0,B.agS,B.agR,null)
+B.agT=s([B.V6,B.Vn,B.W9],t.O)
+B.agS=s([0,0.56,1],t.n)
+B.ar7=new A.j8(B.Qu,1.05,B.ag,null,0,B.agT,B.agS,null)
 B.Sc=new A.a0(null,null,null,null,null,B.ar7,B.o)
 B.ct=new A.YH(0,"background")
 B.Y8=new A.Jj(B.Sc,B.ct,null,null)
@@ -153690,8 +153690,8 @@ B.acO=s([B.X5,B.f,B.Wb],t.O)
 B.fm=new A.cA(B.b0,B.bb,B.ag,B.acO,null,null)
 B.yH=new A.A(1,0.11372549019607843,0.09019607843137255,0.054901960784313725,B.l)
 B.WB=new A.A(1,0.06666666666666667,0.06666666666666667,0.08627450980392157,B.l)
-B.agt=s([B.yH,B.WB],t.O)
-B.aaN=new A.cA(B.b0,B.bb,B.ag,B.agt,null,null)
+B.agu=s([B.yH,B.WB],t.O)
+B.aaN=new A.cA(B.b0,B.bb,B.ag,B.agu,null,null)
 B.Vk=new A.A(1,0.9921568627450981,0.984313725490196,0.9686274509803922,B.l)
 B.Vh=new A.A(1,0.9607843137254902,0.9450980392156862,0.9137254901960784,B.l)
 B.adZ=s([B.Vk,B.mk,B.Vh],t.O)
@@ -153699,56 +153699,56 @@ B.aaO=new A.cA(B.cG,B.cx,B.ag,B.adZ,null,null)
 B.Wi=new A.A(1,0.16862745098039217,0.12941176470588237,0.054901960784313725,B.l)
 B.Wv=new A.A(1,0.07058823529411765,0.07058823529411765,0.09411764705882353,B.l)
 B.Xj=new A.A(1,0.03137254901960784,0.03137254901960784,0.047058823529411764,B.l)
-B.aga=s([B.Wi,B.Wv,B.Xj],t.O)
-B.aaP=new A.cA(B.b0,B.bb,B.ag,B.aga,null,null)
+B.agb=s([B.Wi,B.Wv,B.Xj],t.O)
+B.aaP=new A.cA(B.b0,B.bb,B.ag,B.agb,null,null)
 B.Va=new A.A(1,0.12941176470588237,0.10588235294117647,0.06274509803921569,B.l)
-B.CH=s([B.Va,B.cj],t.O)
-B.aaQ=new A.cA(B.cG,B.cx,B.ag,B.CH,null,null)
+B.CG=s([B.Va,B.cj],t.O)
+B.aaQ=new A.cA(B.cG,B.cx,B.ag,B.CG,null,null)
 B.Vm=new A.A(1,0.10588235294117647,0.08627450980392157,0.058823529411764705,B.l)
 B.adI=s([B.Vm,B.f8],t.O)
 B.aaR=new A.cA(B.b0,B.bb,B.ag,B.adI,null,null)
-B.aaS=new A.cA(B.b0,B.bb,B.ag,B.CH,null,null)
+B.aaS=new A.cA(B.b0,B.bb,B.ag,B.CG,null,null)
 B.WR=new A.A(1,0.07058823529411765,0.06666666666666667,0.08627450980392157,B.l)
-B.aeY=s([B.yH,B.WR,B.ya],t.O)
-B.aaT=new A.cA(B.b0,B.bb,B.ag,B.aeY,null,null)
+B.aeZ=s([B.yH,B.WR,B.ya],t.O)
+B.aaT=new A.cA(B.b0,B.bb,B.ag,B.aeZ,null,null)
 B.Wg=new A.A(1,0.12549019607843137,0.08235294117647059,0.1607843137254902,B.l)
-B.agK=s([B.Wg,B.cj],t.O)
-B.aaU=new A.cA(B.b0,B.bb,B.ag,B.agK,null,null)
+B.agL=s([B.Wg,B.cj],t.O)
+B.aaU=new A.cA(B.b0,B.bb,B.ag,B.agL,null,null)
 B.VA=new A.A(1,0.09411764705882353,0.09411764705882353,0.11764705882352941,B.l)
-B.ahd=s([B.VA,B.f8],t.O)
-B.aaV=new A.cA(B.b0,B.bb,B.ag,B.ahd,null,null)
+B.ahe=s([B.VA,B.f8],t.O)
+B.aaV=new A.cA(B.b0,B.bb,B.ag,B.ahe,null,null)
 B.yQ=new A.A(1,0.12156862745098039,0.10196078431372549,0.06274509803921569,B.l)
-B.agk=s([B.yQ,B.cj],t.O)
-B.aaW=new A.cA(B.b0,B.bb,B.ag,B.agk,null,null)
+B.agl=s([B.yQ,B.cj],t.O)
+B.aaW=new A.cA(B.b0,B.bb,B.ag,B.agl,null,null)
 B.abV=s([B.m,B.mk],t.O)
 B.aaX=new A.cA(B.b0,B.bb,B.ag,B.abV,null,null)
 B.yT=new A.A(1,0.12156862745098039,0.09803921568627451,0.054901960784313725,B.l)
-B.ah2=s([B.yT,B.qF],t.O)
-B.aaZ=new A.cA(B.b0,B.bb,B.ag,B.ah2,null,null)
+B.ah3=s([B.yT,B.qF],t.O)
+B.aaZ=new A.cA(B.b0,B.bb,B.ag,B.ah3,null,null)
 B.yz=new A.A(1,0.12156862745098039,0.09803921568627451,0.058823529411764705,B.l)
-B.af9=s([B.yz,B.qF],t.O)
-B.ab_=new A.cA(B.b0,B.bb,B.ag,B.af9,null,null)
+B.afa=s([B.yz,B.qF],t.O)
+B.ab_=new A.cA(B.b0,B.bb,B.ag,B.afa,null,null)
 B.Vq=new A.A(1,0.13333333333333333,0.10196078431372549,0.054901960784313725,B.l)
-B.agN=s([B.Vq,B.cj],t.O)
-B.ab0=new A.cA(B.b0,B.bb,B.ag,B.agN,null,null)
+B.agO=s([B.Vq,B.cj],t.O)
+B.ab0=new A.cA(B.b0,B.bb,B.ag,B.agO,null,null)
 B.Wf=new A.A(1,0.1568627450980392,0.12156862745098039,0.054901960784313725,B.l)
 B.WU=new A.A(1,0.09019607843137255,0.09019607843137255,0.11372549019607843,B.l)
-B.agf=s([B.Wf,B.WU],t.O)
-B.ab1=new A.cA(B.b0,B.bb,B.ag,B.agf,null,null)
+B.agg=s([B.Wf,B.WU],t.O)
+B.ab1=new A.cA(B.b0,B.bb,B.ag,B.agg,null,null)
 B.Ve=new A.A(1,0.07058823529411765,0.07058823529411765,0.09019607843137255,B.l)
-B.aff=s([B.yT,B.Ve],t.O)
-B.ab2=new A.cA(B.b0,B.bb,B.ag,B.aff,null,null)
+B.afg=s([B.yT,B.Ve],t.O)
+B.ab2=new A.cA(B.b0,B.bb,B.ag,B.afg,null,null)
 B.Wq=new A.A(1,0.13333333333333333,0.10980392156862745,0.06666666666666667,B.l)
-B.afb=s([B.Wq,B.cj],t.O)
-B.ab4=new A.cA(B.b0,B.bb,B.ag,B.afb,null,null)
+B.afc=s([B.Wq,B.cj],t.O)
+B.ab4=new A.cA(B.b0,B.bb,B.ag,B.afc,null,null)
 B.Xb=new A.A(1,0.06666666666666667,0.06274509803921569,0.050980392156862744,B.l)
 B.X7=new A.A(1,0.0392156862745098,0.0392156862745098,0.050980392156862744,B.l)
-B.afK=s([B.Xb,B.X7,B.a5],t.O)
+B.afL=s([B.Xb,B.X7,B.a5],t.O)
 B.aec=s([0,0.32,1],t.n)
-B.ab7=new A.cA(B.cG,B.cx,B.ag,B.afK,B.aec,null)
+B.ab7=new A.cA(B.cG,B.cx,B.ag,B.afL,B.aec,null)
 B.W3=new A.A(1,0.07450980392156863,0.07450980392156863,0.09411764705882353,B.l)
-B.agh=s([B.yz,B.W3],t.O)
-B.ab8=new A.cA(B.b0,B.bb,B.ag,B.agh,null,null)
+B.agi=s([B.yz,B.W3],t.O)
+B.ab8=new A.cA(B.b0,B.bb,B.ag,B.agi,null,null)
 B.aba=new A.Dc(B.fO,t.wO)
 B.iH=new A.Lo(0,"leading")
 B.abb=new A.Lo(1,"trailing")
@@ -153772,10 +153772,10 @@ B.aoA=new A.ci("Medikal Klasik Cilt Bak\u0131m\u0131","Cilt Bak\u0131m\u0131",12
 B.aom=new A.ci("Akne / Leke Kar\u015f\u0131t\u0131 Protokol","Protokol",1850,50,"Cilt tipine uygun nazik asit/serum dengeli seans.")
 B.aol=new A.ci("Erkek Ar\u0131nd\u0131r\u0131c\u0131 Y\xfcz Bak\u0131m\u0131","Erkek Bak\u0131m",1000,45,"T\u0131ra\u015f hassasiyeti ve g\xf6zenek odakl\u0131 nemlendirme.")
 B.abl=s([B.aop,B.aoA,B.aom,B.aol],t.y8)
-B.aeU=s([1373.2198709594231,-1100.4251190754821,-7.278681089101213],t.n)
+B.aeV=s([1373.2198709594231,-1100.4251190754821,-7.278681089101213],t.n)
 B.aeb=s([-271.815969077903,559.6580465940733,-32.46047482791194],t.n)
 B.ahw=s([1.9622899599665666,-57.173814538844006,308.7233197812385],t.n)
-B.abm=s([B.aeU,B.aeb,B.ahw],t.zg)
+B.abm=s([B.aeV,B.aeb,B.ahw],t.zg)
 B.abn=s(["Fade","Taper","Buzz Cut"],t.s)
 B.Ck=s(["text","multiline","number","phone","datetime","emailAddress","url","visiblePassword","name","address","none","webSearch","twitter"],t.s)
 B.abp=s([239,191,189],t.t)
@@ -153797,14 +153797,14 @@ B.aow=new A.ci("Bat\u0131k T\u0131rnak / Nas\u0131r Bak\u0131m\u0131","\xd6zel B
 B.apa=new A.ci("Topuk \xc7atla\u011f\u0131 & Nem Terapisi","Onar\u0131m",900,40,"Nazik t\xf6rp\xfcleme, yo\u011fun \xfcre/peptit maskesi ve masaj.")
 B.aoL=new A.ci("Refleksoloji Ayak Masaj\u0131","Rahatlama",850,35,"Bask\u0131 noktalar\u0131na y\xf6nelik dinlendirici ayak masaj\u0131.")
 B.abX=s([B.aov,B.aow,B.apa,B.aoL],t.y8)
-B.agv=s([137,80,78,71,13,10,26,10],t.Z)
+B.agw=s([137,80,78,71,13,10,26,10],t.Z)
 B.a84=new A.tY(0,"png")
 B.a8c=new A.oA(B.a84,!1,0,"png")
-B.a82=new A.qh(B.agv,B.a8c,0,"png")
-B.agF=s([71,73,70,56,55,97],t.Z)
-B.a81=new A.qh(B.agF,B.nE,1,"gif87a")
-B.aeF=s([71,73,70,56,57,97],t.Z)
-B.a80=new A.qh(B.aeF,B.nE,2,"gif89a")
+B.a82=new A.qh(B.agw,B.a8c,0,"png")
+B.agG=s([71,73,70,56,55,97],t.Z)
+B.a81=new A.qh(B.agG,B.nE,1,"gif87a")
+B.aeG=s([71,73,70,56,57,97],t.Z)
+B.a80=new A.qh(B.aeG,B.nE,2,"gif89a")
 B.abq=s([255,216,255],t.Z)
 B.a85=new A.tY(2,"jpeg")
 B.a8g=new A.oA(B.a85,!1,3,"jpeg")
@@ -153824,27 +153824,27 @@ B.Cl=s(["January","February","March","April","May","June","July","August","Septe
 B.aca=s([0,0.42,1],t.n)
 B.aef=s([0.41233895,0.35762064,0.18051042],t.n)
 B.acU=s([0.2126,0.7152,0.0722],t.n)
-B.ah8=s([0.01932141,0.11916382,0.95034478],t.n)
-B.acb=s([B.aef,B.acU,B.ah8],t.zg)
+B.ah9=s([0.01932141,0.11916382,0.95034478],t.n)
+B.acb=s([B.aef,B.acU,B.ah9],t.zg)
 B.Cm=s([0,4,12,1,5,13,3,7,15],t.t)
 B.ach=s([65533],t.t)
-B.CQ=s(["10:30","12:30","14:30","16:30"],t.s)
+B.CP=s(["10:30","12:30","14:30","16:30"],t.s)
 B.ek=new A.jc("bronze","Bronz Usta",0,10,4291657522,0,"bronze")
-B.axv=new A.e7("stf_7a","Seda Uzman","T\u0131rnak & Ka\u015f Tasar\u0131mc\u0131s\u0131",B.CQ,!0,"","",0,B.ek,"")
+B.axv=new A.e7("stf_7a","Seda Uzman","T\u0131rnak & Ka\u015f Tasar\u0131mc\u0131s\u0131",B.CP,!0,"","",0,B.ek,"")
 B.acj=s([B.axv],t.At)
 B.acl=s(["10:00","11:00","14:00","16:00"],t.s)
 B.Mb=new A.ad(B.B3,"Genel Bak\u0131\u015f")
-B.asi=new A.ad(B.tm,"Ba\u015fvurular")
+B.asj=new A.ad(B.tm,"Ba\u015fvurular")
 B.arw=new A.ad(B.Bb,"\u0130\u015fletmeler")
 B.arI=new A.ad(B.AS,"M\xfc\u015fteriler")
 B.asz=new A.ad(B.kv,"Randevu & \u015eik\xe2yet")
 B.arx=new A.ad(B.nt,"Kampanyalar")
 B.a2F=new A.U(60978,"MaterialIcons",!1)
-B.arT=new A.ad(B.a2F,"Abonelik & Muhasebe")
+B.arU=new A.ad(B.a2F,"Abonelik & Muhasebe")
 B.tl=new A.U(61901,"MaterialIcons",!1)
-B.asw=new A.ad(B.tl,"R\xfctbe & Lig Sistemi")
-B.ask=new A.ad(B.tq,"Sistem Ayarlar\u0131")
-B.tV=s([B.Mb,B.asi,B.arw,B.arI,B.asz,B.arx,B.arT,B.asw,B.ask],t.VU)
+B.asx=new A.ad(B.tl,"R\xfctbe & Lig Sistemi")
+B.asl=new A.ad(B.tq,"Sistem Ayarlar\u0131")
+B.tV=s([B.Mb,B.asj,B.arw,B.arI,B.asz,B.arx,B.arU,B.asx,B.asl],t.VU)
 B.Qm=new A.jI("ai_biz_monthly_gb","Monthly Pro","\xa311.99 / mo","Flexible",u.f)
 B.Qd=new A.jI("ai_biz_6m_gb","6-Month Growth","\xa359.99","Save 17%",u.W)
 B.Qg=new A.jI("ai_biz_yearly_gb","Annual VIP","\xa3109.99","Save 24%",u.Y)
@@ -153874,16 +153874,16 @@ B.a1N=new A.nd("kivircik","K\u0131v\u0131rc\u0131k Sa\xe7",2,"curly")
 B.acB=s([B.a1M,B.AB,B.a1N,B.AA,B.Az],A.an("G<nd>"))
 B.adv=s([2,1.13276676],t.n)
 B.aby=s([2.18349805,1.20311921],t.n)
-B.afS=s([2.33888662,1.28698796],t.n)
-B.ag1=s([2.48660575,1.36351941],t.n)
+B.afT=s([2.33888662,1.28698796],t.n)
+B.ag2=s([2.48660575,1.36351941],t.n)
 B.acK=s([2.62226596,1.44717976],t.n)
 B.ada=s([2.7514899,1.53385819],t.n)
-B.aeC=s([3.36298265,1.98288283],t.n)
+B.aeD=s([3.36298265,1.98288283],t.n)
 B.adK=s([4.08649929,2.23811846],t.n)
-B.aep=s([4.85481134,2.47563463],t.n)
+B.aeq=s([4.85481134,2.47563463],t.n)
 B.acT=s([5.62945551,2.72948597],t.n)
 B.adx=s([6.43023796,2.98020421],t.n)
-B.Co=s([B.adv,B.aby,B.afS,B.ag1,B.acK,B.ada,B.aeC,B.adK,B.aep,B.acT,B.adx],t.zg)
+B.Co=s([B.adv,B.aby,B.afT,B.ag2,B.acK,B.ada,B.aeD,B.adK,B.aeq,B.acT,B.adx],t.zg)
 B.Q8=new A.HO(0,"server")
 B.acH=s([B.Q8],A.an("G<HO>"))
 B.acI=s(["Arial"],t.s)
@@ -153975,11 +153975,11 @@ B.adl=s(["Da\u011f\u0131n\u0131k Orta","Dalgal\u0131 Uzun","Taper"],t.s)
 B.adn=s(["Fade","Modern K\u0131sa","Alt Kesim (Undercut)"],t.s)
 B.adt=s(["Bob","Kahk\xfcl","Pixie","Katl\u0131 Kesim"],t.s)
 B.v3=new A.ad("all","T\xfcm\xfc")
-B.asx=new A.ad("pending","Beklemede")
-B.asc=new A.ad("confirmed","Onayland\u0131")
-B.as0=new A.ad("completed","Tamamland\u0131")
+B.asy=new A.ad("pending","Beklemede")
+B.asd=new A.ad("confirmed","Onayland\u0131")
+B.as1=new A.ad("completed","Tamamland\u0131")
 B.ark=new A.ad("cancelled","\u0130ptal")
-B.adz=s([B.v3,B.asx,B.asc,B.as0,B.ark],t.Wy)
+B.adz=s([B.v3,B.asy,B.asd,B.as1,B.ark],t.Wy)
 B.cg=new A.iS(0,"icon")
 B.cT=new A.iS(1,"input")
 B.bD=new A.iS(2,"label")
@@ -154061,21 +154061,21 @@ B.ao2=new A.jZ(5,"diamond")
 B.ao3=new A.jZ(6,"sovereign")
 B.kH=s([B.Ir,B.anZ,B.ao_,B.ao0,B.ao1,B.ao2,B.ao3],A.an("G<jZ>"))
 B.ae4=s(["K\u0131sa sakal","Kirli sakal"],t.s)
-B.as6=new A.ad(B.kv,"Randevular")
+B.as7=new A.ad(B.kv,"Randevular")
 B.asI=new A.ad(B.ti,"Hizmetler ve Fiyatlar")
 B.a3b=new A.U(62265,"MaterialIcons",!1)
 B.asH=new A.ad(B.a3b,"\xc7al\u0131\u015fma Saatleri")
-B.asp=new A.ad(B.tk,"Ekip & Uzmanlar")
-B.ash=new A.ad(B.ky,"Ma\u011fazam")
-B.as2=new A.ad(B.B7,"\xdcr\xfcnler ve Sipari\u015fler")
-B.arM=new A.ad(B.nt,"Kampanyalar & Reklam")
+B.asq=new A.ad(B.tk,"Ekip & Uzmanlar")
+B.asi=new A.ad(B.ky,"Ma\u011fazam")
+B.as3=new A.ad(B.B7,"\xdcr\xfcnler ve Sipari\u015fler")
+B.arN=new A.ad(B.nt,"Kampanyalar & Reklam")
 B.ari=new A.ad(B.tl,"R\xfctbe & Haftal\u0131k Lig")
 B.arq=new A.ad(B.tp,"Yorumlar")
 B.arA=new A.ad(B.ko,"Mesajlar")
 B.B1=new A.U(61116,"MaterialIcons",!1)
 B.arm=new A.ad(B.B1,"\u0130statistikler")
-B.asn=new A.ad(B.tq,"\u0130\u015fletme Ayarlar\u0131")
-B.tY=s([B.Mb,B.as6,B.asI,B.asH,B.asp,B.ash,B.as2,B.arM,B.ari,B.arq,B.arA,B.arm,B.asn],t.VU)
+B.aso=new A.ad(B.tq,"\u0130\u015fletme Ayarlar\u0131")
+B.tY=s([B.Mb,B.as7,B.asI,B.asH,B.asq,B.asi,B.as3,B.arN,B.ari,B.arq,B.arA,B.arm,B.aso],t.VU)
 B.QS=new A.dY("CAD","C$","en_CA",!0,10,"cad")
 B.QX=new A.dY("AUD","A$","en_AU",!0,11,"aud")
 B.QW=new A.dY("CHF","CHF","de_CH",!1,12,"chf")
@@ -154108,68 +154108,6 @@ B.aoy=new A.ci("Baba \u2013 O\u011ful Birlikte Paket","Aile",850,60,"Ayn\u0131 a
 B.aoF=new A.ci("\xd6zel G\xfcn \xc7ocuk \u015eekillendirme","\xd6zel G\xfcn",450,30,"Mezuniyet, bayram ve davetler i\xe7in \xf6rg\xfc veya f\xf6n.")
 B.ae9=s([B.aoH,B.aou,B.aoQ,B.aoy,B.aoF],t.y8)
 B.CC=s([0,0.5,1],t.n)
-B.l0=new A.k_("KVKK Ayd\u0131nlatma",0,"kvkk")
-B.asy=new A.ad("1. Veri Sorumlusu ve 5651 Yer Sa\u011flay\u0131c\u0131 K\xfcnyesi","Veri Sorumlusu / Platform: OZNARO (Paket Kimli\u011fi: com.oznaro.app \u2014 Erken Eri\u015fim). KVKK, 5651 Uyar-Kald\u0131r ve destek ileti\u015fim e-postas\u0131: oznaro.destek@gmail.com. Ticari \u015firket kurulumu ve BTK Yer Sa\u011flay\u0131c\u0131 kayd\u0131 tamamland\u0131\u011f\u0131nda MERS\u0130S, a\xe7\u0131k adres ve KEP bilgileri bu alana eklenecektir.")
-B.as9=new A.ad("2. \u0130\u015flenen Ki\u015fisel Veriler","Ad-soyad, e-posta adresi, hesap rol\xfc (M\xfc\u015fteri/\u0130\u015fletme), cihaz g\xfcvenlik kimli\u011fi (yetkisiz giri\u015f korumas\u0131 i\xe7in trustedDeviceIds), izin vermeniz halinde anl\u0131k konum (GPS), randevu/mesajla\u015fma/sipari\u015f kay\u0131tlar\u0131, fatura talebi halinde Vergi/TC Kimlik No, iste\u011fe ba\u011fl\u0131 aile \xfcyesi ad/ya\u015f bilgileri ve y\xfckledi\u011finiz yorum/kan\u0131t/AI g\xf6rselleri i\u015flenir. M\xfc\u015fterilerden telefon numaras\u0131 veya SMS do\u011frulamas\u0131 toplanmaz; i\u015fletmeler iste\u011fe ba\u011fl\u0131 salon ileti\u015fim telefonu ekleyebilir.")
-B.aru=new A.ad("3. \u0130\u015fleme Ama\xe7lar\u0131 ve Hukuki Sebepler (KVKK m.5)","Verileriniz; \xfcyelik ve randevu/sipari\u015f s\xf6zle\u015fmesinin kurulmas\u0131 ve ifas\u0131 (m.5/2-c), vergi/fatura ve 5651 kapsam\u0131ndaki hukuki y\xfck\xfcml\xfcl\xfcklerin yerine getirilmesi (m.5/2-\xe7), hesap ve platform g\xfcvenli\u011finin sa\u011flanmas\u0131 (m.5/2-f me\u015fru menfaat) ile konum, AI foto\u011fraf i\u015flemi veya iste\u011fe ba\u011fl\u0131 kampanya bildirimleri i\xe7in a\xe7\u0131k r\u0131zan\u0131z (m.5/1) hukuki sebeplerine dayan\u0131larak i\u015flenir. Ticari elektronik ileti (6563 s.K.) onays\u0131z g\xf6nderilmez.")
-B.arl=new A.ad("4. Veri Payla\u015f\u0131m\u0131 ve Yurt D\u0131\u015f\u0131na Aktar\u0131m (KVKK m.9)","Randevu ve sipari\u015fin yerine getirilmesi i\xe7in ilgili salon/i\u015fletmeyle ve kanunen yetkili kamu kurumlar\u0131yla payla\u015f\u0131m yap\u0131l\u0131r. Teknik altyap\u0131 gere\u011fi a\u015fa\u011f\u0131daki yurt d\u0131\u015f\u0131 servis sa\u011flay\u0131c\u0131lara s\u0131n\u0131rl\u0131 aktar\u0131m ger\xe7ekle\u015fir: (i) Google Firebase / Google Cloud (kimlik do\u011frulama, veritaban\u0131, depolama, bar\u0131nd\u0131rma \u2014 IP, hesap, randevu ve y\xfcklenen g\xf6rseller), (ii) Render / oznaro-ai.onrender.com (yaln\u0131zca kullan\u0131c\u0131 ba\u015flatt\u0131\u011f\u0131nda AI y\xfcz/usta/asistan iste\u011fi), (iii) OpenStreetMap (harita karolar\u0131 \u2014 IP ve harita koordinat\u0131), (iv) jsDelivr CDN & Google Cloud Storage (web cihaz i\xe7i MediaPipe k\xfct\xfcphanesi \u2014 yaln\u0131zca IP; foto\u011fraf cihazdan \xe7\u0131kmaz). Yurt d\u0131\u015f\u0131na aktar\u0131mlar KVKK m.9 (standart s\xf6zle\u015fmeler / ar\u0131zi haller / ilgili i\u015flemlerde a\xe7\u0131k r\u0131za) \xe7er\xe7evesinde y\xfcr\xfct\xfcl\xfcr.")
-B.asj=new A.ad("5. Saklama S\xfcreleri ve \u0130mha",'Hesap verileri \xfcyelik s\xfcrd\xfc\u011f\xfc m\xfcddet\xe7e saklan\u0131r; "Hesab\u0131m\u0131 Kal\u0131c\u0131 Sil (KVKK)" talebinde profil, favori ve ge\xe7ici AI kay\u0131tlar\u0131 derhal silinir. Fatura/sipari\u015f kay\u0131tlar\u0131 VUK ve TTK gere\u011fi 10 y\u0131l, 5651 kapsam\u0131ndaki eri\u015fim/trafik kay\u0131tlar\u0131 en fazla 2 y\u0131l saklan\u0131r ve s\xfcre sonunda imha edilir.')
-B.as3=new A.ad("6. KVKK m.11 Haklar\u0131n\u0131z ve \xc7ocuk Verileri",'Verilerinizin i\u015flenip i\u015flenmedi\u011fini \xf6\u011frenme, d\xfczeltme, silme, itiraz etme ve zarar giderimi talep etme haklar\u0131n\u0131z\u0131 uygulama i\xe7indeki "Hesab\u0131m\u0131 Kal\u0131c\u0131 Sil (KVKK)" butonundan veya oznaro.destek@gmail.com adresinden kullanabilirsiniz. \xc7ocuk kuaf\xf6r\xfc ve aile randevusu yaln\u0131zca ebeveyn/yasal veli hesab\u0131 \xfczerinden y\xf6netilir.')
-B.ahl=s([B.asy,B.as9,B.aru,B.arl,B.asj,B.as3],t.Wy)
-B.ao5=new A.jr(B.l0,"KVKK Ayd\u0131nlatma Metni (6698 Say\u0131l\u0131 Kanun m.10 & m.9)","1 Ocak 2027",B.ahl)
-B.uJ=new A.k_("Gizlilik & AI",1,"privacy")
-B.asv=new A.ad("1. Cihaz \u0130\xe7i AI \u0130\u015fleme (Varsay\u0131lan)","Sa\xe7 rengi, makyaj, ka\u015f ve y\xfcz \u015fekli analizi cihaz\u0131n\u0131zda (MediaPipe / yerel motor) \xe7al\u0131\u015ft\u0131r\u0131l\u0131r. Foto\u011fraflar\u0131n\u0131z sizin izniniz olmadan kal\u0131c\u0131 olarak saklanmaz veya \xfc\xe7\xfcnc\xfc taraflarla payla\u015f\u0131lmaz.")
-B.ass=new A.ad("2. Sunucu Tabanl\u0131 AI ve EXIF Temizli\u011fi","Sunucu destekli AI analizi (oznaro-ai.onrender.com) yaln\u0131zca kullan\u0131c\u0131 a\xe7\u0131k\xe7a ba\u015flatt\u0131\u011f\u0131nda \xe7al\u0131\u015f\u0131r; EXIF/GPS bilgileri temizlenir ve foto\u011fraflar izinsiz model e\u011fitiminde kullan\u0131lmaz. Y\xfcz analizi yaln\u0131zca stil \xf6nerisi i\xe7indir; kimlik tespiti veya duygu \xe7\u0131kar\u0131m\u0131 yap\u0131lmaz.")
-B.arF=new A.ad("3. \xc7erezler, Yerel Depolama ve Takip Ara\xe7lar\u0131","Web s\xfcr\xfcm\xfcnde yaln\u0131zca oturum g\xfcvenli\u011fi, dil/tema ve PWA tercihleri i\xe7in zorunlu taray\u0131c\u0131 depolamas\u0131 (localStorage / Firebase Auth) kullan\u0131l\u0131r. Reklam \xe7erezi, \xfc\xe7\xfcnc\xfc taraf takip pikseli veya ekran/oturum kayd\u0131 (Hotjar, Clarity vb.) kullan\u0131lmaz; parola ve form girdileri \xfc\xe7\xfcnc\xfc taraflarca kaydedilmez.")
-B.arQ=new A.ad("4. Konum, Bildirim ve Veri G\xfcvenli\u011fi (KVKK m.12)","Konum izni yaln\u0131zca haritada yak\u0131ndaki salonlar\u0131 g\xf6stermek i\xe7in kullan\u0131l\u0131r. Yetkisiz eri\u015fimi engellemek i\xe7in Firebase Authentication, HTTPS/TLS, PII maskeli hata g\xfcnl\xfc\u011f\xfc ve sunucu tarafl\u0131 Firestore/Storage g\xfcvenlik kurallar\u0131 uygulan\u0131r.")
-B.aha=s([B.asv,B.ass,B.arF,B.arQ],t.Wy)
-B.aoa=new A.jr(B.uJ,"Gizlilik Politikas\u0131, \xc7erezler ve AI Foto\u011fraf G\xfcvenli\u011fi","1 Ocak 2027",B.aha)
-B.Ix=new A.k_("Sat\u0131\u015f & \u0130ade",2,"distanceSales")
-B.arj=new A.ad("1. Dijital Paketler ve Otomatik Yenilenen Abonelikler","Haftal\u0131k (7 g\xfcn) veya Ayl\u0131k (30 g\xfcn) OZNARO Pro Pass ve \u0130\u015fletme Pro abonelikleri, d\xf6nem bitiminden en az 24 saat \xf6nce iptal edilmedi\u011fi s\xfcrece se\xe7ilen periyot ve toplam fiyat \xfczerinden otomatik olarak yenilenir. \u0130ptal i\u015flemi Google Play Store > \xd6demeler ve Abonelikler veya Apple App Store > Abonelikler men\xfcs\xfcnden tek dokunu\u015fla yap\u0131labilir. Mesafeli S\xf6zle\u015fmeler Y\xf6netmeli\u011fi m.15/1(\u011f) uyar\u0131nca elektronik ortamda an\u0131nda ifa edilen dijital i\xe7erik/kredi paketlerinde, a\xe7\u0131k \xf6n bilgilendirme ve t\xfcketici onay\u0131 sonras\u0131 cayma hakk\u0131 uygulanmaz. Teknik ar\u0131za halinde kullan\u0131lmayan hak otomatik iade edilir.")
-B.arZ=new A.ad("2. Kiral\u0131k Ma\u011faza \xdcr\xfcnleri ve 14 G\xfcn Cayma Hakk\u0131","OZNARO yaln\u0131zca i\u015fletmelere dijital ma\u011faza/vitrin alan\u0131 kiralar; \xfcr\xfcnlerin sat\u0131c\u0131s\u0131, \xfcreticisi veya ithalat\xe7\u0131s\u0131 de\u011fildir. Fiziksel bak\u0131m \xfcr\xfcnlerinde t\xfcketici teslimattan itibaren 14 g\xfcn i\xe7inde gerek\xe7e g\xf6stermeksizin cayma hakk\u0131n\u0131 kullanabilir (ambalaj\u0131 a\xe7\u0131lm\u0131\u015f hijyen/kozmetik \xfcr\xfcnler m.15/1(\xe7) gere\u011fi hari\xe7tir). Teslimat, fatura ve ay\u0131pl\u0131 mal sorumlulu\u011fu do\u011frudan sat\u0131c\u0131 i\u015fletmeye aittir.")
-B.asA=new A.ad("3. \xd6deme Y\xf6ntemleri ve G\xfcvenlik","OZNARO kesinlikle iyzico kullanmaz. Randevular %0 komisyonludur ve hizmet \xfccreti do\u011frudan i\u015fletmeye \xf6denir. \u0130stemci dekont g\xf6rseli tek ba\u015f\u0131na onay say\u0131lmaz; \xf6deme referans kodu (OZN-...) banka/sunucu onay\u0131yla do\u011frulan\u0131r.")
-B.aeJ=s([B.arj,B.arZ,B.asA],t.Wy)
-B.ao6=new A.jr(B.Ix,"Mesafeli Sat\u0131\u015f, Abonelik ve \u0130ade Ko\u015fullar\u0131 (6502 s.K.)","1 Ocak 2027",B.aeJ)
-B.Iw=new A.k_("Kullan\u0131m Ko\u015fullar\u0131",3,"terms")
-B.arR=new A.ad("1. Platform Rol\xfc, Yer Sa\u011flay\u0131c\u0131 Stat\xfcs\xfc ve %0 Randevu Komisyonu","OZNARO; berber, kuaf\xf6r, g\xfczellik salonu ve bak\u0131m i\u015fletmelerini m\xfc\u015fterilerle bulu\u015fturan randevu platformu olup kullan\u0131c\u0131 i\xe7erikleri ve kiral\u0131k vitrinlerde 5651 say\u0131l\u0131 Kanun m.5 kapsam\u0131nda Yer Sa\u011flay\u0131c\u0131 ve 6563 say\u0131l\u0131 Kanun kapsam\u0131nda teknik altyap\u0131 sa\u011flay\u0131c\u0131s\u0131d\u0131r. Randevulardan %0 komisyon al\u0131n\u0131r.")
-B.aro=new A.ad("2. Kiral\u0131k Ma\u011faza \xdcr\xfcnlerinde Sorumsuzluk Kayd\u0131 (Telif, Marka ve Yasakl\u0131 \xdcr\xfcnler)","OZNARO; i\u015fletmelerin kiralad\u0131klar\u0131 ma\u011fazalarda sergiledikleri veya satt\u0131klar\u0131 \xfcr\xfcnlerin sahibi, \xfcreticisi, ithalat\xe7\u0131s\u0131, depolay\u0131c\u0131s\u0131 veya sat\u0131c\u0131s\u0131 de\u011fildir. Listelenen her \xfcr\xfcn\xfcn yasall\u0131\u011f\u0131, orijinalli\u011fi, Sa\u011fl\u0131k Bakanl\u0131\u011f\u0131 / \xdcTS kozmetik uygunlu\u011fu, son kullanma tarihi, marka ve telif haklar\u0131na (6769 s. SMK, 5846 s. FSEK) uygunlu\u011fu, fatura/vergi y\xfck\xfcml\xfcl\xfc\u011f\xfc ve t\xfcketiciye kar\u015f\u0131 ay\u0131pl\u0131 mal sorumlulu\u011fu m\xfcnhas\u0131ran ilgili i\u015fletmeye aittir. OZNARO bu \xfcr\xfcnlerden do\u011fan hi\xe7bir hukuki, idari veya cezai sorumlulu\u011fu \xfcstlenmez.")
-B.asG=new A.ad("3. Yasakl\u0131 \xdcr\xfcnler ve R\xfccu Hakk\u0131","Sahte/taklit/replika/ka\xe7ak \xfcr\xfcnler, marka veya telif hakk\u0131 ihlal eden g\xf6rsel/logolar, re\xe7eteli ila\xe7lar, Sa\u011fl\u0131k Bakanl\u0131\u011f\u0131 onays\u0131z t\u0131bbi/kozmetik enjeksiyonlar, silah, t\xfct\xfcn, alkol ve mevzuat\xe7a yasak her t\xfcrl\xfc \xfcr\xfcn\xfcn kiral\u0131k ma\u011fazalarda listelenmesi kesinlikle yasakt\u0131r. \u0130\u015fletmenin bu kurallar\u0131 ihlal etmesi sebebiyle OZNARO aleyhine herhangi bir idari para cezas\u0131, tazminat veya yarg\u0131lama gideri do\u011fmas\u0131 halinde, i\u015fletme bu tutar\u0131n tamam\u0131n\u0131 OZNARO'ya ilk talepte nakden \xf6demeyi (r\xfccu) kabul eder.")
-B.arL=new A.ad("4. Uyar-Kald\u0131r (5846 FSEK & 5651) ve \u0130leti\u015fim",'Marka/telif hakk\u0131 sahipleri veya kullan\u0131c\u0131lar ihlal bildirimlerini uygulama i\xe7i "Bildir > Telif / Hukuka Ayk\u0131r\u0131 \u0130\xe7erik" ekran\u0131ndan veya oznaro.destek@gmail.com adresinden iletebilir. Bildirim \xfczerine ilgili \xfcr\xfcn, yorum veya g\xf6rsel y\xf6netici panelinden derhal yay\u0131ndan kald\u0131r\u0131l\u0131r; ihlali tekrarlayan hesaplar kal\u0131c\u0131 olarak kapat\u0131l\u0131r.')
-B.aso=new A.ad("5. Do\u011frulanm\u0131\u015f Yorumlar ve \u0130ki A\u015famal\u0131 \u015eik\xe2yet S\xfcreci","Yaln\u0131zca ger\xe7ekten tamamlanan randevular \xfczerinden yorum yap\u0131labilir. Sahte hesap, manip\xfclatif yorum, spam mesaj veya ba\u015fka kullan\u0131c\u0131/i\u015fletme verilerine m\xfcdahale giri\u015fimleri hesab\u0131n k\u0131s\u0131tlanmas\u0131na neden olur. Anla\u015fmazl\u0131klar \xf6nce i\u015fletmeye iletilir; \xe7\xf6z\xfclmezse y\xf6netici incelemesine ta\u015f\u0131nabilir.")
-B.arU=new A.ad("6. Hizmet Kapsam\u0131 ve Fiyatland\u0131rma De\u011fi\u015fikli\u011fi Hakk\u0131","Uygulaman\u0131n veya belirli \xf6zelliklerin mevcut durumda \xfccretsiz sunulmas\u0131, kal\u0131c\u0131 ya da s\xfcresiz \xfccretsiz kullan\u0131m taahh\xfcd\xfc anlam\u0131na gelmez. OZNARO; \xf6nceden bildirimde bulunmak kayd\u0131yla yeni \xfccretli plan ve paketler sunma, fiyatlar\u0131 g\xfcncelleme ve se\xe7ili \xf6zellikleri iste\u011fe ba\u011fl\u0131 \xfccretli katmanlara alma hakk\u0131n\u0131 sakl\u0131 tutar. Halihaz\u0131rda \xf6denmi\u015f aktif d\xf6nemler tek tarafl\u0131 iptal edilmez.")
-B.acc=s([B.arR,B.aro,B.asG,B.arL,B.aso,B.arU],t.Wy)
-B.ao8=new A.jr(B.Iw,"Kullan\u0131m Ko\u015fullar\u0131 ve 5651 Yer Sa\u011flay\u0131c\u0131 Bildirimi","1 Ocak 2027",B.acc)
-B.Iy=new A.k_("\u0130\u015fletme & \xc7al\u0131\u015fan",4,"businessAgreement")
-B.arr=new A.ad("1. \u0130\u015fletme Do\u011frulama ve Fiyat/Hizmet Do\u011frulu\u011fu",'\u0130\u015fletme; unvan, adres, \xe7al\u0131\u015fma saati, hizmet listesi ve fiyat bilgilerinin g\xfcncel ve ger\xe7e\u011fe uygun olmas\u0131ndan bizzat sorumludur. Kademeli do\u011frulama (e-posta, adres, yetkili ki\u015fi ve gerekti\u011finde resm\xee belge) yap\u0131lmadan "Do\u011frulanm\u0131\u015f" rozeti verilmez.')
-B.arD=new A.ad("2. \u0130\u015fletme Sahibi ve Yetkili \xc7al\u0131\u015fan Sorumlulu\u011fu","\u0130\u015fletme sahibi, davet koduyla yetkilendirdi\u011fi m\xfcd\xfcr ve \xe7al\u0131\u015fanlar\u0131n panelde yapt\u0131\u011f\u0131 t\xfcm i\u015flemlerden m\xfcteselsilen sorumludur. \xc7al\u0131\u015fan ili\u015fkisi sona erdi\u011finde yetkiyi derhal iptal etmek i\u015fletme sahibinin y\xfck\xfcml\xfcl\xfc\u011f\xfcd\xfcr. Bir i\u015fletme ba\u015fka bir i\u015fletmenin m\xfc\u015fteri, randevu veya gelir verisine eri\u015femez.")
-B.asJ=new A.ad("3. Hesap Devri, Ask\u0131ya Alma ve Kapatma [Avukat \u0130ncelemesi \xd6nerilir]","\u0130\u015fletme hesab\u0131 OZNARO'nun yaz\u0131l\u0131 onay\u0131 ve yeni yetkili do\u011frulamas\u0131 olmadan \xfc\xe7\xfcnc\xfc ki\u015filere devredilemez. Sahte profil, puan manip\xfclasyonu, yasakl\u0131 \xfcr\xfcn veya tekrarlayan hakl\u0131 m\xfc\u015fteri \u015fik\xe2yetlerinde i\u015fletme hesab\u0131 gerek\xe7esi bildirilerek ask\u0131ya al\u0131nabilir; i\u015fletme 14 g\xfcn i\xe7inde itiraz edebilir.")
-B.agX=s([B.arr,B.arD,B.asJ],t.Wy)
-B.ao9=new A.jr(B.Iy,"\u0130\u015fletme \xdcyelik, Hizmet ve Yetkili \xc7al\u0131\u015fan S\xf6zle\u015fmesi","29 Aral\u0131k 2026",B.agX)
-B.Iu=new A.k_("Randevu & \u0130ptal",5,"bookingPolicy")
-B.arJ=new A.ad("1. Arac\u0131 Platform Rol\xfc ve Hizmet \u0130fas\u0131 (%0 Komisyon)","OZNARO randevu arac\u0131l\u0131\u011f\u0131 i\xe7in %0 komisyon al\u0131r; berberlik/kuaf\xf6rl\xfck/g\xfczellik hizmetinin bizzat ifas\u0131, hijyeni, kalitesi ve salonda tahsil edilen hizmet bedeli tamamen m\xfc\u015fteri ile ilgili i\u015fletme aras\u0131ndad\u0131r. T\xfcketicinin 6502 say\u0131l\u0131 Kanun kapsam\u0131ndaki yasal haklar\u0131 sakl\u0131d\u0131r.")
-B.as_=new A.ad("2. \u0130ptal, Gecikme ve Gelmeme (No-Show) Kurallar\u0131","M\xfc\u015fteri randevusuna kat\u0131lamayacaksa makul s\xfcre \xf6ncesinde uygulama i\xe7inden iptal etmelidir. Habersiz randevuya gelmeme (no-show) veya i\u015fletmenin mazeretsiz randevu iptali tekrarland\u0131\u011f\u0131nda itibar puan\u0131 ve hesap k\u0131s\u0131t\u0131 uygulanabilir.")
-B.asu=new A.ad("3. \u0130ki A\u015famal\u0131 \u015eik\xe2yet ve \u0130tiraz Prosed\xfcr\xfc",'Hizmet veya randevu uyu\u015fmazl\u0131klar\u0131 \xf6nce ilgili i\u015fletmeye iletilir; 48 saat i\xe7inde \xe7\xf6z\xfclmezse kullan\u0131c\u0131 uygulama i\xe7i "Bildir" veya \u015fik\xe2yet ekran\u0131ndan kan\u0131t ekleyerek OZNARO Destek Merkezi\'ne ta\u015f\u0131yabilir.')
-B.adm=s([B.arJ,B.as_,B.asu],t.Wy)
-B.ao4=new A.jr(B.Iu,"Randevu, \u0130ptal, Gecikme (No-Show) ve Anla\u015fmazl\u0131k Ko\u015fullar\u0131","29 Aral\u0131k 2026",B.adm)
-B.It=new A.k_("AI & Face Studio",6,"aiTerms")
-B.art=new A.ad("1. Estetik \xd6neri Niteli\u011fi ve Sorumluluk S\u0131n\u0131r\u0131","Face Studio, Stil St\xfcdyosu ve Master Club AI analizleri yaln\u0131zca estetik ve teknik \xf6nizleme/geri bildirim ama\xe7l\u0131d\u0131r; t\u0131bbi, dermatolojik, psikolojik te\u015fhis veya kesin sonu\xe7 garantisi niteli\u011fi ta\u015f\u0131maz. 18 ya\u015f alt\u0131 kullan\u0131c\u0131lar yaln\u0131zca veli g\xf6zetimi ve onay\u0131yla kullanabilir.")
-B.as7=new A.ad("2. Foto\u011fraf Gizlili\u011fi, Ge\xe7ici \u0130\u015fleme (TTL = 0) ve \xdc\xe7\xfcnc\xfc Taraf Aktar\u0131m","Sunucu destekli AI analizlerinde foto\u011fraflar EXIF/GPS verileri temizlenerek yaln\u0131zca analiz s\xfcresince i\u015flenir, kal\u0131c\u0131 depolanmaz ve model e\u011fitiminde kullan\u0131lmaz. \u0130\u015fleme s\xfcrecinde g\xfcvenilir bulut/AI alt i\u015fleyenleri (Google Cloud / Gemini, Render) kullan\u0131labilir. Usta \xe7al\u0131\u015fma analizleri varsay\u0131lan %100 gizlidir; m\xfc\u015fterinin ayr\u0131 a\xe7\u0131k izni olmadan portf\xf6yde yay\u0131nlanamaz.")
-B.asl=new A.ad("3. Kredi T\xfcketimi ve Teknik Ar\u0131za \u0130adesi","AI kullan\u0131m hakk\u0131 yaln\u0131zca analiz/\xfcretim ba\u015far\u0131yla tamamland\u0131\u011f\u0131nda d\xfc\u015f\xfcl\xfcr. Sunucu hatas\u0131 veya duvar/ge\xe7ersiz foto\u011fraf reddi halinde kullan\u0131m hakk\u0131 kesilmez veya otomatik iade edilir.")
-B.aez=s([B.art,B.as7,B.asl],t.Wy)
-B.aoc=new A.jr(B.It,"Yapay Zek\xe2 (Face Studio & Stil St\xfcdyosu) Kullan\u0131m Ko\u015fullar\u0131","29 Aral\u0131k 2026",B.aez)
-B.Is=new A.k_("Yar\u0131\u015fma & World",7,"competitionRules")
-B.arH=new A.ad("1. Beceri ve Puan Esasl\u0131 S\u0131ralama (\u015eans Oyunu De\u011fildir) [Avukat \u0130ncelemesi \xd6nerilir]","OZNARO World Usta S\u0131ralamas\u0131 ve Y\xfcz Simetrisi S\u0131ralamas\u0131 tamamen teknik kalite, do\u011frulanm\u0131\u015f m\xfc\u015fteri yorumu ve performans puanlar\u0131na dayan\u0131r; 320 say\u0131l\u0131 KHK kapsam\u0131nda \u015fans oyunu, piyango veya \xe7ekili\u015f niteli\u011fi ta\u015f\u0131maz.")
-B.arp=new A.ad("2. Canl\u0131 Kamera Zorunlulu\u011fu ve Hile/Diskalifiye Kurallar\u0131","Yar\u0131\u015fma kat\u0131l\u0131mlar\u0131 yaln\u0131zca canl\u0131 kamera \xe7ekimiyle yap\u0131labilir; galeri y\xfcklemesi, ayn\u0131 foto\u011fraf\u0131n tekrar\u0131, duvar/sahte nesne foto\u011fraf\u0131, \xe7oklu hesap veya yapay puan manip\xfclasyonu tespit edildi\u011finde kat\u0131l\u0131m reddedilir ve hesap s\u0131ralamadan \xe7\u0131kar\u0131l\u0131r.")
-B.arV=new A.ad("3. Otomatik Lig/Rozet Sistemi ve G\xf6rsel Haklar\u0131","Lig ve rozetler elle se\xe7ilemez; performans y\xfckseldik\xe7e artar, d\xfc\u015ft\xfck\xe7e geriler. Kat\u0131l\u0131mc\u0131, payla\u015ft\u0131\u011f\u0131 i\xe7eri\u011fin kendi haklar\u0131na ait oldu\u011funu ve ba\u015fkalar\u0131n\u0131n ki\u015filik/telif haklar\u0131n\u0131 ihlal etmedi\u011fini taahh\xfct eder.")
-B.ack=s([B.arH,B.arp,B.arV],t.Wy)
-B.aob=new A.jr(B.Is,"OZNARO World Yar\u0131\u015fma, S\u0131ralama ve \xd6d\xfcl Ko\u015fullar\u0131","29 Aral\u0131k 2026",B.ack)
-B.Iv=new A.k_("Uluslararas\u0131 & De\u011fi\u015fiklik",8,"governanceAndInternational")
-B.arY=new A.ad("1. Uluslararas\u0131 Veri Koruma (KVKK, GDPR, UK GDPR, CCPA)","T\xfcrkiye'deki kullan\u0131c\u0131lar i\xe7in 6698 say\u0131l\u0131 KVKK, AB/AEA kullan\u0131c\u0131lar\u0131 i\xe7in GDPR, Birle\u015fik Krall\u0131k i\xe7in UK GDPR ve ABD kullan\u0131c\u0131lar\u0131 i\xe7in ge\xe7erli eyalet gizlilik haklar\u0131 uygulan\u0131r. OZNARO ki\u015fisel verileri \xfc\xe7\xfcnc\xfc taraflara satmaz.")
-B.arO=new A.ad("2. \u0130\u015f Ortaklar\u0131 ve Alt Veri \u0130\u015fleyenler","Altyap\u0131 ve dijital \xf6deme g\xfcvenli\u011fi i\xe7in Google Firebase (kimlik, veritaban\u0131, depolama), Google Cloud / Gemini ve Render (AI sunucu i\u015fleme) ile Google Play / Apple App Store (dijital sat\u0131n alma) hizmet sa\u011flay\u0131c\u0131lar\u0131yla s\xf6zle\u015fmesel veri koruma ilkeleri \xe7er\xe7evesinde \xe7al\u0131\u015f\u0131l\u0131r.")
-B.arz=new A.ad("3. \xc7al\u0131\u015fan/Y\xf6netici Eri\u015fim Gizlili\u011fi ve S\xf6zle\u015fme De\u011fi\u015fiklikleri [Avukat \u0130ncelemesi \xd6nerilir]","OZNARO y\xf6neticileri yaln\u0131zca yetki kapsam\u0131ndaki verilere eri\u015febilir ve t\xfcm kritik i\u015flemler de\u011fi\u015ftirilemez denetim kayd\u0131na (admin_audit_logs) i\u015flenir. S\xf6zle\u015fmelerde esasl\u0131 de\u011fi\u015fiklik yap\u0131ld\u0131\u011f\u0131nda kullan\u0131c\u0131lara y\xfcr\xfcrl\xfckten en az 15 g\xfcn \xf6nce uygulama i\xe7i ve/veya e-posta ile bildirim yap\u0131l\u0131r; de\u011fi\u015fikli\u011fi kabul etmeyen kullan\u0131c\u0131 hesab\u0131n\u0131 \xfccretsiz kapatma ve KVKK kapsam\u0131nda verilerini sildirme hakk\u0131na sahiptir.")
-B.afI=s([B.arY,B.arO,B.arz],t.Wy)
-B.ao7=new A.jr(B.Iv,"Uluslararas\u0131 Kullan\u0131c\u0131lar, Alt \u0130\u015fleyenler, Yetki ve S\xf6zle\u015fme De\u011fi\u015fikli\u011fi","29 Aral\u0131k 2026",B.afI)
-B.CD=s([B.ao5,B.aoa,B.ao6,B.ao8,B.ao9,B.ao4,B.aoc,B.aob,B.ao7],A.an("G<jr>"))
 B.Rk=new A.XC(2,"outer")
 B.ys=new A.A(0.09803921568627451,0,0,0,B.l)
 B.Sr=new A.c3(0.2,B.Rk,B.ys,B.q,11)
@@ -154183,14 +154121,14 @@ B.aeh=s(["Kirli sakal","B\u0131y\u0131k"],t.s)
 B.aej=s(["Bob","Kahk\xfcl","Dalgal\u0131"],t.s)
 B.yi=new A.A(1,0.9647058823529412,0.9372549019607843,0.8784313725490196,B.l)
 B.VK=new A.A(1,0.9333333333333333,0.9098039215686274,0.8549019607843137,B.l)
-B.ael=s([B.yi,B.ma,B.VK],t.O)
+B.aem=s([B.yi,B.ma,B.VK],t.O)
 B.NT=new A.OJ(0,"left")
 B.NU=new A.OJ(1,"right")
-B.aem=s([B.NT,B.NU],A.an("G<OJ>"))
-B.aen=s(["Do\u011fal Nem ve Canl\u0131l\u0131k","Mat ve Dengeli G\xf6r\xfcn\xfcm","I\u015f\u0131lt\u0131l\u0131 Bak\u0131m Efekti"],t.s)
-B.aeo=s(["Pazartesi","Sal\u0131","\xc7ar\u015famba","Per\u015fembe","Cuma","Cumartesi","Pazar"],t.s)
+B.aen=s([B.NT,B.NU],A.an("G<OJ>"))
+B.aeo=s(["Do\u011fal Nem ve Canl\u0131l\u0131k","Mat ve Dengeli G\xf6r\xfcn\xfcm","I\u015f\u0131lt\u0131l\u0131 Bak\u0131m Efekti"],t.s)
+B.aep=s(["Pazartesi","Sal\u0131","\xc7ar\u015famba","Per\u015fembe","Cuma","Cumartesi","Pazar"],t.s)
 B.bf=new A.OW(0,"upstream")
-B.aeq=s([B.bf,B.C],A.an("G<OW>"))
+B.aer=s([B.bf,B.C],A.an("G<OW>"))
 B.ba=new A.zF(0,"rtl")
 B.aG=new A.zF(1,"ltr")
 B.u_=s([B.ba,B.aG],A.an("G<zF>"))
@@ -154207,33 +154145,33 @@ B.at1=new A.dS(B.tf,B.dX,"AI St\xfcdyo")
 B.a1Z=new A.U(57684,"MaterialIcons",!1)
 B.asL=new A.dS(B.ko,B.a1Z,"Mesajlar")
 B.asX=new A.dS(B.kt,B.ks,"Profil ve Ayarlar")
-B.CE=s([B.at_,B.asO,B.asP,B.asQ,B.asK,B.asY,B.at1,B.asL,B.asX],A.an("G<+(U,U,k)>"))
+B.CD=s([B.at_,B.asO,B.asP,B.asQ,B.asK,B.asY,B.at1,B.asL,B.asX],A.an("G<+(U,U,k)>"))
 B.auX=new A.d6("srv_7a","Kal\u0131c\u0131 Oje & G\xfc\xe7lendirme",650,45,"Kal\u0131c\u0131 Oje","")
 B.av5=new A.d6("srv_7b","Protez T\u0131rnak (Jel / Akrilik)",1100,90,"Protez T\u0131rnak","")
 B.auY=new A.d6("srv_7c","Ka\u015f Laminasyonu & Tasar\u0131m",800,45,"Ka\u015f & Kirpik","")
-B.aer=s([B.auX,B.av5,B.auY],t.Go)
-B.CF=s(["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],t.s)
+B.aes=s([B.auX,B.av5,B.auY],t.Go)
+B.CE=s(["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],t.s)
 B.Uw=new A.Bu(0,"auto")
 B.Ux=new A.Bu(1,"full")
 B.Uy=new A.Bu(2,"chromium")
-B.aex=s([B.Uw,B.Ux,B.Uy],A.an("G<Bu>"))
+B.aey=s([B.Uw,B.Ux,B.Uy],A.an("G<Bu>"))
 B.fG=new A.nR(0,"leading")
 B.dO=new A.nR(1,"title")
 B.fH=new A.nR(2,"subtitle")
 B.jt=new A.nR(3,"trailing")
-B.aeB=s([B.fG,B.dO,B.fH,B.jt],A.an("G<nR>"))
-B.CG=s([0,1,2,4,12],t.t)
-B.aeE=s([B.h3,B.ff,B.ka,B.h4],A.an("G<oh>"))
-B.aeG=s(["Bob","Pixie","Katl\u0131 Kesim","Kahk\xfcl"],t.s)
+B.aeC=s([B.fG,B.dO,B.fH,B.jt],A.an("G<nR>"))
+B.CF=s([0,1,2,4,12],t.t)
+B.aeF=s([B.h3,B.ff,B.ka,B.h4],A.an("G<oh>"))
+B.aeH=s(["Bob","Pixie","Katl\u0131 Kesim","Kahk\xfcl"],t.s)
 B.ap2=new A.ci("Protez T\u0131rnak (Jel / Akrilik)","Protez T\u0131rnak",1100,90,"T\u0131rnak uzatma, \u015fekillendirme ve kal\u0131c\u0131 oje dahil.")
 B.aoT=new A.ci("Kal\u0131c\u0131 Oje & G\xfc\xe7lendirme","Kal\u0131c\u0131 Oje",650,45,"Uzun s\xfcre kal\u0131c\u0131, parlak jel oje ve baz g\xfc\xe7lendirme.")
 B.aoD=new A.ci("Manik\xfcr + Pedik\xfcr Paketi","El & Ayak",950,75,"Klasik veya kuru manik\xfcr-pedik\xfcr ve nemlendirici bak\u0131m.")
 B.aoU=new A.ci("Minimal Nail Art Tasar\u0131m","Tasar\u0131m",800,60,"French, chrome veya el \xe7izimi \xf6zel t\u0131rnak tasar\u0131m\u0131.")
-B.aeH=s([B.ap2,B.aoT,B.aoD,B.aoU],t.y8)
+B.aeI=s([B.ap2,B.aoT,B.aoD,B.aoU],t.y8)
 B.Qi=new A.jI("ai_biz_monthly_us","Monthly Pro","$14.99 / mo","Flexible","10x more affordable than Mangomint/Boulevard AI ($125-$300/mo).")
 B.Qh=new A.jI("ai_biz_6m_us","6-Month Growth","$79.99","Save 11%",u.W)
 B.Qf=new A.jI("ai_biz_yearly_us","Annual VIP","$149.99","Save 17%",u.Y)
-B.aeI=s([B.Qi,B.Qh,B.Qf],t.kx)
+B.aeJ=s([B.Qi,B.Qh,B.Qf],t.kx)
 B.Py=new A.eR("Do\u011fal Siyah","Siyah",B.fV)
 B.We=new A.A(1,0.33725490196078434,0.20392156862745098,0.13725490196078433,B.l)
 B.aMx=new A.eR("\xc7ikolata Kahve","\xc7ikolata",B.We)
@@ -154267,12 +154205,12 @@ B.Xc=new A.A(1,0.8156862745098039,0.33725490196078434,0.5411764705882353,B.l)
 B.Pz=new A.eR("Pembe Ton","Pembe",B.Xc)
 B.W6=new A.A(1,0.2784313725490196,0.17254901960784313,0.11764705882352941,B.l)
 B.aMH=new A.eR("Beyaz Sa\xe7\u0131 Koyu Kahveye D\xf6n\xfc\u015ft\xfcr","Beyaz Kapat",B.W6)
-B.aeK=s([B.Py,B.aMx,B.aMu,B.aMq,B.aMD,B.aMv,B.aMM,B.aMp,B.aMK,B.aMy,B.aMz,B.aMI,B.aMF,B.aMC,B.aMt,B.Pz,B.aMH],t.ZY)
-B.aeM=s(["Klasik French Manik\xfcr","Nude Jel Tasar\u0131m","K\u0131rm\u0131z\u0131 Parlak Oje","Gold / Minimal Nail Art","Badem \u015eekil Pastel Oje"],t.s)
+B.aeL=s([B.Py,B.aMx,B.aMu,B.aMq,B.aMD,B.aMv,B.aMM,B.aMp,B.aMK,B.aMy,B.aMz,B.aMI,B.aMF,B.aMC,B.aMt,B.Pz,B.aMH],t.ZY)
+B.aeN=s(["Klasik French Manik\xfcr","Nude Jel Tasar\u0131m","K\u0131rm\u0131z\u0131 Parlak Oje","Gold / Minimal Nail Art","Badem \u015eekil Pastel Oje"],t.s)
 B.cc=new A.jw(1,"fuchsia")
-B.aeN=s([B.b5,B.cc,B.at,B.cd,B.bw,B.ce],A.an("G<jw>"))
-B.aeO=s(["Do\u011fal","Orta","Dolgun"],t.s)
-B.aeP=s(["Kirli sakal","K\u0131sa sakal","Yok"],t.s)
+B.aeO=s([B.b5,B.cc,B.at,B.cd,B.bw,B.ce],A.an("G<jw>"))
+B.aeP=s(["Do\u011fal","Orta","Dolgun"],t.s)
+B.aeQ=s(["Kirli sakal","K\u0131sa sakal","Yok"],t.s)
 B.PA=new A.FK(0,"topLeft")
 B.PD=new A.FK(3,"bottomRight")
 B.aMQ=new A.rF(B.PA,B.PD)
@@ -154281,23 +154219,23 @@ B.PB=new A.FK(1,"topRight")
 B.PC=new A.FK(2,"bottomLeft")
 B.aMR=new A.rF(B.PB,B.PC)
 B.aMS=new A.rF(B.PC,B.PB)
-B.aeQ=s([B.aMQ,B.aMT,B.aMR,B.aMS],A.an("G<rF>"))
-B.aeT=s(["a","b","c"],t.s)
-B.aeW=s([35,30,20,25,30,35,30,25,25],t.n)
+B.aeR=s([B.aMQ,B.aMT,B.aMR,B.aMS],A.an("G<rF>"))
+B.aeU=s(["a","b","c"],t.s)
+B.aeX=s([35,30,20,25,30,35,30,25,25],t.n)
 B.aoC=new A.ci("Buz / Diode Lazer (T\xfcm V\xfccut)","Lazer",2200,45,"So\u011futmal\u0131 ba\u015fl\u0131k ile konforlu t\xfcm v\xfccut seans\u0131.")
 B.ap5=new A.ci("Alexandrite Lazer (B\xf6lgesel)","Lazer",950,25,"A\xe7\u0131k ten ve koyu k\u0131l yap\u0131s\u0131 i\xe7in h\u0131zl\u0131 b\xf6lgesel uygulama.")
 B.apb=new A.ci("Erkek S\u0131rt / G\xf6\u011f\xfcs / Boyun Lazer","Erkek Lazer",1500,35,"Erkek k\u0131l yo\u011funlu\u011funa uygun konforlu seans plan\u0131.")
 B.aoG=new A.ci("Sir A\u011fda & Yat\u0131\u015ft\u0131r\u0131c\u0131 Bak\u0131m","A\u011fda",550,30,"Hijyenik tek kullan\u0131ml\u0131k sir a\u011fda ve yat\u0131\u015ft\u0131r\u0131c\u0131 losyon.")
-B.aeX=s([B.aoC,B.ap5,B.apb,B.aoG],t.y8)
-B.af1=s(["business_1","business_3"],t.s)
-B.af2=s([B.zj,B.zk,B.zl],A.an("G<tG>"))
+B.aeY=s([B.aoC,B.ap5,B.apb,B.aoG],t.y8)
+B.af2=s(["business_1","business_3"],t.s)
+B.af3=s([B.zj,B.zk,B.zl],A.an("G<tG>"))
 B.Xp=new A.A(1,0.12941176470588237,0.10588235294117647,0.06666666666666667,B.l)
 B.Wy=new A.A(1,0.07450980392156863,0.07450980392156863,0.09019607843137255,B.l)
-B.af4=s([B.Xp,B.Wy],t.O)
-B.CO=s(["11:00","13:00","15:00","17:30","19:30"],t.s)
-B.axs=new A.e7("stf_5a","Deniz Terapist","K\u0131demli Spa Uzman\u0131",B.CO,!0,"","",0,B.ek,"")
-B.af5=s([B.axs],t.At)
-B.af6=s(["click","scroll"],t.s)
+B.af5=s([B.Xp,B.Wy],t.O)
+B.CN=s(["11:00","13:00","15:00","17:30","19:30"],t.s)
+B.axs=new A.e7("stf_5a","Deniz Terapist","K\u0131demli Spa Uzman\u0131",B.CN,!0,"","",0,B.ek,"")
+B.af6=s([B.axs],t.At)
+B.af7=s(["click","scroll"],t.s)
 B.aM9=new A.h6("Pazartesi","09:00","20:00",!0)
 B.aM7=new A.h6("Sal\u0131","09:00","20:00",!0)
 B.aM8=new A.h6("\xc7ar\u015famba","09:00","20:00",!0)
@@ -154309,66 +154247,66 @@ B.e_=s([B.aM9,B.aM7,B.aM8,B.aMa,B.aM6,B.aM4,B.aM5],t.rn)
 B.Tb=new A.td()
 B.op=new A.a3q(1,"page")
 B.oq=new A.iG(B.d6,B.op)
-B.af7=s([B.Tb,B.oq],A.an("G<c6>"))
+B.af8=s([B.Tb,B.oq],A.an("G<c6>"))
 B.u0=s([0,0.45,1],t.n)
-B.CP=s(["10:00","11:30","14:00","16:00","18:00"],t.s)
-B.axt=new A.e7("stf_6a","Zeynep Uzman","Estetisyen",B.CP,!0,"","",0,B.ek,"")
-B.afa=s([B.axt],t.At)
+B.CO=s(["10:00","11:30","14:00","16:00","18:00"],t.s)
+B.axt=new A.e7("stf_6a","Zeynep Uzman","Estetisyen",B.CO,!0,"","",0,B.ek,"")
+B.afb=s([B.axt],t.At)
 B.abo=s(["%0 komisyonlu online randevu takvimi","1 koltuk / \xe7al\u0131\u015fma alan\u0131 & temel profil","Do\u011frulanm\u0131\u015f m\xfc\u015fteri yorumlar\u0131"],t.s)
 B.SQ=new A.pM("plan_starter","Ba\u015flang\u0131\xe7","Erken eri\u015fim \u2022 Kal\u0131c\u0131 \xfccretsiz taahh\xfcd\xfc i\xe7ermez",0,0,B.abo,!1)
 B.adr=s(["5 koltuk / \xe7al\u0131\u015fan takvimi & bo\u015f koltuk analizi","Gelmedi (No-Show) Kalkan\u0131 & Bekleme Listesi","Kampanya, sadakat puan\u0131 & detayl\u0131 ciro raporu","Salon ma\u011fazas\u0131 vitrin eri\u015fimi"],t.s)
 B.SR=new A.pM("plan_pro","OZNARO Pro","Tek bir boya/lazer randevusu ayl\u0131k bedeli 3x kar\u015f\u0131lar",399,319,B.adr,!0)
 B.ady=s(["20 koltu\u011fa kadar ekip y\xf6netimi (\xe7oklu \u015fube haz\u0131r)",'Alt\u0131n "Prestij Salon" rozeti & \xf6ncelikli destek',"Ayl\u0131k 20 HD AI St\xfcdyo kredisi (aktifle\u015fti\u011finde)","Ayl\u0131k vitrin \xf6ne \xe7\u0131karma avantaj\u0131"],t.s)
 B.SS=new A.pM("plan_prestige","OZNARO Prestij","Yo\u011fun ve b\xfcy\xfcyen salonlar i\xe7in tam paket",899,719,B.ady,!1)
-B.afe=s([B.SQ,B.SR,B.SS],A.an("G<pM>"))
-B.afh=s(["email"],t.s)
-B.afi=s(["email","username"],t.s)
-B.afB=s([],t.QP)
-B.afz=s([],t.CG)
-B.aft=s([],t.a8)
-B.CI=s([],t.V)
-B.CK=s([],A.an("G<BS>"))
-B.afu=s([],t.Ug)
-B.CN=s([],A.an("G<c_G>"))
-B.afn=s([],t.F)
-B.CJ=s([],t.Bt)
-B.afo=s([],t.fJ)
-B.afl=s([],t.ER)
-B.afp=s([],t.ss)
-B.afv=s([],t.m0)
-B.afx=s([],t.H7)
-B.CL=s([],t.J_)
-B.afw=s([],A.an("G<c0F>"))
-B.CM=s([],t.tc)
+B.aff=s([B.SQ,B.SR,B.SS],A.an("G<pM>"))
+B.afi=s(["email"],t.s)
+B.afj=s(["email","username"],t.s)
+B.afC=s([],t.QP)
+B.afA=s([],t.CG)
+B.afu=s([],t.a8)
+B.CH=s([],t.V)
+B.CJ=s([],A.an("G<BS>"))
+B.afv=s([],t.Ug)
+B.CM=s([],A.an("G<c_G>"))
+B.afo=s([],t.F)
+B.CI=s([],t.Bt)
+B.afp=s([],t.fJ)
+B.afm=s([],t.ER)
+B.afq=s([],t.ss)
+B.afw=s([],t.m0)
+B.afy=s([],t.H7)
+B.CK=s([],t.J_)
+B.afx=s([],A.an("G<c0F>"))
+B.CL=s([],t.tc)
 B.nN=s([],t.jl)
-B.afA=s([],A.an("G<qG>"))
-B.afD=s([],t.wi)
-B.afC=s([],A.an("G<oR<@>>"))
+B.afB=s([],A.an("G<qG>"))
+B.afE=s([],t.wi)
+B.afD=s([],A.an("G<oR<@>>"))
 B.kI=s([],A.an("G<cZ<ag<k,@>>>"))
 B.u1=s([],t.AO)
-B.afy=s([],A.an("G<c2h>"))
-B.afr=s([],t.D1)
+B.afz=s([],A.an("G<c2h>"))
+B.afs=s([],t.D1)
 B.kJ=s([],t.QF)
 B.nM=s([],t.Go)
 B.iI=s([],t.At)
-B.afF=s([],t.Lx)
-B.afq=s([],t.AS)
-B.afE=s([],t.p)
+B.afG=s([],t.Lx)
+B.afr=s([],t.AS)
+B.afF=s([],t.p)
 B.aQE=s([],t.rn)
-B.afk=s([],t.n)
-B.afj=s([],t.t)
+B.afl=s([],t.n)
+B.afk=s([],t.t)
 B.eJ=s([],t.ee)
-B.afm=s([],t._m)
+B.afn=s([],t._m)
 B.dM=new A.pj("customer","M\xfc\u015fteri",0,"customer")
 B.c2=new A.pj("business","\u0130\u015fletme",1,"business")
 B.bg=new A.pj("admin","Y\xf6netici",2,"admin")
-B.afG=s([B.dM,B.c2,B.bg],A.an("G<pj>"))
+B.afH=s([B.dM,B.c2,B.bg],A.an("G<pj>"))
 B.asF=new A.ad("approved","Onayl\u0131")
-B.arK=new A.ad("restricted","K\u0131s\u0131tl\u0131")
+B.arL=new A.ad("restricted","K\u0131s\u0131tl\u0131")
 B.arn=new A.ad("featured","\xd6ne \xc7\u0131kan")
-B.afH=s([B.v3,B.asF,B.arK,B.arn],t.Wy)
-B.afJ=s(["Klasik sakal + b\u0131y\u0131k","K\u0131sa sakal"],t.s)
-B.afL=s(["Do\u011fal \u015eekillendirme","Kavisli Ka\u015f","Dolgun / Kal\u0131n Ka\u015f","D\xfcz Modern Ka\u015f"],t.s)
+B.afI=s([B.v3,B.asF,B.arL,B.arn],t.Wy)
+B.afK=s(["Klasik sakal + b\u0131y\u0131k","K\u0131sa sakal"],t.s)
+B.afM=s(["Do\u011fal \u015eekillendirme","Kavisli Ka\u015f","Dolgun / Kal\u0131n Ka\u015f","D\xfcz Modern Ka\u015f"],t.s)
 B.uK=new A.oP(0,"faceSymmetryPack")
 B.apk=new A.eH("oznaro_face_scan_1",B.uK,"Tekli Ke\u015fif","Single Discovery",20,1,1,0,!1,null,null)
 B.apn=new A.eH("oznaro_face_scan_5",B.uK,"5'li Stil Paketi","5-Scan Style Pack",99,4.99,5,0,!1,"EN \xc7OK TERC\u0130H ED\u0130LEN","MOST POPULAR")
@@ -154397,15 +154335,15 @@ B.IB=new A.oP(5,"businessProShield")
 B.apd=new A.eH("oznaro_biz_pro_monthly",B.IB,"\u0130\u015fletme Pro: No-Show Kalkan\u0131 & Bo\u015f Koltuk (Ayl\u0131k)","Business Pro: No-Show Shield & Empty-Chair Fill (Monthly)",499,24.99,0,30,!0,"%0 KOM\u0130SYON PRO","0% COMMISSION PRO")
 B.apf=new A.eH("oznaro_hd_booster_10",B.iU,"Ekstra 10 HD Pro Booster","Extra 10 HD Pro Booster",49,2.49,10,0,!1,"HIZLI TAKV\u0130YE","QUICK BOOST")
 B.nO=s([B.apk,B.apn,B.aph,B.aps,B.apo,B.apt,B.apj,B.ape,B.apr,B.app,B.apq,B.api,B.apv,B.apg,B.apm,B.apl,B.apu,B.apd,B.apf],A.an("G<eH>"))
-B.afM=s(["S","M","T","W","T","F","S"],t.s)
+B.afN=s(["S","M","T","W","T","F","S"],t.s)
 B.ayi=new A.my("Mesajlar",null)
 B.ayj=new A.my("\u0130stekler",null)
 B.ayg=new A.my("Gruplar",null)
-B.afN=s([B.ayi,B.ayj,B.ayg],t.p)
-B.afP=s(["Katl\u0131 Kesim","Lob","Perde Kahk\xfcl"],t.s)
+B.afO=s([B.ayi,B.ayj,B.ayg],t.p)
+B.afQ=s(["Katl\u0131 Kesim","Lob","Perde Kahk\xfcl"],t.s)
 B.av_=new A.d6("srv_6a","Buz / Diode Lazer (T\xfcm V\xfccut)",2200,45,"Lazer","")
 B.av3=new A.d6("srv_6b","Hydrafacial Derin Cilt Bak\u0131m\u0131",1650,60,"Cilt Bak\u0131m\u0131","")
-B.afQ=s([B.av_,B.av3],t.Go)
+B.afR=s([B.av_,B.av3],t.Go)
 B.a19=new A.j0("TR","T\xfcrkiye",B.hU,B.jC,"UTC+03:00 (Europe/Istanbul)",B.Cd)
 B.aay=new A.ex(31.7683,35.2137)
 B.a1f=new A.j0("PS","Filistin / Palestine",B.hV,B.hS,"UTC+02:00 (Asia/Gaza \u2022 Jerusalem)",B.aay)
@@ -154427,9 +154365,9 @@ B.aaC=new A.ex(40.4093,49.8671)
 B.a1i=new A.j0("AZ","Az\u0259rbaycan",B.lT,B.pR,"UTC+04:00 (Asia/Baku)",B.aaC)
 B.kK=s([B.a19,B.a1f,B.a1g,B.a1e,B.a1b,B.a1h,B.a1d,B.a1a,B.a1c,B.a1i],A.an("G<j0>"))
 B.axw=new A.e7("stf_1a","Ahmet Usta","Ba\u015f Stilist",B.Cv,!0,"","",0,B.ek,"")
-B.afU=s([B.axw],t.At)
+B.afV=s([B.axw],t.At)
 B.Xd=new A.A(1,1,0.9882352941176471,0.9607843137254902,B.l)
-B.afX=s([B.Xd,B.yi],t.O)
+B.afY=s([B.Xd,B.yi],t.O)
 B.W4=new A.A(1,0.6588235294117647,0.11764705882352941,0.16470588235294117,B.l)
 B.aME=new A.eR("K\u0131rm\u0131z\u0131","K\u0131rm\u0131z\u0131",B.W4)
 B.X_=new A.A(1,0.4392156862745098,0.12549019607843137,0.18823529411764706,B.l)
@@ -154439,17 +154377,26 @@ B.aMw=new A.eR("Nude","Nude",B.Wc)
 B.VY=new A.A(1,0.8549019607843137,0.7137254901960784,0.7686274509803922,B.l)
 B.aMs=new A.eR("Pastel","Pastel",B.VY)
 B.aMB=new A.eR("Gold","Gold",B.f)
-B.afY=s([B.aME,B.aML,B.aMw,B.Pz,B.aMs,B.aMB,B.Py],t.ZY)
-B.ast=new A.ad("open","Yeni")
-B.asq=new A.ad("in_review","\u0130nceleniyor")
+B.afZ=s([B.aME,B.aML,B.aMw,B.Pz,B.aMs,B.aMB,B.Py],t.ZY)
+B.asu=new A.ad("open","Yeni")
+B.asr=new A.ad("in_review","\u0130nceleniyor")
 B.arB=new A.ad("resolved","\xc7\xf6z\xfcld\xfc")
-B.afZ=s([B.v3,B.ast,B.asq,B.arB],t.Wy)
-B.ag_=s(["Ana sayfa salon listesinde \xfcst s\u0131ra",'Alt\u0131n "SPONSORLU" rozeti',"\xd6zel reklam ba\u015fl\u0131\u011f\u0131 & f\u0131rsat notu"],t.s)
-B.ag2=s([B.l0,B.uJ,B.Ix,B.Iw,B.Iy,B.Iu,B.It,B.Is,B.Iv],A.an("G<k_>"))
-B.ag3=s(["Taper","Pompadour","Fade","Wolf Cut"],t.s)
+B.ag_=s([B.v3,B.asu,B.asr,B.arB],t.Wy)
+B.ag0=s(["Ana sayfa salon listesinde \xfcst s\u0131ra",'Alt\u0131n "SPONSORLU" rozeti',"\xd6zel reklam ba\u015fl\u0131\u011f\u0131 & f\u0131rsat notu"],t.s)
+B.l0=new A.k_("KVKK Ayd\u0131nlatma",0,"kvkk")
+B.uJ=new A.k_("Gizlilik & AI",1,"privacy")
+B.Ix=new A.k_("Sat\u0131\u015f & \u0130ade",2,"distanceSales")
+B.Iw=new A.k_("Kullan\u0131m Ko\u015fullar\u0131",3,"terms")
+B.Iy=new A.k_("\u0130\u015fletme & \xc7al\u0131\u015fan",4,"businessAgreement")
+B.Iu=new A.k_("Randevu & \u0130ptal",5,"bookingPolicy")
+B.It=new A.k_("AI & Face Studio",6,"aiTerms")
+B.Is=new A.k_("Yar\u0131\u015fma & World",7,"competitionRules")
+B.Iv=new A.k_("Uluslararas\u0131 & De\u011fi\u015fiklik",8,"governanceAndInternational")
+B.ag3=s([B.l0,B.uJ,B.Ix,B.Iw,B.Iy,B.Iu,B.It,B.Is,B.Iv],A.an("G<k_>"))
+B.ag4=s(["Taper","Pompadour","Fade","Wolf Cut"],t.s)
 B.o9=new A.j(0,2)
 B.Sp=new A.c3(0.75,B.am,B.ys,B.o9,1.5)
-B.ag4=s([B.Sp],t.V)
+B.ag5=s([B.Sp],t.V)
 B.anK=new A.j(-0.34,-0.26)
 B.anF=new A.j(0.36,-0.22)
 B.and=new A.j(-0.42,0.08)
@@ -154460,14 +154407,14 @@ B.anL=new A.j(-0.18,-0.36)
 B.anI=new A.j(0.2,-0.34)
 B.anm=new A.j(-0.08,0.38)
 B.anu=new A.j(0.11,-0.18)
-B.ag5=s([B.anK,B.anF,B.and,B.anj,B.anp,B.anv,B.anL,B.anI,B.anm,B.anu],A.an("G<j>"))
-B.ag6=s(["Fade","Taper","Pompadour","Buzz Cut"],t.s)
+B.ag6=s([B.anK,B.anF,B.and,B.anj,B.anp,B.anv,B.anL,B.anI,B.anm,B.anu],A.an("G<j>"))
+B.ag7=s(["Fade","Taper","Pompadour","Buzz Cut"],t.s)
 B.ap9=new A.ci("\u0130sve\xe7 Rahatlama Masaj\u0131 (50 dk)","Masaj",1200,50,"Orta bask\u0131l\u0131 t\xfcm v\xfccut dola\u015f\u0131m ve stres giderici masaj.")
 B.aoE=new A.ci("Geleneksel Hamam Kese & K\xf6p\xfck","Hamam",1400,60,"Buhar, do\u011fal kese peeling ve k\xf6p\xfck masaj\u0131 rit\xfceli.")
 B.ap3=new A.ci("Aromaterapi / S\u0131cak Ta\u015f Masaj\u0131","Spa",1550,60,"Do\u011fal esansiyel ya\u011flar veya volkanik ta\u015flarla derin gev\u015feme.")
 B.aoR=new A.ci("Ba\u015f, Boyun & S\u0131rt Masaj\u0131","Ekspres Masaj",750,30,"Masa ba\u015f\u0131 gerginli\u011fi ve omuz a\u011fr\u0131s\u0131 odakl\u0131 h\u0131zl\u0131 seans.")
-B.ag7=s([B.ap9,B.aoE,B.ap3,B.aoR],t.y8)
-B.agb=s(["Trend Dokulu","Klasik","Da\u011f\u0131n\u0131k Orta"],t.s)
+B.ag8=s([B.ap9,B.aoE,B.ap3,B.aoR],t.y8)
+B.agc=s(["Trend Dokulu","Klasik","Da\u011f\u0131n\u0131k Orta"],t.s)
 B.Md=new A.nx("starter","Ba\u015flang\u0131\xe7",0,0,"starter")
 B.ati=new A.nx("bronze","Bronz",500,1,"bronze")
 B.atn=new A.nx("silver","G\xfcm\xfc\u015f",600,2,"silver")
@@ -154482,13 +154429,66 @@ B.In=new A.jq("shipped","Kargoya Verildi",2,"shipped")
 B.Io=new A.jq("delivered","Teslim Edildi",3,"delivered")
 B.iS=new A.jq("cancelled","\u0130ptal Edildi",4,"cancelled")
 B.ob=new A.jq("refunded","\u0130ade Edildi",5,"refunded")
-B.agi=s([B.uI,B.Im,B.In,B.Io,B.iS,B.ob],t.Pq)
-B.agj=s(["Katl\u0131 Kesim & Form","Ombre & Balayage","F\xf6n & Dalga Tasar\u0131m\u0131","Y\xfcz \u015eekline \xd6zel Stil"],t.s)
-B.agl=s(["Bob","Perde Kahk\xfcl","Dalgal\u0131"],t.s)
+B.agj=s([B.uI,B.Im,B.In,B.Io,B.iS,B.ob],t.Pq)
+B.agk=s(["Katl\u0131 Kesim & Form","Ombre & Balayage","F\xf6n & Dalga Tasar\u0131m\u0131","Y\xfcz \u015eekline \xd6zel Stil"],t.s)
+B.agm=s(["Bob","Perde Kahk\xfcl","Dalgal\u0131"],t.s)
 B.kL=s([B.fJ,B.f1,B.lU,B.lV,B.pZ],t.QP)
-B.agm=s(["Taper","Trend Dokulu","Da\u011f\u0131n\u0131k Orta"],t.s)
-B.agn=s(["name"],t.s)
+B.agn=s(["Taper","Trend Dokulu","Da\u011f\u0131n\u0131k Orta"],t.s)
+B.ago=s(["name"],t.s)
 B.u3=s(["newPassword"],t.s)
+B.arK=new A.ad("1. Veri Sorumlusu ve 5651 Yer Sa\u011flay\u0131c\u0131 K\xfcnyesi","Veri Sorumlusu / Platform: OZNARO (Paket Kimli\u011fi: com.oznaro.app). KVKK, 5651 Uyar-Kald\u0131r ve destek ileti\u015fim e-postas\u0131: oznaro.destek@gmail.com. Ticari \u015firket kurulumu ve BTK Yer Sa\u011flay\u0131c\u0131 kayd\u0131 tamamland\u0131\u011f\u0131nda MERS\u0130S, a\xe7\u0131k adres ve KEP bilgileri bu alana eklenecektir.")
+B.asa=new A.ad("2. \u0130\u015flenen Ki\u015fisel Veriler","Ad-soyad, e-posta adresi, hesap rol\xfc (M\xfc\u015fteri/\u0130\u015fletme), cihaz g\xfcvenlik kimli\u011fi (yetkisiz giri\u015f korumas\u0131 i\xe7in trustedDeviceIds), izin vermeniz halinde anl\u0131k konum (GPS), randevu/mesajla\u015fma/sipari\u015f kay\u0131tlar\u0131, fatura talebi halinde Vergi/TC Kimlik No, iste\u011fe ba\u011fl\u0131 aile \xfcyesi ad/ya\u015f bilgileri ve y\xfckledi\u011finiz yorum/kan\u0131t/AI g\xf6rselleri i\u015flenir. M\xfc\u015fterilerden telefon numaras\u0131 veya SMS do\u011frulamas\u0131 toplanmaz; i\u015fletmeler iste\u011fe ba\u011fl\u0131 salon ileti\u015fim telefonu ekleyebilir.")
+B.aru=new A.ad("3. \u0130\u015fleme Ama\xe7lar\u0131 ve Hukuki Sebepler (KVKK m.5)","Verileriniz; \xfcyelik ve randevu/sipari\u015f s\xf6zle\u015fmesinin kurulmas\u0131 ve ifas\u0131 (m.5/2-c), vergi/fatura ve 5651 kapsam\u0131ndaki hukuki y\xfck\xfcml\xfcl\xfcklerin yerine getirilmesi (m.5/2-\xe7), hesap ve platform g\xfcvenli\u011finin sa\u011flanmas\u0131 (m.5/2-f me\u015fru menfaat) ile konum, AI foto\u011fraf i\u015flemi veya iste\u011fe ba\u011fl\u0131 kampanya bildirimleri i\xe7in a\xe7\u0131k r\u0131zan\u0131z (m.5/1) hukuki sebeplerine dayan\u0131larak i\u015flenir. Ticari elektronik ileti (6563 s.K.) onays\u0131z g\xf6nderilmez.")
+B.arl=new A.ad("4. Veri Payla\u015f\u0131m\u0131 ve Yurt D\u0131\u015f\u0131na Aktar\u0131m (KVKK m.9)","Randevu ve sipari\u015fin yerine getirilmesi i\xe7in ilgili salon/i\u015fletmeyle ve kanunen yetkili kamu kurumlar\u0131yla payla\u015f\u0131m yap\u0131l\u0131r. Teknik altyap\u0131 gere\u011fi a\u015fa\u011f\u0131daki yurt d\u0131\u015f\u0131 servis sa\u011flay\u0131c\u0131lara s\u0131n\u0131rl\u0131 aktar\u0131m ger\xe7ekle\u015fir: (i) Google Firebase / Google Cloud (kimlik do\u011frulama, veritaban\u0131, depolama, bar\u0131nd\u0131rma \u2014 IP, hesap, randevu ve y\xfcklenen g\xf6rseller), (ii) Render / oznaro-ai.onrender.com (yaln\u0131zca kullan\u0131c\u0131 ba\u015flatt\u0131\u011f\u0131nda AI y\xfcz/usta/asistan iste\u011fi), (iii) OpenStreetMap (harita karolar\u0131 \u2014 IP ve harita koordinat\u0131), (iv) jsDelivr CDN & Google Cloud Storage (web cihaz i\xe7i MediaPipe k\xfct\xfcphanesi \u2014 yaln\u0131zca IP; foto\u011fraf cihazdan \xe7\u0131kmaz). Yurt d\u0131\u015f\u0131na aktar\u0131mlar KVKK m.9 (standart s\xf6zle\u015fmeler / ar\u0131zi haller / ilgili i\u015flemlerde a\xe7\u0131k r\u0131za) \xe7er\xe7evesinde y\xfcr\xfct\xfcl\xfcr.")
+B.ask=new A.ad("5. Saklama S\xfcreleri ve \u0130mha",'Hesap verileri \xfcyelik s\xfcrd\xfc\u011f\xfc m\xfcddet\xe7e saklan\u0131r; "Hesab\u0131m\u0131 Kal\u0131c\u0131 Sil (KVKK)" talebinde profil, favori ve ge\xe7ici AI kay\u0131tlar\u0131 derhal silinir. Fatura/sipari\u015f kay\u0131tlar\u0131 VUK ve TTK gere\u011fi 10 y\u0131l, 5651 kapsam\u0131ndaki eri\u015fim/trafik kay\u0131tlar\u0131 en fazla 2 y\u0131l saklan\u0131r ve s\xfcre sonunda imha edilir.')
+B.as4=new A.ad("6. KVKK m.11 Haklar\u0131n\u0131z ve \xc7ocuk Verileri",'Verilerinizin i\u015flenip i\u015flenmedi\u011fini \xf6\u011frenme, d\xfczeltme, silme, itiraz etme ve zarar giderimi talep etme haklar\u0131n\u0131z\u0131 uygulama i\xe7indeki "Hesab\u0131m\u0131 Kal\u0131c\u0131 Sil (KVKK)" butonundan veya oznaro.destek@gmail.com adresinden kullanabilirsiniz. \xc7ocuk kuaf\xf6r\xfc ve aile randevusu yaln\u0131zca ebeveyn/yasal veli hesab\u0131 \xfczerinden y\xf6netilir.')
+B.ael=s([B.arK,B.asa,B.aru,B.arl,B.ask,B.as4],t.Wy)
+B.aoc=new A.jr(B.l0,"KVKK Ayd\u0131nlatma Metni (6698 Say\u0131l\u0131 Kanun m.10 & m.9)","1 Ocak 2027",B.ael)
+B.asw=new A.ad("1. Cihaz \u0130\xe7i AI \u0130\u015fleme (Varsay\u0131lan)","Sa\xe7 rengi, makyaj, ka\u015f ve y\xfcz \u015fekli analizi cihaz\u0131n\u0131zda (MediaPipe / yerel motor) \xe7al\u0131\u015ft\u0131r\u0131l\u0131r. Foto\u011fraflar\u0131n\u0131z sizin izniniz olmadan kal\u0131c\u0131 olarak saklanmaz veya \xfc\xe7\xfcnc\xfc taraflarla payla\u015f\u0131lmaz.")
+B.ast=new A.ad("2. Sunucu Tabanl\u0131 AI ve EXIF Temizli\u011fi","Sunucu destekli AI analizi (oznaro-ai.onrender.com) yaln\u0131zca kullan\u0131c\u0131 a\xe7\u0131k\xe7a ba\u015flatt\u0131\u011f\u0131nda \xe7al\u0131\u015f\u0131r; EXIF/GPS bilgileri temizlenir ve foto\u011fraflar izinsiz model e\u011fitiminde kullan\u0131lmaz. Y\xfcz analizi yaln\u0131zca stil \xf6nerisi i\xe7indir; kimlik tespiti veya duygu \xe7\u0131kar\u0131m\u0131 yap\u0131lmaz.")
+B.arF=new A.ad("3. \xc7erezler, Yerel Depolama ve Takip Ara\xe7lar\u0131","Web s\xfcr\xfcm\xfcnde yaln\u0131zca oturum g\xfcvenli\u011fi, dil/tema ve PWA tercihleri i\xe7in zorunlu taray\u0131c\u0131 depolamas\u0131 (localStorage / Firebase Auth) kullan\u0131l\u0131r. Reklam \xe7erezi, \xfc\xe7\xfcnc\xfc taraf takip pikseli veya ekran/oturum kayd\u0131 (Hotjar, Clarity vb.) kullan\u0131lmaz; parola ve form girdileri \xfc\xe7\xfcnc\xfc taraflarca kaydedilmez.")
+B.arR=new A.ad("4. Konum, Bildirim ve Veri G\xfcvenli\u011fi (KVKK m.12)","Konum izni yaln\u0131zca haritada yak\u0131ndaki salonlar\u0131 g\xf6stermek i\xe7in kullan\u0131l\u0131r. Yetkisiz eri\u015fimi engellemek i\xe7in Firebase Authentication, HTTPS/TLS, PII maskeli hata g\xfcnl\xfc\u011f\xfc ve sunucu tarafl\u0131 Firestore/Storage g\xfcvenlik kurallar\u0131 uygulan\u0131r.")
+B.ahb=s([B.asw,B.ast,B.arF,B.arR],t.Wy)
+B.ao9=new A.jr(B.uJ,"Gizlilik Politikas\u0131, \xc7erezler ve AI Foto\u011fraf G\xfcvenli\u011fi","1 Ocak 2027",B.ahb)
+B.arj=new A.ad("1. Dijital Paketler ve Otomatik Yenilenen Abonelikler","Haftal\u0131k (7 g\xfcn) veya Ayl\u0131k (30 g\xfcn) OZNARO Pro Pass ve \u0130\u015fletme Pro abonelikleri, d\xf6nem bitiminden en az 24 saat \xf6nce iptal edilmedi\u011fi s\xfcrece se\xe7ilen periyot ve toplam fiyat \xfczerinden otomatik olarak yenilenir. \u0130ptal i\u015flemi Google Play Store > \xd6demeler ve Abonelikler veya Apple App Store > Abonelikler men\xfcs\xfcnden tek dokunu\u015fla yap\u0131labilir. Mesafeli S\xf6zle\u015fmeler Y\xf6netmeli\u011fi m.15/1(\u011f) uyar\u0131nca elektronik ortamda an\u0131nda ifa edilen dijital i\xe7erik/kredi paketlerinde, a\xe7\u0131k \xf6n bilgilendirme ve t\xfcketici onay\u0131 sonras\u0131 cayma hakk\u0131 uygulanmaz. Teknik ar\u0131za halinde kullan\u0131lmayan hak otomatik iade edilir.")
+B.as_=new A.ad("2. Kiral\u0131k Ma\u011faza \xdcr\xfcnleri ve 14 G\xfcn Cayma Hakk\u0131","OZNARO yaln\u0131zca i\u015fletmelere dijital ma\u011faza/vitrin alan\u0131 kiralar; \xfcr\xfcnlerin sat\u0131c\u0131s\u0131, \xfcreticisi veya ithalat\xe7\u0131s\u0131 de\u011fildir. Fiziksel bak\u0131m \xfcr\xfcnlerinde t\xfcketici teslimattan itibaren 14 g\xfcn i\xe7inde gerek\xe7e g\xf6stermeksizin cayma hakk\u0131n\u0131 kullanabilir (ambalaj\u0131 a\xe7\u0131lm\u0131\u015f hijyen/kozmetik \xfcr\xfcnler m.15/1(\xe7) gere\u011fi hari\xe7tir). Teslimat, fatura ve ay\u0131pl\u0131 mal sorumlulu\u011fu do\u011frudan sat\u0131c\u0131 i\u015fletmeye aittir.")
+B.asA=new A.ad("3. \xd6deme Y\xf6ntemleri ve G\xfcvenlik","OZNARO kesinlikle iyzico kullanmaz. Randevular %0 komisyonludur ve hizmet \xfccreti do\u011frudan i\u015fletmeye \xf6denir. \u0130stemci dekont g\xf6rseli tek ba\u015f\u0131na onay say\u0131lmaz; \xf6deme referans kodu (OZN-...) banka/sunucu onay\u0131yla do\u011frulan\u0131r.")
+B.aeK=s([B.arj,B.as_,B.asA],t.Wy)
+B.ao5=new A.jr(B.Ix,"Mesafeli Sat\u0131\u015f, Abonelik ve \u0130ade Ko\u015fullar\u0131 (6502 s.K.)","1 Ocak 2027",B.aeK)
+B.arS=new A.ad("1. Platform Rol\xfc, Yer Sa\u011flay\u0131c\u0131 Stat\xfcs\xfc ve %0 Randevu Komisyonu","OZNARO; berber, kuaf\xf6r, g\xfczellik salonu ve bak\u0131m i\u015fletmelerini m\xfc\u015fterilerle bulu\u015fturan randevu platformu olup kullan\u0131c\u0131 i\xe7erikleri ve kiral\u0131k vitrinlerde 5651 say\u0131l\u0131 Kanun m.5 kapsam\u0131nda Yer Sa\u011flay\u0131c\u0131 ve 6563 say\u0131l\u0131 Kanun kapsam\u0131nda teknik altyap\u0131 sa\u011flay\u0131c\u0131s\u0131d\u0131r. Randevulardan %0 komisyon al\u0131n\u0131r.")
+B.aro=new A.ad("2. Kiral\u0131k Ma\u011faza \xdcr\xfcnlerinde Sorumsuzluk Kayd\u0131 (Telif, Marka ve Yasakl\u0131 \xdcr\xfcnler)","OZNARO; i\u015fletmelerin kiralad\u0131klar\u0131 ma\u011fazalarda sergiledikleri veya satt\u0131klar\u0131 \xfcr\xfcnlerin sahibi, \xfcreticisi, ithalat\xe7\u0131s\u0131, depolay\u0131c\u0131s\u0131 veya sat\u0131c\u0131s\u0131 de\u011fildir. Listelenen her \xfcr\xfcn\xfcn yasall\u0131\u011f\u0131, orijinalli\u011fi, Sa\u011fl\u0131k Bakanl\u0131\u011f\u0131 / \xdcTS kozmetik uygunlu\u011fu, son kullanma tarihi, marka ve telif haklar\u0131na (6769 s. SMK, 5846 s. FSEK) uygunlu\u011fu, fatura/vergi y\xfck\xfcml\xfcl\xfc\u011f\xfc ve t\xfcketiciye kar\u015f\u0131 ay\u0131pl\u0131 mal sorumlulu\u011fu m\xfcnhas\u0131ran ilgili i\u015fletmeye aittir. OZNARO bu \xfcr\xfcnlerden do\u011fan hi\xe7bir hukuki, idari veya cezai sorumlulu\u011fu \xfcstlenmez.")
+B.asG=new A.ad("3. Yasakl\u0131 \xdcr\xfcnler ve R\xfccu Hakk\u0131","Sahte/taklit/replika/ka\xe7ak \xfcr\xfcnler, marka veya telif hakk\u0131 ihlal eden g\xf6rsel/logolar, re\xe7eteli ila\xe7lar, Sa\u011fl\u0131k Bakanl\u0131\u011f\u0131 onays\u0131z t\u0131bbi/kozmetik enjeksiyonlar, silah, t\xfct\xfcn, alkol ve mevzuat\xe7a yasak her t\xfcrl\xfc \xfcr\xfcn\xfcn kiral\u0131k ma\u011fazalarda listelenmesi kesinlikle yasakt\u0131r. \u0130\u015fletmenin bu kurallar\u0131 ihlal etmesi sebebiyle OZNARO aleyhine herhangi bir idari para cezas\u0131, tazminat veya yarg\u0131lama gideri do\u011fmas\u0131 halinde, i\u015fletme bu tutar\u0131n tamam\u0131n\u0131 OZNARO'ya ilk talepte nakden \xf6demeyi (r\xfccu) kabul eder.")
+B.arM=new A.ad("4. Uyar-Kald\u0131r (5846 FSEK & 5651) ve \u0130leti\u015fim",'Marka/telif hakk\u0131 sahipleri veya kullan\u0131c\u0131lar ihlal bildirimlerini uygulama i\xe7i "Bildir > Telif / Hukuka Ayk\u0131r\u0131 \u0130\xe7erik" ekran\u0131ndan veya oznaro.destek@gmail.com adresinden iletebilir. Bildirim \xfczerine ilgili \xfcr\xfcn, yorum veya g\xf6rsel y\xf6netici panelinden derhal yay\u0131ndan kald\u0131r\u0131l\u0131r; ihlali tekrarlayan hesaplar kal\u0131c\u0131 olarak kapat\u0131l\u0131r.')
+B.asp=new A.ad("5. Do\u011frulanm\u0131\u015f Yorumlar ve \u0130ki A\u015famal\u0131 \u015eik\xe2yet S\xfcreci","Yaln\u0131zca ger\xe7ekten tamamlanan randevular \xfczerinden yorum yap\u0131labilir. Sahte hesap, manip\xfclatif yorum, spam mesaj veya ba\u015fka kullan\u0131c\u0131/i\u015fletme verilerine m\xfcdahale giri\u015fimleri hesab\u0131n k\u0131s\u0131tlanmas\u0131na neden olur. Anla\u015fmazl\u0131klar \xf6nce i\u015fletmeye iletilir; \xe7\xf6z\xfclmezse y\xf6netici incelemesine ta\u015f\u0131nabilir.")
+B.arV=new A.ad("6. Hizmet Kapsam\u0131 ve Fiyatland\u0131rma De\u011fi\u015fikli\u011fi Hakk\u0131","Uygulaman\u0131n veya belirli \xf6zelliklerin mevcut durumda \xfccretsiz sunulmas\u0131, kal\u0131c\u0131 ya da s\xfcresiz \xfccretsiz kullan\u0131m taahh\xfcd\xfc anlam\u0131na gelmez. OZNARO; \xf6nceden bildirimde bulunmak kayd\u0131yla yeni \xfccretli plan ve paketler sunma, fiyatlar\u0131 g\xfcncelleme ve se\xe7ili \xf6zellikleri iste\u011fe ba\u011fl\u0131 \xfccretli katmanlara alma hakk\u0131n\u0131 sakl\u0131 tutar. Halihaz\u0131rda \xf6denmi\u015f aktif d\xf6nemler tek tarafl\u0131 iptal edilmez.")
+B.acc=s([B.arS,B.aro,B.asG,B.arM,B.asp,B.arV],t.Wy)
+B.ao7=new A.jr(B.Iw,"Kullan\u0131m Ko\u015fullar\u0131 ve 5651 Yer Sa\u011flay\u0131c\u0131 Bildirimi","1 Ocak 2027",B.acc)
+B.arr=new A.ad("1. \u0130\u015fletme Do\u011frulama ve Fiyat/Hizmet Do\u011frulu\u011fu",'\u0130\u015fletme; unvan, adres, \xe7al\u0131\u015fma saati, hizmet listesi ve fiyat bilgilerinin g\xfcncel ve ger\xe7e\u011fe uygun olmas\u0131ndan bizzat sorumludur. Kademeli do\u011frulama (e-posta, adres, yetkili ki\u015fi ve gerekti\u011finde resm\xee belge) yap\u0131lmadan "Do\u011frulanm\u0131\u015f" rozeti verilmez.')
+B.arD=new A.ad("2. \u0130\u015fletme Sahibi ve Yetkili \xc7al\u0131\u015fan Sorumlulu\u011fu","\u0130\u015fletme sahibi, davet koduyla yetkilendirdi\u011fi m\xfcd\xfcr ve \xe7al\u0131\u015fanlar\u0131n panelde yapt\u0131\u011f\u0131 t\xfcm i\u015flemlerden m\xfcteselsilen sorumludur. \xc7al\u0131\u015fan ili\u015fkisi sona erdi\u011finde yetkiyi derhal iptal etmek i\u015fletme sahibinin y\xfck\xfcml\xfcl\xfc\u011f\xfcd\xfcr. Bir i\u015fletme ba\u015fka bir i\u015fletmenin m\xfc\u015fteri, randevu veya gelir verisine eri\u015femez.")
+B.asJ=new A.ad("3. Hesap Devri, Ask\u0131ya Alma ve Kapatma [Avukat \u0130ncelemesi \xd6nerilir]","\u0130\u015fletme hesab\u0131 OZNARO'nun yaz\u0131l\u0131 onay\u0131 ve yeni yetkili do\u011frulamas\u0131 olmadan \xfc\xe7\xfcnc\xfc ki\u015filere devredilemez. Sahte profil, puan manip\xfclasyonu, yasakl\u0131 \xfcr\xfcn veya tekrarlayan hakl\u0131 m\xfc\u015fteri \u015fik\xe2yetlerinde i\u015fletme hesab\u0131 gerek\xe7esi bildirilerek ask\u0131ya al\u0131nabilir; i\u015fletme 14 g\xfcn i\xe7inde itiraz edebilir.")
+B.agY=s([B.arr,B.arD,B.asJ],t.Wy)
+B.ao8=new A.jr(B.Iy,"\u0130\u015fletme \xdcyelik, Hizmet ve Yetkili \xc7al\u0131\u015fan S\xf6zle\u015fmesi","29 Aral\u0131k 2026",B.agY)
+B.arJ=new A.ad("1. Arac\u0131 Platform Rol\xfc ve Hizmet \u0130fas\u0131 (%0 Komisyon)","OZNARO randevu arac\u0131l\u0131\u011f\u0131 i\xe7in %0 komisyon al\u0131r; berberlik/kuaf\xf6rl\xfck/g\xfczellik hizmetinin bizzat ifas\u0131, hijyeni, kalitesi ve salonda tahsil edilen hizmet bedeli tamamen m\xfc\u015fteri ile ilgili i\u015fletme aras\u0131ndad\u0131r. T\xfcketicinin 6502 say\u0131l\u0131 Kanun kapsam\u0131ndaki yasal haklar\u0131 sakl\u0131d\u0131r.")
+B.as0=new A.ad("2. \u0130ptal, Gecikme ve Gelmeme (No-Show) Kurallar\u0131","M\xfc\u015fteri randevusuna kat\u0131lamayacaksa makul s\xfcre \xf6ncesinde uygulama i\xe7inden iptal etmelidir. Habersiz randevuya gelmeme (no-show) veya i\u015fletmenin mazeretsiz randevu iptali tekrarland\u0131\u011f\u0131nda itibar puan\u0131 ve hesap k\u0131s\u0131t\u0131 uygulanabilir.")
+B.asv=new A.ad("3. \u0130ki A\u015famal\u0131 \u015eik\xe2yet ve \u0130tiraz Prosed\xfcr\xfc",'Hizmet veya randevu uyu\u015fmazl\u0131klar\u0131 \xf6nce ilgili i\u015fletmeye iletilir; 48 saat i\xe7inde \xe7\xf6z\xfclmezse kullan\u0131c\u0131 uygulama i\xe7i "Bildir" veya \u015fik\xe2yet ekran\u0131ndan kan\u0131t ekleyerek OZNARO Destek Merkezi\'ne ta\u015f\u0131yabilir.')
+B.adm=s([B.arJ,B.as0,B.asv],t.Wy)
+B.ao4=new A.jr(B.Iu,"Randevu, \u0130ptal, Gecikme (No-Show) ve Anla\u015fmazl\u0131k Ko\u015fullar\u0131","29 Aral\u0131k 2026",B.adm)
+B.art=new A.ad("1. Estetik \xd6neri Niteli\u011fi ve Sorumluluk S\u0131n\u0131r\u0131","Face Studio, Stil St\xfcdyosu ve Master Club AI analizleri yaln\u0131zca estetik ve teknik \xf6nizleme/geri bildirim ama\xe7l\u0131d\u0131r; t\u0131bbi, dermatolojik, psikolojik te\u015fhis veya kesin sonu\xe7 garantisi niteli\u011fi ta\u015f\u0131maz. 18 ya\u015f alt\u0131 kullan\u0131c\u0131lar yaln\u0131zca veli g\xf6zetimi ve onay\u0131yla kullanabilir.")
+B.as8=new A.ad("2. Foto\u011fraf Gizlili\u011fi, Ge\xe7ici \u0130\u015fleme (TTL = 0) ve \xdc\xe7\xfcnc\xfc Taraf Aktar\u0131m","Sunucu destekli AI analizlerinde foto\u011fraflar EXIF/GPS verileri temizlenerek yaln\u0131zca analiz s\xfcresince i\u015flenir, kal\u0131c\u0131 depolanmaz ve model e\u011fitiminde kullan\u0131lmaz. \u0130\u015fleme s\xfcrecinde g\xfcvenilir bulut/AI alt i\u015fleyenleri (Google Cloud / Gemini, Render) kullan\u0131labilir. Usta \xe7al\u0131\u015fma analizleri varsay\u0131lan %100 gizlidir; m\xfc\u015fterinin ayr\u0131 a\xe7\u0131k izni olmadan portf\xf6yde yay\u0131nlanamaz.")
+B.asm=new A.ad("3. Kredi T\xfcketimi ve Teknik Ar\u0131za \u0130adesi","AI kullan\u0131m hakk\u0131 yaln\u0131zca analiz/\xfcretim ba\u015far\u0131yla tamamland\u0131\u011f\u0131nda d\xfc\u015f\xfcl\xfcr. Sunucu hatas\u0131 veya duvar/ge\xe7ersiz foto\u011fraf reddi halinde kullan\u0131m hakk\u0131 kesilmez veya otomatik iade edilir.")
+B.aeA=s([B.art,B.as8,B.asm],t.Wy)
+B.aob=new A.jr(B.It,"Yapay Zek\xe2 (Face Studio & Stil St\xfcdyosu) Kullan\u0131m Ko\u015fullar\u0131","29 Aral\u0131k 2026",B.aeA)
+B.arH=new A.ad("1. Beceri ve Puan Esasl\u0131 S\u0131ralama (\u015eans Oyunu De\u011fildir) [Avukat \u0130ncelemesi \xd6nerilir]","OZNARO World Usta S\u0131ralamas\u0131 ve Y\xfcz Simetrisi S\u0131ralamas\u0131 tamamen teknik kalite, do\u011frulanm\u0131\u015f m\xfc\u015fteri yorumu ve performans puanlar\u0131na dayan\u0131r; 320 say\u0131l\u0131 KHK kapsam\u0131nda \u015fans oyunu, piyango veya \xe7ekili\u015f niteli\u011fi ta\u015f\u0131maz.")
+B.arp=new A.ad("2. Canl\u0131 Kamera Zorunlulu\u011fu ve Hile/Diskalifiye Kurallar\u0131","Yar\u0131\u015fma kat\u0131l\u0131mlar\u0131 yaln\u0131zca canl\u0131 kamera \xe7ekimiyle yap\u0131labilir; galeri y\xfcklemesi, ayn\u0131 foto\u011fraf\u0131n tekrar\u0131, duvar/sahte nesne foto\u011fraf\u0131, \xe7oklu hesap veya yapay puan manip\xfclasyonu tespit edildi\u011finde kat\u0131l\u0131m reddedilir ve hesap s\u0131ralamadan \xe7\u0131kar\u0131l\u0131r.")
+B.arW=new A.ad("3. Otomatik Lig/Rozet Sistemi ve G\xf6rsel Haklar\u0131","Lig ve rozetler elle se\xe7ilemez; performans y\xfckseldik\xe7e artar, d\xfc\u015ft\xfck\xe7e geriler. Kat\u0131l\u0131mc\u0131, payla\u015ft\u0131\u011f\u0131 i\xe7eri\u011fin kendi haklar\u0131na ait oldu\u011funu ve ba\u015fkalar\u0131n\u0131n ki\u015filik/telif haklar\u0131n\u0131 ihlal etmedi\u011fini taahh\xfct eder.")
+B.ack=s([B.arH,B.arp,B.arW],t.Wy)
+B.aoa=new A.jr(B.Is,"OZNARO World Yar\u0131\u015fma, S\u0131ralama ve \xd6d\xfcl Ko\u015fullar\u0131","29 Aral\u0131k 2026",B.ack)
+B.arZ=new A.ad("1. Uluslararas\u0131 Veri Koruma (KVKK, GDPR, UK GDPR, CCPA)","T\xfcrkiye'deki kullan\u0131c\u0131lar i\xe7in 6698 say\u0131l\u0131 KVKK, AB/AEA kullan\u0131c\u0131lar\u0131 i\xe7in GDPR, Birle\u015fik Krall\u0131k i\xe7in UK GDPR ve ABD kullan\u0131c\u0131lar\u0131 i\xe7in ge\xe7erli eyalet gizlilik haklar\u0131 uygulan\u0131r. OZNARO ki\u015fisel verileri \xfc\xe7\xfcnc\xfc taraflara satmaz.")
+B.arP=new A.ad("2. \u0130\u015f Ortaklar\u0131 ve Alt Veri \u0130\u015fleyenler","Altyap\u0131 ve dijital \xf6deme g\xfcvenli\u011fi i\xe7in Google Firebase (kimlik, veritaban\u0131, depolama), Google Cloud / Gemini ve Render (AI sunucu i\u015fleme) ile Google Play / Apple App Store (dijital sat\u0131n alma) hizmet sa\u011flay\u0131c\u0131lar\u0131yla s\xf6zle\u015fmesel veri koruma ilkeleri \xe7er\xe7evesinde \xe7al\u0131\u015f\u0131l\u0131r.")
+B.arz=new A.ad("3. \xc7al\u0131\u015fan/Y\xf6netici Eri\u015fim Gizlili\u011fi ve S\xf6zle\u015fme De\u011fi\u015fiklikleri [Avukat \u0130ncelemesi \xd6nerilir]","OZNARO y\xf6neticileri yaln\u0131zca yetki kapsam\u0131ndaki verilere eri\u015febilir ve t\xfcm kritik i\u015flemler de\u011fi\u015ftirilemez denetim kayd\u0131na (admin_audit_logs) i\u015flenir. S\xf6zle\u015fmelerde esasl\u0131 de\u011fi\u015fiklik yap\u0131ld\u0131\u011f\u0131nda kullan\u0131c\u0131lara y\xfcr\xfcrl\xfckten en az 15 g\xfcn \xf6nce uygulama i\xe7i ve/veya e-posta ile bildirim yap\u0131l\u0131r; de\u011fi\u015fikli\u011fi kabul etmeyen kullan\u0131c\u0131 hesab\u0131n\u0131 \xfccretsiz kapatma ve KVKK kapsam\u0131nda verilerini sildirme hakk\u0131na sahiptir.")
+B.afJ=s([B.arZ,B.arP,B.arz],t.Wy)
+B.ao6=new A.jr(B.Iv,"Uluslararas\u0131 Kullan\u0131c\u0131lar, Alt \u0130\u015fleyenler, Yetki ve S\xf6zle\u015fme De\u011fi\u015fikli\u011fi","29 Aral\u0131k 2026",B.afJ)
+B.CQ=s([B.aoc,B.ao9,B.ao5,B.ao7,B.ao8,B.ao4,B.aob,B.aoa,B.ao6],A.an("G<jr>"))
 B.a0q=new A.n7("baby_face","Baby Face",0,"babyFace")
 B.a0v=new A.n7("natural","Natural",2,"natural")
 B.a0s=new A.n7("soft_glam","Soft Glam",3,"softGlam")
@@ -154496,44 +154496,44 @@ B.a0w=new A.n7("rugged_beard","Rugged Beard",4,"ruggedBeard")
 B.a0r=new A.n7("modern_gentleman","Modern Gentleman",5,"modernGentleman")
 B.a0u=new A.n7("elegant","Elegant",6,"elegant")
 B.a0t=new A.n7("bold","Bold",7,"bold")
-B.ago=s([B.a0q,B.Ai,B.a0v,B.a0s,B.a0w,B.a0r,B.a0u,B.a0t],A.an("G<n7>"))
+B.agp=s([B.a0q,B.Ai,B.a0v,B.a0s,B.a0w,B.a0r,B.a0u,B.a0t],A.an("G<n7>"))
 B.add=s(["Balayage: Serbest el ile do\u011fal g\xfcne\u015f \u0131\u015f\u0131lt\u0131s\u0131; dip gelme sorunu en az olan se\xe7enektir.","Sombre: Ombre\u2019nin daha yumu\u015fak ge\xe7i\u015fli, g\xfcnl\xfck kullan\u0131mda do\u011fal duran versiyonudur.","Ombre: K\xf6kten uca daha belirgin renk kontrast\u0131 isteyenler i\xe7in uygundur.","Koltuktan kalkmadan \xf6nce mor \u015fampuan veya s\xfclfats\u0131z bak\u0131m rutini sorman\u0131z rengi uzat\u0131r."],t.s)
 B.apz=new A.qI("guide_balayage","KADIN \u2022 RENK","Balayage, Sombre ve Ombre Aras\u0131ndaki Fark","Salona oturmadan \xf6nce hangi tekni\u011fin bak\u0131m s\u0131kl\u0131\u011f\u0131na ve sa\xe7 yap\u0131s\u0131na uydu\u011funu 30 saniyede netle\u015ftirin.",B.add,"Renkleri AI St\xfcdyoda Dene",!0,null)
-B.aeS=s(["Yuvarlak y\xfcz: Daha y\xfcksek (mid/high) fade ve \xe7enede hafif uzun sakal y\xfcz\xfc uzat\u0131r.","Kare y\xfcz: Yumu\u015fak taper ge\xe7i\u015f ve k\u0131sa/orta dengeli sakal hatlar\u0131 keskinle\u015ftirir.","Oval y\xfcz: Low fade, pompadour veya dokulu k\u0131sa kesimlerin tamam\u0131 uyumlu durur.","En iyi sonu\xe7 i\xe7in AI St\xfcdyoda tonu deneyip be\u011fendi\u011finiz notu berberinizle payla\u015f\u0131n."],t.s)
-B.apw=new A.qI("guide_fade_beard","ERKEK \u2022 ST\u0130L","Y\xfcz \u015eekline G\xf6re En Do\u011fru Fade ve Sakal Uyumu","Yuvarlak, kare ve oval y\xfczlerde yan ge\xe7i\u015f ve sakal uzunlu\u011funu nas\u0131l dengelemelisiniz?",B.aeS,"Erkek Berberlerini G\xf6r",!1,B.fN)
-B.aeV=s(["\u0130sve\xe7 masaj\u0131: \u0130lk kez masaj alacaklar i\xe7in dengeli bask\u0131 ve genel rahatlama sa\u011flar.","Derin doku: Spor sonras\u0131 veya s\u0131rt/boyun sertli\u011finde daha etkili sonu\xe7 verir.","Hamam kese-k\xf6p\xfck: \xd6l\xfc deriyi ar\u0131nd\u0131r\u0131r, masaj \xf6ncesi cildi ve kaslar\u0131 \u0131s\u0131t\u0131r.","Seans sonras\u0131 bol su i\xe7mek ve \u0131l\u0131k dinlenmek etkiyi uzat\u0131r."],t.s)
-B.apB=new A.qI("guide_spa_massage","SPA \u2022 MASAJ","\u0130sve\xe7, Aromaterapi mi Hamam Kese-K\xf6p\xfck m\xfc?","Haftan\u0131n yorgunlu\u011funu atarken ihtiyac\u0131n\u0131za en uygun masaj ve spa rit\xfcelini se\xe7in.",B.aeV,"Spa & Masaj Salonlar\u0131n\u0131 G\xf6r",!1,B.hY)
+B.aeT=s(["Yuvarlak y\xfcz: Daha y\xfcksek (mid/high) fade ve \xe7enede hafif uzun sakal y\xfcz\xfc uzat\u0131r.","Kare y\xfcz: Yumu\u015fak taper ge\xe7i\u015f ve k\u0131sa/orta dengeli sakal hatlar\u0131 keskinle\u015ftirir.","Oval y\xfcz: Low fade, pompadour veya dokulu k\u0131sa kesimlerin tamam\u0131 uyumlu durur.","En iyi sonu\xe7 i\xe7in AI St\xfcdyoda tonu deneyip be\u011fendi\u011finiz notu berberinizle payla\u015f\u0131n."],t.s)
+B.apw=new A.qI("guide_fade_beard","ERKEK \u2022 ST\u0130L","Y\xfcz \u015eekline G\xf6re En Do\u011fru Fade ve Sakal Uyumu","Yuvarlak, kare ve oval y\xfczlerde yan ge\xe7i\u015f ve sakal uzunlu\u011funu nas\u0131l dengelemelisiniz?",B.aeT,"Erkek Berberlerini G\xf6r",!1,B.fN)
+B.aeW=s(["\u0130sve\xe7 masaj\u0131: \u0130lk kez masaj alacaklar i\xe7in dengeli bask\u0131 ve genel rahatlama sa\u011flar.","Derin doku: Spor sonras\u0131 veya s\u0131rt/boyun sertli\u011finde daha etkili sonu\xe7 verir.","Hamam kese-k\xf6p\xfck: \xd6l\xfc deriyi ar\u0131nd\u0131r\u0131r, masaj \xf6ncesi cildi ve kaslar\u0131 \u0131s\u0131t\u0131r.","Seans sonras\u0131 bol su i\xe7mek ve \u0131l\u0131k dinlenmek etkiyi uzat\u0131r."],t.s)
+B.apB=new A.qI("guide_spa_massage","SPA \u2022 MASAJ","\u0130sve\xe7, Aromaterapi mi Hamam Kese-K\xf6p\xfck m\xfc?","Haftan\u0131n yorgunlu\u011funu atarken ihtiyac\u0131n\u0131za en uygun masaj ve spa rit\xfcelini se\xe7in.",B.aeW,"Spa & Masaj Salonlar\u0131n\u0131 G\xf6r",!1,B.hY)
 B.acD=s(["Randevudan 24 saat \xf6nce uygulama b\xf6lgesini jiletle haz\u0131rlay\u0131n; a\u011fda/c\u0131mb\u0131z kullanmay\u0131n.","G\xfcne\u015flenme ve solaryumdan en az 7\u201310 g\xfcn \xf6nce ka\xe7\u0131n\u0131n.","A\xe7\u0131k ten/koyu k\u0131lda Alexandrite, hassas veya koyu tonda Buz/Diode lazer \xf6ne \xe7\u0131kar.","Seanslar ortalama 4\u20136 hafta aral\u0131klarla planland\u0131\u011f\u0131nda sonu\xe7lar daha kal\u0131c\u0131 olur."],t.s)
 B.apx=new A.qI("guide_laser","LAZER \u2022 EP\u0130LASYON","Lazer Epilasyona Gitmeden \xd6nce 4 Alt\u0131n Kural","Buz/Diode ve Alexandrite lazer aras\u0131nda do\u011fru tercih yap\u0131p seans verimini art\u0131r\u0131n.",B.acD,"Lazer Merkezlerini G\xf6r",!1,B.jN)
-B.ag0=s(["\xc7ocu\u011fun uykulu veya a\xe7 olmad\u0131\u011f\u0131 sakin bir \xf6\u011fle saatini se\xe7in.","Katalogdan birlikte model se\xe7mek \xe7ocu\u011fun uyumunu ve \xf6zg\xfcvenini art\u0131r\u0131r.","\u0130lk kesimde sessiz t\u0131ra\u015f makinesi ve makas a\u011f\u0131rl\u0131kl\u0131 \xe7al\u0131\u015fan \xe7ocuk kuaf\xf6rlerini tercih edin.","Baba\u2013o\u011ful veya anne\u2013\xe7ocuk ard\u0131\u015f\u0131k randevusu bekleme stresini azalt\u0131r."],t.s)
-B.apy=new A.qI("guide_kids","A\u0130LE \u2022 \xc7OCUK","\u0130lk \xc7ocuk Sa\xe7 Kesiminde Ebeveyn Rehberi","\xc7ocu\u011funuzun kuaf\xf6r deneyimini stressiz, h\u0131zl\u0131 ve g\xfcvenli bir an\u0131ya d\xf6n\xfc\u015ft\xfcr\xfcn.",B.ag0,"\xc7ocuk Kuaf\xf6rlerini G\xf6r",!1,B.jO)
+B.ag1=s(["\xc7ocu\u011fun uykulu veya a\xe7 olmad\u0131\u011f\u0131 sakin bir \xf6\u011fle saatini se\xe7in.","Katalogdan birlikte model se\xe7mek \xe7ocu\u011fun uyumunu ve \xf6zg\xfcvenini art\u0131r\u0131r.","\u0130lk kesimde sessiz t\u0131ra\u015f makinesi ve makas a\u011f\u0131rl\u0131kl\u0131 \xe7al\u0131\u015fan \xe7ocuk kuaf\xf6rlerini tercih edin.","Baba\u2013o\u011ful veya anne\u2013\xe7ocuk ard\u0131\u015f\u0131k randevusu bekleme stresini azalt\u0131r."],t.s)
+B.apy=new A.qI("guide_kids","A\u0130LE \u2022 \xc7OCUK","\u0130lk \xc7ocuk Sa\xe7 Kesiminde Ebeveyn Rehberi","\xc7ocu\u011funuzun kuaf\xf6r deneyimini stressiz, h\u0131zl\u0131 ve g\xfcvenli bir an\u0131ya d\xf6n\xfc\u015ft\xfcr\xfcn.",B.ag1,"\xc7ocuk Kuaf\xf6rlerini G\xf6r",!1,B.jO)
 B.acE=s(["\u0130lk 48 saat a\u015f\u0131r\u0131 s\u0131cak su ve sert s\xfclfatl\u0131 \u015fampuandan ka\xe7\u0131n\u0131n.","Cilt ve t\u0131rnak bak\u0131m\u0131ndan sonra g\xfcnl\xfck nemlendirici ve g\xfcne\u015f koruyucuyu ihmal etmeyin.","Haftada 1 kez nem maskesi ve u\xe7lara birka\xe7 damla hafif bak\u0131m ya\u011f\u0131 yeterlidir."],t.s)
 B.apA=new A.qI("guide_aftercare","BAKIM \u2022 MA\u011eAZA","Salon Sonucunu Evde 3 Ad\u0131mda Koru","Keratin, boya, cilt ve t\u0131rnak bak\u0131m\u0131 sonras\u0131 parlakl\u0131\u011f\u0131n daha uzun s\xfcrmesi i\xe7in sade rutin.",B.acE,"Cilt Bak\u0131m Salonlar\u0131n\u0131 G\xf6r",!1,B.jP)
-B.agp=s([B.apz,B.apw,B.apB,B.apx,B.apy,B.apA],A.an("G<qI>"))
-B.agq=s(["T\xfcm\xfc","Kad\u0131n Bak\u0131m","Erkek Bak\u0131m","\xc7ocuk Bak\u0131m","Sa\xe7 Bak\u0131m","Sa\xe7 \u015eampuan\u0131","Sa\xe7 Bak\u0131m Ya\u011f\u0131","Bak\u0131m Kremi","Sakal Bak\u0131m","Cilt Bak\u0131m","T\u0131rnak & Oje","Masaj & Spa Ya\u011f\u0131","Ayak Bak\u0131m","Parf\xfcm & Koku","Kozmetik","Di\u011fer"],t.s)
+B.agq=s([B.apz,B.apw,B.apB,B.apx,B.apy,B.apA],A.an("G<qI>"))
+B.agr=s(["T\xfcm\xfc","Kad\u0131n Bak\u0131m","Erkek Bak\u0131m","\xc7ocuk Bak\u0131m","Sa\xe7 Bak\u0131m","Sa\xe7 \u015eampuan\u0131","Sa\xe7 Bak\u0131m Ya\u011f\u0131","Bak\u0131m Kremi","Sakal Bak\u0131m","Cilt Bak\u0131m","T\u0131rnak & Oje","Masaj & Spa Ya\u011f\u0131","Ayak Bak\u0131m","Parf\xfcm & Koku","Kozmetik","Di\u011fer"],t.s)
 B.Q9=new A.te(0,"count")
 B.Qa=new A.te(1,"sum")
 B.Qb=new A.te(2,"average")
-B.agr=s([B.Q9,B.Qa,B.Qb],A.an("G<te>"))
+B.ags=s([B.Q9,B.Qa,B.Qb],A.an("G<te>"))
 B.aoz=new A.ci("Hydrafacial Derin Cilt Bak\u0131m\u0131","Cilt",1800,60,"G\xf6zenek ar\u0131nd\u0131rma, nem y\xfcklemesi ve ayd\u0131nl\u0131k biti\u015f.")
 B.aoB=new A.ci("Ka\u015f Laminasyon & Tasar\u0131m","Ka\u015f",650,40,"Y\xfcz simetrisine uygun dolgun ve sabit ka\u015f formu.")
 B.aos=new A.ci("\u0130pek Kirpik Uygulamas\u0131","Kirpik",1650,90,"G\xf6z yap\u0131s\u0131na \xf6zel do\u011fal veya hacimli kirpik tasar\u0131m\u0131.")
 B.ap0=new A.ci("Kal\u0131c\u0131 Oje Manik\xfcr","T\u0131rnak",700,50,"Hijyenik kuru manik\xfcr ve 2\u20133 hafta kal\u0131c\u0131 renk.")
 B.aoO=new A.ci("Protez T\u0131rnak & Nail Art","T\u0131rnak",1550,105,"\u0130nce yap\u0131l\u0131 dayan\u0131kl\u0131 jel uzatma ve sade tasar\u0131m.")
 B.aoJ=new A.ci("\xd6zel G\xfcn / Gece Makyaj\u0131","Makyaj",2200,60,"Foto\u011frafta do\u011fal duran uzun \xf6m\xfcrl\xfc profesyonel makyaj.")
-B.ags=s([B.aoz,B.aoB,B.aos,B.ap0,B.aoO,B.aoJ],t.y8)
-B.agu=s([B.C2,B.C3],A.an("G<D_>"))
-B.agA=s([B.fK,B.jF,B.xb,B.lX,B.xc],A.an("G<mV>"))
+B.agt=s([B.aoz,B.aoB,B.aos,B.ap0,B.aoO,B.aoJ],t.y8)
+B.agv=s([B.C2,B.C3],A.an("G<D_>"))
+B.agB=s([B.fK,B.jF,B.xb,B.lX,B.xc],A.an("G<mV>"))
 B.vX=new A.rp(0,"paused")
 B.oX=new A.rp(1,"running")
 B.oY=new A.rp(2,"success")
 B.lr=new A.rp(3,"canceled")
 B.vY=new A.rp(4,"error")
-B.agB=s([B.vX,B.oX,B.oY,B.lr,B.vY],A.an("G<rp>"))
+B.agC=s([B.vX,B.oX,B.oY,B.lr,B.vY],A.an("G<rp>"))
 B.av1=new A.d6("srv_1a","Modern Sa\xe7 Kesimi",250,35,"Kesim","")
 B.av4=new A.d6("srv_1b","Sa\xe7 + Sakal + Y\u0131kama",380,50,"Paket","")
-B.agD=s([B.av1,B.av4],t.Go)
-B.agE=s([0,0.48,1],t.n)
+B.agE=s([B.av1,B.av4],t.Go)
+B.agF=s([0,0.48,1],t.n)
 B.Q0=new A.lV(0,"unknown")
 B.Q1=new A.lV(1,"passwordReset")
 B.Q2=new A.lV(2,"verifyEmail")
@@ -154541,7 +154541,7 @@ B.Q3=new A.lV(3,"recoverEmail")
 B.Q4=new A.lV(4,"emailSignIn")
 B.Q5=new A.lV(5,"verifyAndChangeEmail")
 B.Q6=new A.lV(6,"revertSecondFactorAddition")
-B.agG=s([B.Q0,B.Q1,B.Q2,B.Q3,B.Q4,B.Q5,B.Q6],A.an("G<lV>"))
+B.agH=s([B.Q0,B.Q1,B.Q2,B.Q3,B.Q4,B.Q5,B.Q6],A.an("G<lV>"))
 B.CR=s(["password"],t.s)
 B.ap7=new A.ci("Kad\u0131n Sa\xe7 Kesimi & F\xf6n","Kesim",900,50,"Y\xfcz \u015fekline g\xf6re katl\u0131/d\xfcz kesim ve profesyonel f\xf6n.")
 B.aoP=new A.ci("F\xf6n / Dalgal\u0131 \u015eekillendirme","\u015eekillendirme",600,40,"D\xfcz f\xf6n veya g\xfcn boyu kal\u0131c\u0131 do\u011fal ma\u015fa/su dalgas\u0131.")
@@ -154549,30 +154549,30 @@ B.aoV=new A.ci("Balayage / Do\u011fal I\u015f\u0131lt\u0131","Renk",4500,180,"K\
 B.aox=new A.ci("Komple Sa\xe7 Boya & Bak\u0131m","Renk",2800,120,"Parlakl\u0131k koruyucu profesyonel boya ve bak\u0131m maskesi.")
 B.aoM=new A.ci("Perde Kahk\xfcl & Katl\u0131 Kesim","Kesim",850,45,"Y\xfcz\xfc \xe7er\xe7eveleyen modern katlar ve hacimli \u015fekillendirme.")
 B.ap_=new A.ci("Gelin Sa\xe7\u0131 & Makyaj Provas\u0131","\xd6zel G\xfcn",8500,150,"D\xfc\u011f\xfcn \xf6ncesi tam prova ve ki\u015fiye \xf6zel stil planlamas\u0131.")
-B.agI=s([B.ap7,B.aoP,B.aoV,B.aox,B.aoM,B.ap_],t.y8)
-B.agJ=s(["K\u0131sa","Orta","Uzun"],t.s)
+B.agJ=s([B.ap7,B.aoP,B.aoV,B.aox,B.aoM,B.ap_],t.y8)
+B.agK=s(["K\u0131sa","Orta","Uzun"],t.s)
 B.acr=s([0.001200833568784504,0.002389694492170889,0.0002795742885861124],t.n)
-B.af8=s([0.0005891086651375999,0.0029785502573438758,0.0003270666104008398],t.n)
+B.af9=s([0.0005891086651375999,0.0029785502573438758,0.0003270666104008398],t.n)
 B.acQ=s([0.00010146692491640572,0.0005364214359186694,0.0032979401770712076],t.n)
-B.agO=s([B.acr,B.af8,B.acQ],t.zg)
-B.agP=s([45,95,45,20,45,90,45,45,45],t.n)
-B.agQ=s([120,120,20,45,20,15,20,120,120],t.n)
+B.agP=s([B.acr,B.af9,B.acQ],t.zg)
+B.agQ=s([45,95,45,20,45,90,45,45,45],t.n)
+B.agR=s([120,120,20,45,20,15,20,120,120],t.n)
 B.auV=new A.rb(1,"estimate")
 B.auW=new A.rb(2,"previous")
-B.agT=s([B.ei,B.auV,B.auW],A.an("G<rb>"))
+B.agU=s([B.ei,B.auV,B.auW],A.an("G<rb>"))
 B.WC=new A.A(1,0.09019607843137255,0.09019607843137255,0.10980392156862745,B.l)
-B.agV=s([B.WC,B.f8],t.O)
-B.agW=s(["replika","imitasyon","\xe7akma","cakma","sahte marka","1. kalite kopya","ka\xe7ak \xfcr\xfcn","kacak urun","bandrols\xfcz","bandrolsuz","re\xe7eteli ila\xe7","receteli ilac","antibiyotik","steroid","botoks enjeksiyon","dolgu enjeksiyon","ins\xfclin","uyu\u015fturucu","uyusturucu","esrar","kokain","metamfetamin","ate\u015fli silah","tabanca","av t\xfcfe\u011fi","elektro\u015fok","elektronik sigara","puf bar","sigara","t\xfct\xfcn","alkol","viski","votka","rak\u0131"],t.s)
+B.agW=s([B.WC,B.f8],t.O)
+B.agX=s(["replika","imitasyon","\xe7akma","cakma","sahte marka","1. kalite kopya","ka\xe7ak \xfcr\xfcn","kacak urun","bandrols\xfcz","bandrolsuz","re\xe7eteli ila\xe7","receteli ilac","antibiyotik","steroid","botoks enjeksiyon","dolgu enjeksiyon","ins\xfclin","uyu\u015fturucu","uyusturucu","esrar","kokain","metamfetamin","ate\u015fli silah","tabanca","av t\xfcfe\u011fi","elektro\u015fok","elektronik sigara","puf bar","sigara","t\xfct\xfcn","alkol","viski","votka","rak\u0131"],t.s)
 B.Ma=new A.ad(0,0)
 B.arc=new A.ad(0,1)
 B.arf=new A.ad(1,0)
 B.arg=new A.ad(1,1)
-B.agZ=s([B.Ma,B.arc,B.arf,B.arg],A.an("G<+(t,t)>"))
+B.ah_=s([B.Ma,B.arc,B.arf,B.arg],A.an("G<+(t,t)>"))
 B.aq1=new A.yI(0,"enableIndexAutoCreation")
 B.aq2=new A.yI(1,"disableIndexAutoCreation")
 B.aq3=new A.yI(2,"deleteAllIndexes")
-B.ah_=s([B.aq1,B.aq2,B.aq3],A.an("G<yI>"))
-B.ah0=s(["Kad\u0131n","Erkek"],t.s)
+B.ah0=s([B.aq1,B.aq2,B.aq3],A.an("G<yI>"))
+B.ah1=s(["Kad\u0131n","Erkek"],t.s)
 B.iL=new A.ln(0,"controlModifier")
 B.iM=new A.ln(1,"shiftModifier")
 B.iN=new A.ln(2,"altModifier")
@@ -154586,31 +154586,31 @@ B.CS=s([B.iL,B.iM,B.iN,B.iO,B.uu,B.uv,B.uw,B.ux,B.I7],A.an("G<ln>"))
 B.Qc=new A.jI("ai_biz_monthly_tr","Ayl\u0131k Pro","199 TL / ay","Esnek","Ayda sadece 1 bo\u015f koltuk doldurarak kendini 2 kat \xf6der.")
 B.Qk=new A.jI("ai_biz_6m_tr","6 Ayl\u0131k B\xfcy\xfcme","999 TL","%17 Tasarruf","Ayl\u0131k 166 TL \u2022 T\xfcm AI metin ve yorum ara\xe7lar\u0131 s\u0131n\u0131rs\u0131z.")
 B.Qj=new A.jI("ai_biz_yearly_tr","Y\u0131ll\u0131k VIP","1.799 TL","%25 Tasarruf","Ayl\u0131k 150 TL \u2022 \xd6ncelikli Gemini 2.5 Flash h\u0131z\u0131 + VIP destek.")
-B.ah3=s([B.Qc,B.Qk,B.Qj],t.kx)
-B.ah4=s(["Sa\xe7 Bak\u0131m","Sa\xe7 \u015eampuan\u0131","Sa\xe7 Bak\u0131m Ya\u011f\u0131","Bak\u0131m Kremi","Sakal Bak\u0131m","Cilt Bak\u0131m","T\u0131rnak & Oje","Masaj & Spa Ya\u011f\u0131","Ayak Bak\u0131m","Parf\xfcm & Koku","Di\u011fer"],t.s)
+B.ah4=s([B.Qc,B.Qk,B.Qj],t.kx)
+B.ah5=s(["Sa\xe7 Bak\u0131m","Sa\xe7 \u015eampuan\u0131","Sa\xe7 Bak\u0131m Ya\u011f\u0131","Bak\u0131m Kremi","Sakal Bak\u0131m","Cilt Bak\u0131m","T\u0131rnak & Oje","Masaj & Spa Ya\u011f\u0131","Ayak Bak\u0131m","Parf\xfcm & Koku","Di\u011fer"],t.s)
 B.u4=s([!0,!1],t.HZ)
 B.Vg=new A.A(0.14901960784313725,0,0,0,B.l)
 B.eO=new A.j(0,3)
 B.St=new A.c3(0,B.am,B.Vg,B.eO,8)
 B.Xm=new A.A(0.058823529411764705,0,0,0,B.l)
 B.SD=new A.c3(0,B.am,B.Xm,B.eO,1)
-B.ah7=s([B.St,B.SD],t.V)
-B.ah9=s(["Hangi hizmetim daha \xe7ok talep g\xf6r\xfcyor?","Bug\xfcn bo\u015f saatlerimi nas\u0131l doldururum?","\u0130ptal ve m\xfc\u015fteri kayb\u0131n\u0131 nas\u0131l azalt\u0131r\u0131m?","Haftal\u0131k ciro ve b\xfcy\xfcme \xf6zetimi \xe7\u0131kar"],t.s)
+B.ah8=s([B.St,B.SD],t.V)
+B.aha=s(["Hangi hizmetim daha \xe7ok talep g\xf6r\xfcyor?","Bug\xfcn bo\u015f saatlerimi nas\u0131l doldururum?","\u0130ptal ve m\xfc\u015fteri kayb\u0131n\u0131 nas\u0131l azalt\u0131r\u0131m?","Haftal\u0131k ciro ve b\xfcy\xfcme \xf6zetimi \xe7\u0131kar"],t.s)
 B.Qe=new A.jI("ai_biz_monthly_eu","Monthly Pro","\u20ac12.99 / mo","Flexible",u.f)
 B.Ql=new A.jI("ai_biz_6m_eu","6-Month Growth","\u20ac64.99","Save 17%",u.W)
 B.Qn=new A.jI("ai_biz_yearly_eu","Annual VIP","\u20ac119.99","Save 23%",u.Y)
-B.ahc=s([B.Qe,B.Ql,B.Qn],t.kx)
-B.ahe=s(["pointerdown","pointermove","pointerleave","pointerup","pointercancel","touchstart","touchend","touchmove","touchcancel","mousedown","mousemove","mouseleave","mouseup","wheel"],t.s)
+B.ahd=s([B.Qe,B.Ql,B.Qn],t.kx)
+B.ahf=s(["pointerdown","pointermove","pointerleave","pointerup","pointercancel","touchstart","touchend","touchmove","touchcancel","mousedown","mousemove","mouseleave","mouseup","wheel"],t.s)
 B.WK=new A.A(1,0.13725490196078433,0.12156862745098039,0.08627450980392157,B.l)
-B.ahg=s([B.WK,B.cj],t.O)
+B.ahh=s([B.WK,B.cj],t.O)
 B.aJM=new A.N("\xc7\xf6z\xfcld\xfc (Hakl\u0131 / \u0130\u015flem Yap\u0131ld\u0131)",null,null,null,null,null,null,null,null,null,null)
 B.Yz=new A.fm(B.dw,B.aJM,B.cV,null,t.QD)
 B.aIZ=new A.N("Reddedildi (Yetersiz / Ge\xe7ersiz)",null,null,null,null,null,null,null,null,null,null)
 B.Yy=new A.fm(B.dx,B.aIZ,B.cV,null,t.QD)
-B.ahh=s([B.Yz,B.Yy],A.an("G<fm<iA>>"))
+B.ahi=s([B.Yz,B.Yy],A.an("G<fm<iA>>"))
 B.av6=new A.d6("srv_4a","\xc7ocuk Sa\xe7 Kesimi (0-12 ya\u015f)",200,25,"\xc7ocuk Kesim","")
 B.auZ=new A.d6("srv_4b","\u0130lk Sa\xe7 Kesimi + Hat\u0131ra Kart\u0131",280,35,"\u0130lk Kesim","")
-B.ahi=s([B.av6,B.auZ],t.Go)
+B.ahj=s([B.av6,B.auZ],t.Go)
 B.X1=new A.A(1,0.11764705882352941,0.10588235294117647,0.12156862745098039,B.l)
 B.aMG=new A.eR("Do\u011fal Siyah","Siyah",B.X1)
 B.WN=new A.A(1,0.32941176470588235,0.21176470588235294,0.1411764705882353,B.l)
@@ -154619,14 +154619,14 @@ B.W5=new A.A(1,0.5450980392156862,0.4117647058823529,0.2980392156862745,B.l)
 B.aMJ=new A.eR("Kumral","Kumral",B.W5)
 B.WY=new A.A(1,0.6980392156862745,0.6196078431372549,0.49019607843137253,B.l)
 B.aMr=new A.eR("K\xfcll\xfc Sar\u0131","A\xe7\u0131k K\xfcll\xfc",B.WY)
-B.ahj=s([B.aMG,B.aMA,B.aMJ,B.aMr],t.ZY)
+B.ahk=s([B.aMG,B.aMA,B.aMJ,B.aMr],t.ZY)
 B.atv=new A.r5("cust_50")
 B.att=new A.r5("cust_100")
 B.atu=new A.r5("cust_200")
 B.atr=new A.r5("biz_feat")
 B.ats=new A.r5("biz_promo")
 B.atq=new A.r5("biz_badge")
-B.ahk=s([B.atv,B.att,B.atu,B.atr,B.ats,B.atq],t.lZ)
+B.ahl=s([B.atv,B.att,B.atu,B.atr,B.ats,B.atq],t.lZ)
 B.ap8=new A.ci("Skin Fade / Modern Kesim","Sa\xe7",450,35,"Kademeli ge\xe7i\u015fli modern yanlar, y\xfcz tipine uygun \xfcst doku.")
 B.ap4=new A.ci("Sakal \u015eekillendirme & Hat Alma","Sakal",250,20,"Ustura ile net yanak/boyun \xe7izgisi ve bak\u0131m ya\u011f\u0131 biti\u015fi.")
 B.ap6=new A.ci("S\u0131cak Havlulu Geleneksel T\u0131ra\u015f","Sakal",350,30,"Buharl\u0131 s\u0131cak havlu, k\xf6p\xfck ve yat\u0131\u015ft\u0131r\u0131c\u0131 bak\u0131m rit\xfceli.")
@@ -154656,20 +154656,20 @@ B.SV=new A.kn("manage_services","Hizmet & Fiyatlar",2,"manageServices")
 B.SU=new A.kn("edit_profile","Profil D\xfczenleme",3,"editProfile")
 B.ST=new A.kn("view_analytics","Performans \xd6zeti",4,"viewAnalytics")
 B.ahv=s([B.xx,B.xw,B.SV,B.SU,B.ST],A.an("G<kn>"))
-B.asa=new A.ad(0.7078,8.3194)
+B.asb=new A.ad(0.7078,8.3194)
 B.arG=new A.ad(0.7895,2.4523)
 B.asE=new A.ad(0.8379,1.8528)
 B.ars=new A.ad(0.8701,1.6891)
-B.arW=new A.ad(0.8932,1.5806)
+B.arX=new A.ad(0.8932,1.5806)
 B.ary=new A.ad(0.9107,1.5043)
 B.arE=new A.ad(0.9244,1.447)
 B.arC=new A.ad(0.9355,1.4037)
-B.arX=new A.ad(0.9448,1.3701)
+B.arY=new A.ad(0.9448,1.3701)
 B.are=new A.ad(0.9526,1.3431)
-B.arP=new A.ad(0.9594,1.3212)
-B.as1=new A.ad(0.9653,1.3032)
-B.asm=new A.ad(0.9705,1.288)
-B.CU=s([B.asa,B.arG,B.asE,B.ars,B.arW,B.ary,B.arE,B.arC,B.arX,B.are,B.arP,B.as1,B.asm],A.an("G<+(V,V)>"))
+B.arQ=new A.ad(0.9594,1.3212)
+B.as2=new A.ad(0.9653,1.3032)
+B.asn=new A.ad(0.9705,1.288)
+B.CU=s([B.asb,B.arG,B.asE,B.ars,B.arX,B.ary,B.arE,B.arC,B.arY,B.are,B.arQ,B.as2,B.asn],A.an("G<+(V,V)>"))
 B.ahz=new A.Lp(null,null,null,null)
 B.ahB=new A.nl("und",null,null)
 B.a1=new A.Lu(0,"ignored")
@@ -154744,7 +154744,7 @@ B.ea=new A.A(0.1411764705882353,0,0,0,B.l)
 B.eg=new A.j(0,1)
 B.Sf=new A.c3(0,B.am,B.ea,B.eg,1)
 B.Sn=new A.c3(0,B.am,B.du,B.eg,3)
-B.agy=s([B.So,B.Sf,B.Sn],t.V)
+B.agz=s([B.So,B.Sf,B.Sn],t.V)
 B.Sm=new A.c3(-2,B.am,B.e9,B.eO,1)
 B.Sz=new A.c3(0,B.am,B.ea,B.o9,2)
 B.Sh=new A.c3(0,B.am,B.du,B.eg,5)
@@ -154752,7 +154752,7 @@ B.acC=s([B.Sm,B.Sz,B.Sh],t.V)
 B.Sg=new A.c3(-2,B.am,B.e9,B.eO,3)
 B.Sj=new A.c3(0,B.am,B.ea,B.eO,4)
 B.SK=new A.c3(0,B.am,B.du,B.eg,8)
-B.ag9=s([B.Sg,B.Sj,B.SK],t.V)
+B.aga=s([B.Sg,B.Sj,B.SK],t.V)
 B.Sl=new A.c3(-1,B.am,B.e9,B.o9,4)
 B.uC=new A.j(0,4)
 B.Sv=new A.c3(0,B.am,B.ea,B.uC,5)
@@ -154791,7 +154791,7 @@ B.an4=new A.j(0,24)
 B.SF=new A.c3(3,B.am,B.ea,B.an4,38)
 B.Sx=new A.c3(8,B.am,B.du,B.Ig,46)
 B.aed=s([B.Sk,B.SF,B.Sx],t.V)
-B.ajc=new A.cX([0,B.CI,1,B.agy,2,B.acC,3,B.ag9,4,B.abx,6,B.ad6,8,B.abT,9,B.acg,12,B.ads,16,B.adq,24,B.aed],A.an("cX<t,a6<c3>>"))
+B.ajc=new A.cX([0,B.CH,1,B.agz,2,B.acC,3,B.aga,4,B.abx,6,B.ad6,8,B.abT,9,B.acg,12,B.ads,16,B.adq,24,B.aed],A.an("cX<t,a6<c3>>"))
 B.ee=new A.v(4294968065)
 B.vy=new A.b1(B.ee,!1,!1,!0,!1,B.a1)
 B.e0=new A.v(4294968066)
@@ -155265,17 +155265,17 @@ B.alX=new A.a8(B.dG,["Daxil ol","Hesab yarat","E-po\xe7t","\u015eifr\u0259","Ad 
 B.alW=new A.a8(B.dG,["\u0938\u093e\u0907\u0928 \u0907\u0928 \u0915\u0930\u0947\u0902","\u0916\u093e\u0924\u093e \u092c\u0928\u093e\u090f\u0902","\u0908\u092e\u0947\u0932","\u092a\u093e\u0938\u0935\u0930\u094d\u0921","\u092a\u0942\u0930\u093e \u0928\u093e\u092e","\u092a\u093e\u0938\u0935\u0930\u094d\u0921 \u092d\u0942\u0932 \u0917\u090f","\u0917\u094d\u0930\u093e\u0939\u0915","\u0935\u094d\u092f\u0935\u0938\u093e\u092f","\u0938\u093e\u0907\u0928 \u0906\u0909\u091f","\u092d\u093e\u0937\u093e","\u092e\u0941\u0926\u094d\u0930\u093e","\u0926\u0947\u0936 / \u0938\u092e\u092f \u0915\u094d\u0937\u0947\u0924\u094d\u0930","\u092a\u094d\u0930\u0940\u092e\u093f\u092f\u092e \u0938\u0948\u0932\u0942\u0928, \u092c\u093e\u0930\u094d\u092c\u0930 \u0914\u0930 \u092c\u094d\u092f\u0942\u091f\u0940 \u0905\u0928\u0941\u092d\u0935"],t.w)
 B.ajh=new A.cX([B.hU,B.HW,B.hT,B.up,B.hV,B.alR,B.lQ,B.alU,B.lS,B.alS,B.lR,B.alQ,B.pU,B.alT,B.pY,B.alO,B.pW,B.alP,B.pV,B.alV,B.lT,B.alX,B.pX,B.alW],A.an("cX<hP,ag<k,k>>"))
 B.ade=s(["Oca","\u015eub","Mar","Nis","May","Haz","Tem","A\u011fu","Eyl","Eki","Kas","Ara"],t.s)
-B.ahb=s(["\u064a\u0646\u0627\u064a\u0631","\u0641\u0628\u0631\u0627\u064a\u0631","\u0645\u0627\u0631\u0633","\u0623\u0628\u0631\u064a\u0644","\u0645\u0627\u064a\u0648","\u064a\u0648\u0646\u064a\u0648","\u064a\u0648\u0644\u064a\u0648","\u0623\u063a\u0633\u0637\u0633","\u0633\u0628\u062a\u0645\u0628\u0631","\u0623\u0643\u062a\u0648\u0628\u0631","\u0646\u0648\u0641\u0645\u0628\u0631","\u062f\u064a\u0633\u0645\u0628\u0631"],t.s)
+B.ahc=s(["\u064a\u0646\u0627\u064a\u0631","\u0641\u0628\u0631\u0627\u064a\u0631","\u0645\u0627\u0631\u0633","\u0623\u0628\u0631\u064a\u0644","\u0645\u0627\u064a\u0648","\u064a\u0648\u0646\u064a\u0648","\u064a\u0648\u0644\u064a\u0648","\u0623\u063a\u0633\u0637\u0633","\u0633\u0628\u062a\u0645\u0628\u0631","\u0623\u0643\u062a\u0648\u0628\u0631","\u0646\u0648\u0641\u0645\u0628\u0631","\u062f\u064a\u0633\u0645\u0628\u0631"],t.s)
 B.ad0=s(["Jan","Feb","M\xe4r","Apr","Mai","Jun","Jul","Aug","Sep","Okt","Nov","Dez"],t.s)
 B.adA=s(["Jan","F\xe9v","Mar","Avr","Mai","Juin","Juil","Ao\xfbt","Sep","Oct","Nov","D\xe9c"],t.s)
-B.afc=s(["Ene","Feb","Mar","Abr","May","Jun","Jul","Ago","Sep","Oct","Nov","Dic"],t.s)
+B.afd=s(["Ene","Feb","Mar","Abr","May","Jun","Jul","Ago","Sep","Oct","Nov","Dic"],t.s)
 B.ad9=s(["Gen","Feb","Mar","Apr","Mag","Giu","Lug","Ago","Set","Ott","Nov","Dic"],t.s)
-B.aeA=s(["Jan","Fev","Mar","Abr","Mai","Jun","Jul","Ago","Set","Out","Nov","Dez"],t.s)
+B.aeB=s(["Jan","Fev","Mar","Abr","Mai","Jun","Jul","Ago","Set","Out","Nov","Dez"],t.s)
 B.adB=s(["\u042f\u043d\u0432","\u0424\u0435\u0432","\u041c\u0430\u0440","\u0410\u043f\u0440","\u041c\u0430\u0439","\u0418\u044e\u043d","\u0418\u044e\u043b","\u0410\u0432\u0433","\u0421\u0435\u043d","\u041e\u043a\u0442","\u041d\u043e\u044f","\u0414\u0435\u043a"],t.s)
-B.ah1=s(["Jan","Feb","Mrt","Apr","Mei","Jun","Jul","Aug","Sep","Okt","Nov","Dec"],t.s)
+B.ah2=s(["Jan","Feb","Mrt","Apr","Mei","Jun","Jul","Aug","Sep","Okt","Nov","Dec"],t.s)
 B.acn=s(["Yan","Fev","Mar","Apr","May","\u0130yn","\u0130yl","Avq","Sen","Okt","Noy","Dek"],t.s)
 B.ad_=s(["\u091c\u0928","\u092b\u0930","\u092e\u093e\u0930\u094d\u091a","\u0905\u092a\u094d\u0930\u0948","\u092e\u0908","\u091c\u0942\u0928","\u091c\u0941\u0932","\u0905\u0917","\u0938\u093f\u0924","\u0905\u0915\u094d\u091f\u0942","\u0928\u0935","\u0926\u093f\u0938"],t.s)
-B.aji=new A.cX([B.hU,B.ade,B.hT,B.kF,B.hV,B.ahb,B.lQ,B.ad0,B.lS,B.adA,B.lR,B.afc,B.pU,B.ad9,B.pY,B.aeA,B.pW,B.adB,B.pV,B.ah1,B.lT,B.acn,B.pX,B.ad_],A.an("cX<hP,a6<k>>"))
+B.aji=new A.cX([B.hU,B.ade,B.hT,B.kF,B.hV,B.ahc,B.lQ,B.ad0,B.lS,B.adA,B.lR,B.afd,B.pU,B.ad9,B.pY,B.aeB,B.pW,B.adB,B.pV,B.ah2,B.lT,B.acn,B.pX,B.ad_],A.an("cX<hP,a6<k>>"))
 B.avZ=new A.b1(B.ud,!1,!1,!1,!1,B.a1)
 B.Nl=new A.b1(B.hh,!1,!1,!1,!1,B.a1)
 B.Nm=new A.b1(B.nP,!1,!1,!1,!1,B.a1)
@@ -155394,57 +155394,57 @@ B.ac2=s([54,null,null,8589935158],t.Z)
 B.ac4=s([55,null,null,8589935159],t.Z)
 B.ac5=s([56,null,null,8589935160],t.Z)
 B.ac7=s([57,null,null,8589935161],t.Z)
-B.aes=s([8589934852,8589934852,8589934853,null],t.Z)
+B.aet=s([8589934852,8589934852,8589934853,null],t.Z)
 B.abB=s([4294967555,null,4294967555,null],t.Z)
 B.abC=s([4294968065,null,null,8589935154],t.Z)
 B.abD=s([4294968066,null,null,8589935156],t.Z)
 B.abE=s([4294968067,null,null,8589935158],t.Z)
 B.abF=s([4294968068,null,null,8589935160],t.Z)
 B.abK=s([4294968321,null,null,8589935157],t.Z)
-B.aet=s([8589934848,8589934848,8589934849,null],t.Z)
+B.aeu=s([8589934848,8589934848,8589934849,null],t.Z)
 B.abA=s([4294967423,null,null,8589935150],t.Z)
 B.abG=s([4294968069,null,null,8589935153],t.Z)
 B.abz=s([4294967309,null,null,8589935117],t.Z)
 B.abH=s([4294968070,null,null,8589935159],t.Z)
 B.abL=s([4294968327,null,null,8589935152],t.Z)
-B.aeu=s([8589934854,8589934854,8589934855,null],t.Z)
+B.aev=s([8589934854,8589934854,8589934855,null],t.Z)
 B.abI=s([4294968071,null,null,8589935155],t.Z)
 B.abJ=s([4294968072,null,null,8589935161],t.Z)
-B.aev=s([8589934850,8589934850,8589934851,null],t.Z)
-B.I_=new A.cX(["*",B.abM,"+",B.abN,"-",B.abO,".",B.abP,"/",B.abQ,"0",B.abR,"1",B.abS,"2",B.abY,"3",B.ac_,"4",B.ac0,"5",B.ac1,"6",B.ac2,"7",B.ac4,"8",B.ac5,"9",B.ac7,"Alt",B.aes,"AltGraph",B.abB,"ArrowDown",B.abC,"ArrowLeft",B.abD,"ArrowRight",B.abE,"ArrowUp",B.abF,"Clear",B.abK,"Control",B.aet,"Delete",B.abA,"End",B.abG,"Enter",B.abz,"Home",B.abH,"Insert",B.abL,"Meta",B.aeu,"PageDown",B.abI,"PageUp",B.abJ,"Shift",B.aev],A.an("cX<k,a6<t?>>"))
+B.aew=s([8589934850,8589934850,8589934851,null],t.Z)
+B.I_=new A.cX(["*",B.abM,"+",B.abN,"-",B.abO,".",B.abP,"/",B.abQ,"0",B.abR,"1",B.abS,"2",B.abY,"3",B.ac_,"4",B.ac0,"5",B.ac1,"6",B.ac2,"7",B.ac4,"8",B.ac5,"9",B.ac7,"Alt",B.aet,"AltGraph",B.abB,"ArrowDown",B.abC,"ArrowLeft",B.abD,"ArrowRight",B.abE,"ArrowUp",B.abF,"Clear",B.abK,"Control",B.aeu,"Delete",B.abA,"End",B.abG,"Enter",B.abz,"Home",B.abH,"Insert",B.abL,"Meta",B.aev,"PageDown",B.abI,"PageUp",B.abJ,"Shift",B.aew],A.an("cX<k,a6<t?>>"))
 B.ac6=s([B.D0,null,null,B.HH],t.L)
-B.afO=s([B.Ht,null,null,B.HI],t.L)
+B.afP=s([B.Ht,null,null,B.HI],t.L)
 B.adp=s([B.Hu,null,null,B.HJ],t.L)
-B.aey=s([B.Hv,null,null,B.hl],t.L)
+B.aez=s([B.Hv,null,null,B.hl],t.L)
 B.abh=s([B.Hw,null,null,B.HK],t.L)
-B.agL=s([B.Hx,null,null,B.ue],t.L)
-B.agg=s([B.Hy,null,null,B.kU],t.L)
+B.agM=s([B.Hx,null,null,B.ue],t.L)
+B.agh=s([B.Hy,null,null,B.kU],t.L)
 B.acm=s([B.Hz,null,null,B.hm],t.L)
-B.ah6=s([B.HA,null,null,B.kV],t.L)
-B.age=s([B.HB,null,null,B.hn],t.L)
+B.ah7=s([B.HA,null,null,B.kV],t.L)
+B.agf=s([B.HB,null,null,B.hn],t.L)
 B.acf=s([B.HC,null,null,B.uf],t.L)
 B.abs=s([B.HD,null,null,B.ho],t.L)
 B.acF=s([B.HE,null,null,B.kW],t.L)
-B.afR=s([B.HF,null,null,B.hp],t.L)
-B.afV=s([B.HG,null,null,B.kX],t.L)
+B.afS=s([B.HF,null,null,B.hp],t.L)
+B.afW=s([B.HG,null,null,B.kX],t.L)
 B.acs=s([B.kS,B.kS,B.nU,null],t.L)
-B.agM=s([B.nR,null,B.nR,null],t.L)
+B.agN=s([B.nR,null,B.nR,null],t.L)
 B.adS=s([B.ee,null,null,B.hm],t.L)
 B.adT=s([B.e0,null,null,B.hn],t.L)
 B.adU=s([B.e1,null,null,B.ho],t.L)
-B.agY=s([B.ef,null,null,B.hp],t.L)
-B.agc=s([B.u9,null,null,B.uf],t.L)
+B.agZ=s([B.ef,null,null,B.hp],t.L)
+B.agd=s([B.u9,null,null,B.uf],t.L)
 B.act=s([B.iJ,B.iJ,B.kR,null],t.L)
-B.af0=s([B.cM,null,null,B.hl],t.L)
+B.af1=s([B.cM,null,null,B.hl],t.L)
 B.adV=s([B.hi,null,null,B.kU],t.L)
 B.acd=s([B.nQ,null,null,B.ud],t.L)
 B.adW=s([B.hj,null,null,B.kW],t.L)
-B.agd=s([B.kQ,null,null,B.ue],t.L)
+B.age=s([B.kQ,null,null,B.ue],t.L)
 B.acu=s([B.kT,B.kT,B.nV,null],t.L)
 B.adX=s([B.kO,null,null,B.kV],t.L)
-B.afg=s([B.kP,null,null,B.kX],t.L)
+B.afh=s([B.kP,null,null,B.kX],t.L)
 B.acv=s([B.fn,B.fn,B.hk,null],t.L)
-B.am9=new A.cX(["*",B.ac6,"+",B.afO,"-",B.adp,".",B.aey,"/",B.abh,"0",B.agL,"1",B.agg,"2",B.acm,"3",B.ah6,"4",B.age,"5",B.acf,"6",B.abs,"7",B.acF,"8",B.afR,"9",B.afV,"Alt",B.acs,"AltGraph",B.agM,"ArrowDown",B.adS,"ArrowLeft",B.adT,"ArrowRight",B.adU,"ArrowUp",B.agY,"Clear",B.agc,"Control",B.act,"Delete",B.af0,"End",B.adV,"Enter",B.acd,"Home",B.adW,"Insert",B.agd,"Meta",B.acu,"PageDown",B.adX,"PageUp",B.afg,"Shift",B.acv],A.an("cX<k,a6<v?>>"))
+B.am9=new A.cX(["*",B.ac6,"+",B.afP,"-",B.adp,".",B.aez,"/",B.abh,"0",B.agM,"1",B.agh,"2",B.acm,"3",B.ah7,"4",B.agf,"5",B.acf,"6",B.abs,"7",B.acF,"8",B.afS,"9",B.afW,"Alt",B.acs,"AltGraph",B.agN,"ArrowDown",B.adS,"ArrowLeft",B.adT,"ArrowRight",B.adU,"ArrowUp",B.agZ,"Clear",B.agd,"Control",B.act,"Delete",B.af1,"End",B.adV,"Enter",B.acd,"Home",B.adW,"Insert",B.age,"Meta",B.acu,"PageDown",B.adX,"PageUp",B.afh,"Shift",B.acv],A.an("cX<k,a6<v?>>"))
 B.amB={"Giri\u015f Yap":0,"Hesap Olu\u015ftur":1,"Kay\u0131t Ol":2,"E-posta":3,"\u015eifre":4,"Ad Soyad":5,"\u015eifremi Unuttum":6,"M\xfc\u015fteri":7,"\u0130\u015fletme":8,"\xc7\u0131k\u0131\u015f Yap":9,"Misafir Olarak Ke\u015ffet":10,[u.M]:11,"Ke\u015ffet":12,Harita:13,"AI St\xfcdyo":14,Randevu:15,"Randevular\u0131m":16,"Ma\u011faza":17,Profil:18,Ayarlar:19,Bildirimler:20,Mesajlar:21,Favoriler:22,"Sipari\u015flerim":23,Sepetim:24,Bildir:25,"T\xfcm\xfc":26,Berber:27,"Erkek Kuaf\xf6r\xfc":28,"Kad\u0131n Kuaf\xf6r\xfc":29,"G\xfczellik Merkezi":30,"Do\u011frulanm\u0131\u015f":31,"Randevu Al":32,"Tekrar dene":33,"Salon, hizmet veya \u015fehir ara...":34,"Genel Bak\u0131\u015f":35,Hizmetler:36,"\xc7al\u0131\u015fanlar":37,Takvim:38,Yorumlar:39,Kampanyalar:40,Abonelik:41,"D\xfcnya & \xdclke S\u0131ralamas\u0131":42,"D\xfcnya S\u0131ralamas\u0131":43,"\xdclke S\u0131ralamas\u0131":44,"AI \u0130\u015fletme Asistan\u0131":45,"\xdclke Se\xe7":46,"Dil Se\xe7":47,"\u0130lk 100 \xdclke":48,"T\xfcm 100 \xdclke & Bayraklar (Ara ve Se\xe7)":49,Kapat:50,Kaydet:51,"\u0130ptal":52,Onayla:53,"Hizmeti Onayla":54,"Hizmet Ger\xe7ekle\u015fmedi":55,"Canl\u0131 Kamera ile Y\xfcz Simetrisi Analizi":56,"Ger\xe7ek Y\xfcz Simetrisi Puan\u0131n Ka\xe7?":57,[u.aK]:58,[u.B]:59,"Stil Arketipini Se\xe7":60,[u.aA]:61,"Stil St\xfcdyosu":62,"Stil St\xfcdyosuna Ba\u015fla":63,"Kimin i\xe7in stil denemek istersin?":64,Erkek:65,"Kad\u0131n":66,"1. Foto\u011fraf\u0131n\u0131 Se\xe7":67,Kamera:68,Galeri:69,"Se\xe7ti\u011fim Stili Y\xfcz\xfcmde Uygula":70,"AI Stil St\xfcdyosu Paketleri":71,Geri:72,"Koyu Tema":73,"Ses Efektleri":74,"Hesap G\xfcvenli\u011fi":75,"\u015eifre De\u011fi\u015ftir":76,"\u015eifre S\u0131f\u0131rla":77,"Yasal Bilgiler ve KVKK":78,"Hesab\u0131m\u0131 Kal\u0131c\u0131 Sil (KVKK)":79,"\u015eifre Tekrar":80,"Yeni Cihaz Giri\u015fi Reddedildi":81,"Bekleyen Randevu":82,Tamamlanan:83,"\u0130\u015fletme Puan\u0131":84,"AI Analiz Hakk\u0131":85,"Gelir Merkezi (Ger\xe7ek Kay\u0131tlar)":86,"Yar\u0131\u015fmalar & OZNARO World (Canl\u0131)":87,"Yeni Cihaz Giri\u015f G\xfcvenli\u011fi":88,Toplam:89,"G\xfcnl\xfck Ort.":90,"En Y\xfcksek":91,"Ba\u015fvurular":92,"\u0130\u015fletmeler":93,"M\xfc\u015fteriler":94,"\xd6zet":95,"G\xfcvenlik":96,Destek:97,Reklam:98,"\u0130statistik":99,"Kullan\u0131c\u0131":100,"Ba\u015fvuru":101,"\u015eik\xe2yet":102,Denetim:103,"Hesaptan \xc7\u0131k\u0131\u015f Yap":104,"Bug\xfcn M\xfcsait":105,"Sonu\xe7lar\u0131 G\xf6ster":106,"F\u0131rsatlar":107,"4.7+ Puan":108,"S\u0131f\u0131rla":109,"S\u0131ralama":110,"\xd6nerilen":111,"En Y\xfcksek Puan":112,"En Uygun Fiyat":113,"R\xfctbe & Lig":114,"R\xfctbe & Haftal\u0131k Lig":115,"R\xfctbe & Lig Sistemi":116,"Elit R\xfctbe":117,"Haftal\u0131k":118,"Ayl\u0131k":119,"\u0130\u015fletme B\xfcy\xfcme & Gelir Ara\xe7lar\u0131":120,[u.v]:121,"Otomatik Randevu Onay\u0131 (An\u0131nda Onay)":122,[u.Z]:123,[u.o]:124,"Randevunuz Otomatik Onayland\u0131":125,"An\u0131nda Otomatik Onay":126,"Y\xfcz AI":127,"2. \xc7al\u0131\u015fan / Usta Se\xe7":128,[u.A]:129,"Fark Etmez (\u0130lk M\xfcsait Usta)":130,Rozet:131,"Rozet Seviyesi":132,"Bronz Usta":133,"G\xfcm\xfc\u015f Usta":134,"Alt\u0131n Usta":135,"Platin Usta":136,"Elmas Master":137,"PP Y\xfckle":138,"G\xdcNL\xdcK \u0130\u015eLEM":139,"SALON & EK\u0130P":140,"B\xdcY\xdcME & \u0130LET\u0130\u015e\u0130M":141,"ANAL\u0130Z & AYARLAR":142,"OZNARO Y\xfcz AI Rehberi Haz\u0131r":143,"ST\u0130L AI ST\xdcDYOSU":144,"OZNARO \u0130\u015fletme Analiz Asistan\u0131":145}
 B.y={en:0,ar:1,de:2,fr:3,es:4,it:5,pt:6,ru:7,nl:8,az:9,hi:10}
 B.alf=new A.a8(B.y,["Sign In","\u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644","Anmelden","Se connecter","Iniciar sesi\xf3n","Accedi","Entrar","\u0412\u043e\u0439\u0442\u0438","Inloggen","Daxil ol","\u0938\u093e\u0907\u0928 \u0907\u0928 \u0915\u0930\u0947\u0902"],t.w)
@@ -155700,12 +155700,12 @@ B.aPy=new A.b8("Mozambik","pt","USD",120)
 B.us=new A.a8(B.amE,[B.aOI,B.aPe,B.aPT,B.aQ4,B.aOR,B.aPg,B.aQc,B.aQe,B.aQ7,B.aQg,B.aPj,B.aOY,B.aP1,B.aPi,B.aPK,B.aOK,B.aOX,B.aQ8,B.aPY,B.aPt,B.aP7,B.aPf,B.aQ5,B.aPH,B.aPG,B.aQ9,B.aPJ,B.aQ1,B.aPv,B.aP2,B.aP6,B.aQb,B.aP8,B.aOV,B.aOQ,B.aQa,B.aQd,B.aPV,B.aPp,B.aOJ,B.aON,B.aPB,B.aP_,B.aPo,B.aPs,B.aOZ,B.aPW,B.aOM,B.aOL,B.aP4,B.aPc,B.aP3,B.aPS,B.aPu,B.aPk,B.aPO,B.aQ0,B.aPN,B.aPI,B.aPC,B.aOH,B.aPa,B.aPw,B.aPM,B.aPQ,B.aQ_,B.aPd,B.aPl,B.aOT,B.aOP,B.aPR,B.aOO,B.aOW,B.aQ6,B.aPn,B.aPx,B.aOU,B.aPr,B.aQf,B.aPF,B.aP9,B.aPX,B.aPE,B.aP0,B.aPZ,B.aQ3,B.aP5,B.aPD,B.aPz,B.aPA,B.aPq,B.aPh,B.aPb,B.aPP,B.aPL,B.aQ2,B.aPm,B.aPU,B.aOS,B.aPy],A.an("a8<k,b8>"))
 B.amN={"zh-Hant":0,"zh-TW":1,"zh-MO":2,"zh-HK":3,ja:4,ko:5,zh:6,"zh-Hans":7,"zh-CN":8}
 B.tZ=s(["Noto Sans TC"],t.s)
-B.aeD=s(["Noto Sans HK","Noto Sans TC"],t.s)
+B.aeE=s(["Noto Sans HK","Noto Sans TC"],t.s)
 B.ac9=s(["Noto Sans JP"],t.s)
 B.abv=s(["Noto Sans KR"],t.s)
 B.CB=s(["Noto Sans SC"],t.s)
-B.ahf=s(["Noto Sans SC","Noto Sans TC"],t.s)
-B.o4=new A.a8(B.amN,[B.tZ,B.tZ,B.tZ,B.aeD,B.ac9,B.abv,B.CB,B.CB,B.ahf],t.VJ)
+B.ahg=s(["Noto Sans SC","Noto Sans TC"],t.s)
+B.o4=new A.a8(B.amN,[B.tZ,B.tZ,B.tZ,B.aeE,B.ac9,B.abv,B.CB,B.CB,B.ahg],t.VJ)
 B.amb=new A.cX([B.lz,-7,B.jl,1,B.pc,7,B.hJ,-1],A.an("cX<ru,t>"))
 B.amG={Abort:0,Again:1,AltLeft:2,AltRight:3,ArrowDown:4,ArrowLeft:5,ArrowRight:6,ArrowUp:7,AudioVolumeDown:8,AudioVolumeMute:9,AudioVolumeUp:10,Backquote:11,Backslash:12,Backspace:13,BracketLeft:14,BracketRight:15,BrightnessDown:16,BrightnessUp:17,BrowserBack:18,BrowserFavorites:19,BrowserForward:20,BrowserHome:21,BrowserRefresh:22,BrowserSearch:23,BrowserStop:24,CapsLock:25,Comma:26,ContextMenu:27,ControlLeft:28,ControlRight:29,Convert:30,Copy:31,Cut:32,Delete:33,Digit0:34,Digit1:35,Digit2:36,Digit3:37,Digit4:38,Digit5:39,Digit6:40,Digit7:41,Digit8:42,Digit9:43,DisplayToggleIntExt:44,Eject:45,End:46,Enter:47,Equal:48,Escape:49,Esc:50,F1:51,F10:52,F11:53,F12:54,F13:55,F14:56,F15:57,F16:58,F17:59,F18:60,F19:61,F2:62,F20:63,F21:64,F22:65,F23:66,F24:67,F3:68,F4:69,F5:70,F6:71,F7:72,F8:73,F9:74,Find:75,Fn:76,FnLock:77,GameButton1:78,GameButton10:79,GameButton11:80,GameButton12:81,GameButton13:82,GameButton14:83,GameButton15:84,GameButton16:85,GameButton2:86,GameButton3:87,GameButton4:88,GameButton5:89,GameButton6:90,GameButton7:91,GameButton8:92,GameButton9:93,GameButtonA:94,GameButtonB:95,GameButtonC:96,GameButtonLeft1:97,GameButtonLeft2:98,GameButtonMode:99,GameButtonRight1:100,GameButtonRight2:101,GameButtonSelect:102,GameButtonStart:103,GameButtonThumbLeft:104,GameButtonThumbRight:105,GameButtonX:106,GameButtonY:107,GameButtonZ:108,Help:109,Home:110,Hyper:111,Insert:112,IntlBackslash:113,IntlRo:114,IntlYen:115,KanaMode:116,KeyA:117,KeyB:118,KeyC:119,KeyD:120,KeyE:121,KeyF:122,KeyG:123,KeyH:124,KeyI:125,KeyJ:126,KeyK:127,KeyL:128,KeyM:129,KeyN:130,KeyO:131,KeyP:132,KeyQ:133,KeyR:134,KeyS:135,KeyT:136,KeyU:137,KeyV:138,KeyW:139,KeyX:140,KeyY:141,KeyZ:142,KeyboardLayoutSelect:143,Lang1:144,Lang2:145,Lang3:146,Lang4:147,Lang5:148,LaunchApp1:149,LaunchApp2:150,LaunchAssistant:151,LaunchControlPanel:152,LaunchMail:153,LaunchScreenSaver:154,MailForward:155,MailReply:156,MailSend:157,MediaFastForward:158,MediaPause:159,MediaPlay:160,MediaPlayPause:161,MediaRecord:162,MediaRewind:163,MediaSelect:164,MediaStop:165,MediaTrackNext:166,MediaTrackPrevious:167,MetaLeft:168,MetaRight:169,MicrophoneMuteToggle:170,Minus:171,NonConvert:172,NumLock:173,Numpad0:174,Numpad1:175,Numpad2:176,Numpad3:177,Numpad4:178,Numpad5:179,Numpad6:180,Numpad7:181,Numpad8:182,Numpad9:183,NumpadAdd:184,NumpadBackspace:185,NumpadClear:186,NumpadClearEntry:187,NumpadComma:188,NumpadDecimal:189,NumpadDivide:190,NumpadEnter:191,NumpadEqual:192,NumpadMemoryAdd:193,NumpadMemoryClear:194,NumpadMemoryRecall:195,NumpadMemoryStore:196,NumpadMemorySubtract:197,NumpadMultiply:198,NumpadParenLeft:199,NumpadParenRight:200,NumpadSubtract:201,Open:202,PageDown:203,PageUp:204,Paste:205,Pause:206,Period:207,Power:208,PrintScreen:209,PrivacyScreenToggle:210,Props:211,Quote:212,Resume:213,ScrollLock:214,Select:215,SelectTask:216,Semicolon:217,ShiftLeft:218,ShiftRight:219,ShowAllWindows:220,Slash:221,Sleep:222,Space:223,Super:224,Suspend:225,Tab:226,Turbo:227,Undo:228,WakeUp:229,ZoomToggle:230}
 B.L9=new A.T(458907)
@@ -156248,19 +156248,19 @@ B.ard=new A.ad(0,!0)
 B.el=new A.P5(2,"collapsed")
 B.arh=new A.ad(B.el,B.el)
 B.arv=new A.ad("Onayland\u0131",B.U)
-B.arN=new A.ad("Reddedildi",B.ad)
-B.arS=new A.ad(B.af,0)
+B.arO=new A.ad("Reddedildi",B.ad)
+B.arT=new A.ad(B.af,0)
 B.p1=new A.P5(0,"left")
 B.p2=new A.P5(1,"right")
-B.as4=new A.ad(B.p1,B.p2)
-B.as5=new A.ad("E-posta Onay\u0131 Bekliyor",B.aC)
-B.as8=new A.ad(B.le,B.lf)
-B.asb=new A.ad(B.lf,B.le)
-B.asd=new A.ad(!1,!1)
-B.ase=new A.ad(!1,null)
-B.asf=new A.ad(!1,!0)
-B.asg=new A.ad(B.lb,B.lc)
-B.asr=new A.ad(B.lc,B.lb)
+B.as5=new A.ad(B.p1,B.p2)
+B.as6=new A.ad("E-posta Onay\u0131 Bekliyor",B.aC)
+B.as9=new A.ad(B.le,B.lf)
+B.asc=new A.ad(B.lf,B.le)
+B.ase=new A.ad(!1,!1)
+B.asf=new A.ad(!1,null)
+B.asg=new A.ad(!1,!0)
+B.ash=new A.ad(B.lb,B.lc)
+B.ass=new A.ad(B.lc,B.lb)
 B.asB=new A.ad(!0,!1)
 B.asC=new A.ad(!0,!0)
 B.asD=new A.ad(B.p2,B.p1)
@@ -156319,31 +156319,31 @@ B.a6f=new A.R(B.tw,18,B.f,null,null)
 B.I=new A.cw(8,null,null,null)
 B.aGW=new A.N("Otomatik Kazan\u0131lan Rozetler",null,B.b7,null,null,null,null,null,null,null,null)
 B.a_Y=new A.cT(1,B.aM,B.aGW,null)
-B.af_=s([B.a6f,B.I,B.a_Y],t.p)
-B.aty=new A.fB(B.ai,B.h,B.i,B.k,null,B.aS,null,0,B.af_,null)
+B.af0=s([B.a6f,B.I,B.a_Y],t.p)
+B.aty=new A.fB(B.ai,B.h,B.i,B.k,null,B.aS,null,0,B.af0,null)
 B.aoj=new A.oQ(38,!1,null)
 B.b4=new A.cw(10,null,null,null)
 B.wl=new A.r(!0,B.cK,null,null,null,null,12.5,B.P,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.aJr=new A.N("AI Asistan",null,B.wl,null,null,null,B.v,null,1,null,null)
 B.p7=new A.r(!0,B.dS,null,null,null,null,10.5,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.aK0=new A.N("Veri analizi & \xf6neri",null,B.p7,null,null,null,B.v,null,1,null,null)
-B.agU=s([B.aJr,B.aK0],t.p)
-B.Xs=new A.iz(B.O,B.h,B.i,B.w,null,B.aS,null,0,B.agU,null)
+B.agV=s([B.aJr,B.aK0],t.p)
+B.Xs=new A.iz(B.O,B.h,B.i,B.w,null,B.aS,null,0,B.agV,null)
 B.a0h=new A.cT(1,B.aM,B.Xs,null)
-B.agH=s([B.aoj,B.b4,B.a0h],t.p)
-B.atz=new A.fB(B.ai,B.h,B.i,B.k,null,B.aS,null,0,B.agH,null)
+B.agI=s([B.aoj,B.b4,B.a0h],t.p)
+B.atz=new A.fB(B.ai,B.h,B.i,B.k,null,B.aS,null,0,B.agI,null)
 B.a3z=new A.U(63405,"MaterialIcons",!1)
 B.a5s=new A.R(B.a3z,18,B.f,null,null)
 B.jj=new A.r(!0,null,null,null,null,null,14,B.P,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.aIC=new A.N("5846 / 5651 Uyar-Kald\u0131r Moderasyonu",null,B.jj,null,null,null,null,null,null,null,null)
 B.a0i=new A.cT(1,B.aM,B.aIC,null)
-B.aeR=s([B.a5s,B.I,B.a0i],t.p)
-B.atA=new A.fB(B.ai,B.h,B.i,B.k,null,B.aS,null,0,B.aeR,null)
+B.aeS=s([B.a5s,B.I,B.a0i],t.p)
+B.atA=new A.fB(B.ai,B.h,B.i,B.k,null,B.aS,null,0,B.aeS,null)
 B.apI=new A.lt(30,null)
 B.aEn=new A.r(!0,B.f,null,null,null,null,21,B.P,null,4.5,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.aG1=new A.N("OZNARO",null,B.aEn,null,null,null,null,null,null,null,null)
-B.afW=s([B.apI,B.b4,B.aG1],t.p)
-B.atB=new A.fB(B.ai,B.h,B.i,B.k,null,B.aS,null,0,B.afW,null)
+B.afX=s([B.apI,B.b4,B.aG1],t.p)
+B.atB=new A.fB(B.ai,B.h,B.i,B.k,null,B.aS,null,0,B.afX,null)
 B.apG=new A.lt(22,null)
 B.aAp=new A.r(!0,B.f,null,null,null,null,13,B.aA,null,3.2,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.aJ7=new A.N("OZNARO AI",null,B.aAp,null,null,null,null,null,null,null,null)
@@ -156353,15 +156353,15 @@ B.a34=new A.U(62076,"MaterialIcons",!1)
 B.a6n=new A.R(B.a34,19,B.f,null,null)
 B.aHk=new A.N("Usta Liderlik Profili (PP \u2022 Bayrak \u2022 Rozet)",null,B.b7,null,null,null,null,null,null,null,null)
 B.a0l=new A.cT(1,B.aM,B.aHk,null)
-B.aeL=s([B.a6n,B.I,B.a0l],t.p)
-B.atD=new A.fB(B.ai,B.h,B.i,B.k,null,B.aS,null,0,B.aeL,null)
+B.aeM=s([B.a6n,B.I,B.a0l],t.p)
+B.atD=new A.fB(B.ai,B.h,B.i,B.k,null,B.aS,null,0,B.aeM,null)
 B.aJA=new A.N("Master Club",null,B.wl,null,null,null,B.v,null,1,null,null)
 B.aGK=new A.N("%10 AI \u2022 Gizli analiz",null,B.p7,null,null,null,B.v,null,1,null,null)
 B.adJ=s([B.aJA,B.aGK],t.p)
 B.Xw=new A.iz(B.O,B.h,B.i,B.w,null,B.aS,null,0,B.adJ,null)
 B.a09=new A.cT(1,B.aM,B.Xw,null)
-B.ag8=s([B.tB,B.I,B.a09],t.p)
-B.atE=new A.fB(B.ai,B.h,B.i,B.k,null,B.aS,null,0,B.ag8,null)
+B.ag9=s([B.tB,B.I,B.a09],t.p)
+B.atE=new A.fB(B.ai,B.h,B.i,B.k,null,B.aS,null,0,B.ag9,null)
 B.aDi=new A.r(!0,B.f,null,null,null,null,null,B.P,null,3.5,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.aFP=new A.N("OZNARO",null,B.aDi,null,null,null,null,null,null,null,null)
 B.aek=s([B.uN,B.I,B.aFP],t.p)
@@ -156404,8 +156404,8 @@ B.ae0=s([B.a4l,B.aJ,B.a08],t.p)
 B.atL=new A.fB(B.ai,B.h,B.i,B.k,null,B.aS,null,0,B.ae0,null)
 B.a6a=new A.R(B.nu,18,B.f,null,null)
 B.aJc=new A.N("Onayl\u0131 \xc7al\u0131\u015fma Portf\xf6y\xfc",null,B.b7,null,null,null,null,null,null,null,null)
-B.agw=s([B.a6a,B.I,B.aJc],t.p)
-B.atM=new A.fB(B.ai,B.h,B.i,B.k,null,B.aS,null,0,B.agw,null)
+B.agx=s([B.a6a,B.I,B.aJc],t.p)
+B.atM=new A.fB(B.ai,B.h,B.i,B.k,null,B.aS,null,0,B.agx,null)
 B.aJ2=new A.N("Ekip & Uzman Y\xf6netimi",null,B.b7,null,null,null,B.v,null,null,null,null)
 B.a01=new A.cT(1,B.aM,B.aJ2,null)
 B.adw=s([B.tM,B.I,B.a01],t.p)
@@ -156414,8 +156414,8 @@ B.a6Q=new A.R(B.kz,14,B.f,null,null)
 B.fy=new A.cw(4,null,null,null)
 B.aAq=new A.r(!0,B.b1,null,null,null,null,11,B.ay,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.aHm=new A.N("Kan\u0131t Foto\u011fraf\u0131 (b\xfcy\xfctmek i\xe7in dokunun)",null,B.aAq,null,null,null,null,null,null,null,null)
-B.aew=s([B.a6Q,B.fy,B.aHm],t.p)
-B.atO=new A.fB(B.ai,B.h,B.i,B.k,null,B.aS,null,0,B.aew,null)
+B.aex=s([B.a6Q,B.fy,B.aHm],t.p)
+B.atO=new A.fB(B.ai,B.h,B.i,B.k,null,B.aS,null,0,B.aex,null)
 B.a7y=new A.R(B.kA,18,B.f,null,null)
 B.aJ8=new A.N("Uzmanl\u0131k Alanlar\u0131",null,B.b7,null,null,null,null,null,null,null,null)
 B.a0g=new A.cT(1,B.aM,B.aJ8,null)
@@ -156576,9 +156576,9 @@ B.jb=new A.hg([B.L],t.El)
 B.MY=new A.Eu(null,null,null,null,!1,null,null,null,null)
 B.WI=new A.A(0.23529411764705882,0,0,0,B.l)
 B.SL=new A.c3(0.5,B.am,B.WI,B.uC,10)
-B.af3=s([B.SL],t.V)
+B.af4=s([B.SL],t.V)
 B.atx=new A.p1(B.q7,B.N)
-B.avr=new A.io(null,null,null,B.af3,B.atx)
+B.avr=new A.io(null,null,null,B.af4,B.atx)
 B.avs=new A.zq(0,"whatsapp")
 B.avt=new A.zq(1,"telegram")
 B.avu=new A.zq(2,"sms")
@@ -156874,8 +156874,8 @@ B.ay9=new A.ET(null,null,null,null,null,null,null,null,null,null,null,null,null,
 B.ayk=new A.my("Randevu",null)
 B.ayf=new A.my("Bilgi",null)
 B.ayl=new A.my("Yorumlar",null)
-B.ah5=s([B.ayk,B.ayf,B.ayl],t.p)
-B.aya=new A.zy(B.ah5,null,B.f,B.f,B.cs,B.fB,null)
+B.ah6=s([B.ayk,B.ayf,B.ayl],t.p)
+B.aya=new A.zy(B.ah6,null,B.f,B.f,B.cs,B.fB,null)
 B.aye=new A.my("Y\xfcz Simetrisi",null)
 B.ayh=new A.my("En \u0130yi Ustalar",null)
 B.acz=s([B.aye,B.ayh],t.p)
